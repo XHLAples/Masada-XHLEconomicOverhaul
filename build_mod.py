@@ -322,6 +322,7 @@ def build():
             gw, gh, stack = int(r["GridWidth"]), int(r["GridHeight"]), int(r["MaxStackSize"])
             v = D(gw * gh) / D(stack)
             rs = clamp(PRODUCT_S_SPACE * (v - 1), PRODUCT_SPACE_CLAMP)
+            fac, tier = item_faction(row)
             tech_prices = []
             for T in range(1, 7):
                 cost = cost_t[T]
@@ -334,10 +335,10 @@ def build():
                 labor = bp / V_REF * W_CRAFT0
                 core = mat + labor
                 rtech = TECH_TABLE[T - 1]
-                new_price = rh(core * (D(1) + rs) * (D(1) + rl) * (D(1) + rtech))
+                new_price = rh(core * (D(1) + rs) * (D(1) + rl) * (D(1) + rtech) * fac)
                 tech_prices.append(new_price)
                 old_price = r["BaseValue"] if T == 1 else next((x["Value"] for x in (r.get("TechLevelPrices") or []) if tech_key_to_n(x["Key"]) == T), None)
-                add_price_row("module" if cat == "EItemCategory::Ic_Module" else "turret", table, row, T, old_price, new_price, mat_old=None, mat_new=float(mat), labor=float(labor), rs=float(rs), rl=float(rl), rt=float(rtech), fac=1.0 if T == 1 else 1.0, note=lv_note)
+                add_price_row("module" if cat == "EItemCategory::Ic_Module" else "turret", table, row, T, old_price, new_price, mat_old=None, mat_new=float(mat), labor=float(labor), rs=float(rs), rl=float(rl), rt=float(rtech), fac=float(fac), note=f"{lv_note}, tier={tier}")
             if len(tech_prices) == 6:
                 craftable_t1_price[row] = tech_prices[0]
                 item_updates.setdefault(table, {}).setdefault(row, {})["BaseValue"] = tech_prices[0]
@@ -359,7 +360,8 @@ def build():
             bp = D(r.get("BuildPointCost", 0))
             labor = bp / V_REF * W_CRAFT0
             core = mat + labor
-            new_price = rh(core * (D(1) + rs))
+            fac, tier = item_faction(row)
+            new_price = rh(core * (D(1) + rs) * fac)
             craftable_t1_price[row] = new_price
             upd = item_updates.setdefault(table, {}).setdefault(row, {})
             upd["BaseValue"] = new_price
@@ -367,7 +369,7 @@ def build():
                 upd["MaxStack"] = stack_new
             old_ore = {x["__row"]: x["BaseValue"] for x in items if x["Category"] == "EItemCategory::Ic_Ore"}
             old_mat = sum(D(q) * D(old_ore[k]) for k, q in cost.items())
-            add_price_row("fuel" if cat == "EItemCategory::Ic_Fuel" else "deployable", table, row, 0, r["BaseValue"], new_price, mat_old=float(old_mat), mat_new=float(mat), labor=float(labor), rs=float(rs), rl=0.0, rt=0.0, fac=1.0, note=f"stack {stack_old}->{stack_new}" if stack_new != stack_old else "stack unchanged")
+            add_price_row("fuel" if cat == "EItemCategory::Ic_Fuel" else "deployable", table, row, 0, r["BaseValue"], new_price, mat_old=float(old_mat), mat_new=float(mat), labor=float(labor), rs=float(rs), rl=0.0, rt=0.0, fac=float(fac), note=f"stack {stack_old}->{stack_new}, tier={tier}" if stack_new != stack_old else f"stack unchanged, tier={tier}")
 
     # blueprints
     for row, r in item_by_row.items():
@@ -391,9 +393,8 @@ def build():
             if target not in craftable_t1_price:
                 errors.append(f"blueprint {row} target item {target} has no price")
                 continue
-            target_base_price = craftable_t1_price[target]
-            target_fac, _ = item_faction(target)
-            target_final = rh(D(target_base_price) * target_fac)
+            # craftable_t1_price already includes the target item's faction multiplier
+            target_final = craftable_t1_price[target]
         else:
             if target not in ship_new_price:
                 errors.append(f"blueprint {row} target ship {target} has no price")

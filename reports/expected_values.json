@@ -880,14 +880,14 @@
   },
   "DT_Items_Turrets_Large": {
    "Item_Turret_Railgun_Large": {
-    "BaseValue": 83536,
+    "BaseValue": 91890,
     "TechPrices": [
-     83536,
-     117526,
-     252557,
-     510328,
-     975330,
-     2178463
+     91890,
+     129278,
+     277813,
+     561361,
+     1072863,
+     2396310
     ]
    },
    "Item_Turret_Autocannon_Large": {
@@ -913,14 +913,14 @@
     ]
    },
    "Item_Turret_PulseCannon_Large": {
-    "BaseValue": 91589,
+    "BaseValue": 100748,
     "TechPrices": [
-     91589,
-     126630,
-     263062,
-     525035,
-     994238,
-     2212598
+     100748,
+     139293,
+     289368,
+     577538,
+     1093661,
+     2433858
     ]
    },
    "Item_Turret_Missile_Large": {
@@ -1014,14 +1014,14 @@
     ]
    },
    "Item_PulseCannon_Medium": {
-    "BaseValue": 27893,
+    "BaseValue": 30682,
     "TechPrices": [
-     27893,
-     41650,
-     92466,
-     189487,
-     342041,
-     716838
+     30682,
+     45815,
+     101713,
+     208435,
+     376246,
+     788522
     ]
    },
    "Item_Beam_Medium": {
@@ -1036,14 +1036,14 @@
     ]
    },
    "Item_Railgun_Medium": {
-    "BaseValue": 24771,
+    "BaseValue": 27249,
     "TechPrices": [
-     24771,
-     38122,
-     88395,
-     183787,
-     334713,
-     708696
+     27249,
+     41934,
+     97234,
+     202166,
+     368185,
+     779565
     ]
    }
   },
@@ -1104,14 +1104,14 @@
     ]
    },
    "Item_Turret_Small_PulseCannon": {
-    "BaseValue": 8185,
+    "BaseValue": 9004,
     "TechPrices": [
-     8185,
-     12191,
-     28499,
-     66178,
-     128224,
-     250235
+     9004,
+     13410,
+     31349,
+     72796,
+     141046,
+     275259
     ]
    },
    "Item_Turret_Small_Beam": {
@@ -1126,14 +1126,14 @@
     ]
    },
    "Item_Turret_Small_Railgun": {
-    "BaseValue": 7154,
+    "BaseValue": 7870,
     "TechPrices": [
-     7154,
-     11026,
-     27154,
-     64296,
-     125803,
-     247546
+     7870,
+     12128,
+     29869,
+     70725,
+     138384,
+     272300
     ]
    }
   },
@@ -1495,7 +1495,7 @@
     "BaseValue": 339150
    },
    "Blueprint_Railgun_Medium": {
-    "BaseValue": 299728
+    "BaseValue": 299739
    }
   },
   "DT_Blueprints_Remote_Repair_Turrets": {
@@ -1559,7 +1559,7 @@
     "BaseValue": 98390
    },
    "Blueprint_Turret_Small_Railgun": {
-    "BaseValue": 86559
+    "BaseValue": 86570
    }
   }
  },

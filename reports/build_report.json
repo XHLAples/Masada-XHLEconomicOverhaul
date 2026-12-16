@@ -43,7 +43,7 @@
   [
    "DT_Blueprints_Medium_Turrets",
    8,
-   28
+   29
   ],
   [
    "DT_Blueprints_Remote_Repair_Turrets",
@@ -78,7 +78,7 @@
   [
    "DT_Blueprints_Small_Turrets",
    8,
-   18
+   17
   ],
   [
    "DT_Items",
@@ -138,17 +138,17 @@
   [
    "DT_Items_Turrets_Large",
    7,
-   164
+   166
   ],
   [
    "DT_Items_Turrets_Medium",
    8,
-   155
+   152
   ],
   [
    "DT_Items_Turrets_Small",
    8,
-   131
+   136
   ]
  ],
  "ship_diffs": [

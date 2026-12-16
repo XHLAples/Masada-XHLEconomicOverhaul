@@ -4,9 +4,10 @@
 
 只导入一个资源 Mod（ID：`XHLEconomicOverhaul`）：
 
-- `dist/XHLEconomicOverhaul.zip`：单容器合并版，内含全部改动（矿石、模块、炮塔、燃料、可部署物、蓝图 + 舰船 `ShipData.Price`）
+- `dist/XHLEconomicOverhaul.zip`：本地 Mod 管理器导入版（单容器合并版，内含全部改动：矿石、模块、炮塔、燃料、可部署物、蓝图 + 舰船 `ShipData.Price` + 赏金）
+- `dist/XHLEconomicOverhaul-1.1.0-b27304004.zip`：Masada-Mods 投稿版（根目录仅含 `Masada-Windows_XHLEconomicOverhaul_1_P.pak/.utoc/.ucas` 三件套）
 
-优先级设为 `99`，高于现有中文资源包（DescrZH 80、ItemNamesZH 90）。容器编号独立（管理器显示为 `56acf9b725d3464a`），不再与 DescrZH / ItemNamesZH 或其它 Mod 冲突。之前拆分的临时测试包已作废并被替换。
+优先级设为 `99`，高于现有中文资源包（DescrZH 80、ItemNamesZH 90）。容器编号独立（管理器显示为 `ade2a5dc376c2f21`），不再与 DescrZH / ItemNamesZH 或其它 Mod 冲突。之前拆分的临时测试包已作废并被替换。
 
 ## 计算规则
 
@@ -256,8 +257,8 @@ T6 科技修正 r_tech,6 = 200%
 
 - 合并容器：49 个包（32 张原 ItemNamesZH 表 + 6 张 DescrZH 舰船/EscapePod 表 + 11 张赏金相关基础表）+ 1 个 ContainerHeader，共 50 个 chunk；容器编号唯一
 - `retoc verify` / `retoc info` / `retoc list` / `retoc unpack-raw`：通过，目录索引 49 个包路径完整
-- Masada Mod Manager 自带 `PackInspector.Read` 校验合并后的 ZIP 资源：通过，`ContainerId=56acf9b725d3464a`，50 个资源，无警告
-- CUE4Parse 回读（显式容器 + 默认优先级解析两种方式）：1035 项检查，0 处不匹配
+- Masada Mod Manager 自带 `PackInspector.Read` 校验投稿 ZIP 三件套：通过，`ContainerId=ade2a5dc376c2f21`，50 个资源，无警告
+- CUE4Parse 回读（显式读取合并容器）：528 项检查，0 处不匹配
 - 所有模块（348 点）、炮塔（228 点）、舰船（31 艘）、燃料（3）、可部署物（2）、蓝图（131）新价均 ≥ 原价
 - 中文本地化抽查保留：燃料、蓝图、舰船描述仍为中文
 - 燃料堆叠 Small/Large 已回读为 10；压缩修正后单位价格为 0.685 / 0.463 / 0.401，均高于站内加油基础单价 0.33333

@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 import shutil
@@ -12,7 +13,7 @@ DIST = os.path.join(PROJECT, "dist")
 
 MOD = {
     "id": "XHLEconomicOverhaul",
-    "src_stem": "Masada-Windows_XHLEconomicOverhaul_99_P",
+    "src_stem": "Masada-Windows_XHLEconomicOverhaul_1_P",
     "manifest": "Masada Playtest 27304004 / XHL Economic Overhaul (XHL经济大修) (single merged mod: ores, modules, turrets, fuel compression, deployables, blueprints, ships, bounty rewards) / requires matching .utoc and .ucas\n",
     "meta": {
         "id": "XHLEconomicOverhaul",
@@ -36,6 +37,9 @@ def main():
         shutil.rmtree(DIST)
     os.makedirs(DIST, exist_ok=True)
     mid = MOD["id"]
+    stem = MOD["src_stem"]
+    version = MOD["meta"]["version"]
+    build = MOD["meta"]["builds"][0]
     stage = os.path.join(DIST, "stage_" + mid)
     marker_root = os.path.join(stage, "marker_src")
     rel_manifest = os.path.join("Masada", "Content", "Mods", mid, "manifest.txt")
@@ -43,21 +47,42 @@ def main():
     os.makedirs(os.path.dirname(marker_file), exist_ok=True)
     with open(marker_file, "w", encoding="utf-8", newline="\n") as f:
         f.write(MOD["manifest"])
-    pak_path = os.path.join(stage, mid + ".pak")
-    res = subprocess.run([REPAK, "pack", marker_root, pak_path, "--mount-point", "../../../", "--version", "V11"], capture_output=True, text=True)
+    marker_pak = os.path.join(stage, stem + ".pak")
+    res = subprocess.run([REPAK, "pack", marker_root, marker_pak, "--mount-point", "../../../", "--version", "V11"], capture_output=True, text=True)
     if res.returncode != 0:
         raise RuntimeError(f"repak failed: {res.stdout}\n{res.stderr}")
-    for ext in (".utoc", ".ucas"):
-        shutil.copyfile(os.path.join(BUILD, MOD["src_stem"] + ext), os.path.join(stage, mid + ext))
-    meta_path = os.path.join(stage, "modinfo.json")
+
+    # 1) local Mod Manager import zip (pak/utoc/ucas + modinfo.json)
+    local_stage = os.path.join(stage, "local")
+    os.makedirs(local_stage, exist_ok=True)
+    for ext in (".pak", ".utoc", ".ucas"):
+        src = marker_pak if ext == ".pak" else os.path.join(BUILD, stem + ext)
+        shutil.copyfile(src, os.path.join(local_stage, mid + ext))
+    meta_path = os.path.join(local_stage, "modinfo.json")
     with open(meta_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(MOD["meta"], f, ensure_ascii=False, indent=2)
-    zip_path = os.path.join(DIST, mid + ".zip")
-    with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as z:
+    local_zip = os.path.join(DIST, mid + ".zip")
+    with zipfile.ZipFile(local_zip, "w", compression=zipfile.ZIP_DEFLATED) as z:
         for name in (mid + ".pak", mid + ".utoc", mid + ".ucas", "modinfo.json"):
-            z.write(os.path.join(stage, name), arcname=name)
-    print("wrote", zip_path, os.path.getsize(zip_path))
-    with zipfile.ZipFile(zip_path) as z:
+            z.write(os.path.join(local_stage, name), arcname=name)
+    print("wrote local", local_zip, os.path.getsize(local_zip))
+
+    # 2) Masada-Mods submission zip: exactly the three root files, no modinfo.json
+    sub_dir = os.path.join(stage, "submission")
+    os.makedirs(sub_dir, exist_ok=True)
+    for ext in (".pak", ".utoc", ".ucas"):
+        src = marker_pak if ext == ".pak" else os.path.join(BUILD, stem + ext)
+        shutil.copyfile(src, os.path.join(sub_dir, stem + ext))
+    sub_zip = os.path.join(DIST, f"{mid}-{version}-b{build}.zip")
+    with zipfile.ZipFile(sub_zip, "w", compression=zipfile.ZIP_DEFLATED) as z:
+        for ext in (".pak", ".utoc", ".ucas"):
+            name = stem + ext
+            z.write(os.path.join(sub_dir, name), arcname=name)
+    sha = hashlib.sha256(open(sub_zip, "rb").read()).hexdigest()
+    with open(os.path.join(DIST, "SHA256SUMS.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(f"{sha}  {os.path.basename(sub_zip)}\n")
+    print("wrote submission", sub_zip, os.path.getsize(sub_zip), "sha256", sha)
+    with zipfile.ZipFile(sub_zip) as z:
         for i in z.infolist():
             print("  ", i.filename, i.file_size, i.compress_size)
     shutil.rmtree(stage)

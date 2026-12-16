@@ -8,19 +8,48 @@
 
 优先级设为 `99`，高于现有中文资源包（DescrZH 80、ItemNamesZH 90）。容器编号独立（管理器显示为 `9f5088c970f538a7`），不再与 DescrZH / ItemNamesZH 或其它 Mod 冲突。之前拆分的 `MasadaPriceCore.zip`、`MasadaPriceShips.zip`、`MasadaPriceBundle.zip` 已作废并被替换。
 
-## 本版规则
+## 计算规则
+
+以下公式中的 `round(x)` 表示四舍五入到整数（ROUND_HALF_UP），结果写入游戏内的 float32 字段；`clamp(x, 下限, 上限)` 表示把 `x` 限制在闭区间内；`min(a, b)` 取较小值。
+
+数据来源：`ItemData`（配方、建造点数、格宽、格高、堆叠、重量、科技等级、分类、链接表）、`ShipData`（舰船建造配方、建造点数、价格、舰级）、`TradeData`（阵营独占关系）、`DT_Asteroids` / `DT_AsteroidBelt`（开采难度、刷新权重）、`ModuleData` / `TurretData`（模块尺寸、炮塔尺寸）。
 
 ### 矿石
 
 ```text
-P0 = 50
-W_mine = 500 信用点 / 标准采掘器·秒
-C_mine = D / 150 × 500 = (10/3) × D
-s_R = 100%，R_cap = 10
-运输：θ=0.5/0.5，v_ref=0.04，w_ref=25，s_T=10%，clamp[-20%, +50%]
+采矿工时费 C_mine = 采矿工时费率 W_mine × 开采难度 D ÷ 标准效率 Q_mine
+标准效率 Q_mine = 基准开采难度 D_ref × 标准采掘效率 E_mine
+单件占用 v_ore = 格宽 GridWidth × 格高 GridHeight ÷ 最大堆叠 MaxStackSize
+运输复杂度 L_ore = 空间权重 θ_v × (v_ore ÷ 基准占用 v_ref_ore) + 重量权重 θ_w × (单件重量 Weight ÷ 基准重量 w_ref_ore)
+运输修正 r_transport = clamp(s_T × (L_ore − 1), r_transport_min, r_transport_max)
+区域刷新权重均值 A = (w_Aramat + w_Exodus + w_Harra) ÷ (刷新权重基准 W_belt × 刷新区域数 N_belt)
+刷新稀缺系数 R = min(R_cap, sqrt(1 ÷ A))
+刷新稀缺修正 r_rarity = s_R × (R − 1)
+矿石价格 P_ore = round((保底价格 P0 + C_mine) × (1 + r_transport) × (1 + r_rarity))
 ```
 
-新矿石价格：
+```text
+保底价格 P0 = 50
+采矿工时费率 W_mine = 500 信用点/(标准采掘器·秒)
+开采难度 D = 小行星表中该矿石对应的难度值（按矿石区分）
+基准开采难度 D_ref = 100
+标准采掘效率 E_mine = 1.5
+标准效率 Q_mine = D_ref × E_mine = 150
+空间权重 θ_v = 0.5
+重量权重 θ_w = 0.5
+基准占用 v_ref_ore = 0.04 格/堆叠
+基准重量 w_ref_ore = 25
+运输修正系数 s_T = 10%
+运输修正下限 r_transport_min = -20%
+运输修正上限 r_transport_max = +50%
+刷新区域数 N_belt = 3
+刷新权重基准 W_belt = 100
+刷新权重 w_Aramat、w_Exodus、w_Harra = 三混合矿带 Aramat、Exodus、Harra 中该矿石的相对刷新权重；无权重数据的矿石（如 Ice）A = 1
+稀缺修正系数 s_R = 100%
+稀缺上限 R_cap = 10
+```
+
+矿石不叠加产品级别、科技或阵营修正。新矿石价格：
 
 | 矿石 | 原价 | 新价 |
 | --- | ---: | ---: |
@@ -37,26 +66,80 @@ s_R = 100%，R_cap = 10
 | Galumite | 24000 | 12405 |
 | Hebalinazumtharain | 41500 | 15858 |
 
-### 产品
+### 制造产品（模块、炮塔、燃料、可部署物）
 
 ```text
-V_ref = 10 buildPoints/秒
-W_craft0 = 50 信用点/标准建造秒 → 工时费 = 5 × buildPoints
-挖矿 : 生产 = 500 : 50 = 10 : 1
-
-空间修正：v = 格数/堆叠，r_space = 5% × (v−1)，clamp[-20%, +100%]
-级别修正：步长 10%（舰船 Fighter 0% / Corvette 10% / Frigate 20% / Cruiser 30% / Capital 40%）
-炮塔：Small 5% / Medium 15% / Large 25% / Huge 35%
-受限模块：按 ModuleSizes 对应舰级
-通用模块：固定 +5%（按槽位×舰级出现频率加权约为 4.55%/4.53%）
-舰船：取消机库空间修正
-科技修正：T1 +15% / T2 +30% / T3 +50% / T4 +110% / T5 +170% / T6 +200%
-（燃料、可部署物不吃科技表）
+材料成本 M_T = Σ(配方数量 q_i,T × 矿石新价 P_ore,i)
+单位建造点数工时费 w_bp = 标准建造工时费率 W_craft0 ÷ 标准建造速度 V_ref = 5 信用点/buildPoint
+建造工时费 C_labor,T = w_bp × 建造点数 BP_T
+核心成本 core_T = M_T + C_labor,T
+单件占用 v = 格宽 GridWidth × 格高 GridHeight ÷ 最大堆叠 MaxStackSize
+空间修正 r_space = clamp(空间修正系数 s_S × (v − 1), r_space_min, r_space_max)
 ```
 
-### 燃料
+```text
+标准建造速度 V_ref = 10 buildPoints/秒
+标准建造工时费率 W_craft0 = 50 信用点/标准建造秒
+单位建造点数工时费 w_bp = W_craft0 ÷ V_ref = 5 信用点/buildPoint
+建造点数 BP_T = 对应科技等级 T 的建造点数（T1 取 BuildPointCost，T2～T6 取 BuildCostOverrides）
+配方数量 q_i,T = 对应科技等级 T 的配方中第 i 种矿石的消耗数量
+矿石新价 P_ore,i = 按矿石公式计算的该矿石新价
+空间修正系数 s_S = 5%
+空间修正下限 r_space_min = -20%
+空间修正上限 r_space_max = +100%
+最大堆叠 MaxStackSize = ItemData 行的最大堆叠；燃料按调整后的 10 计算
+```
 
-三种燃料 `MaxStackSize` 统一改为 10（Small 20→10，Large 5→10，Medium 不变）；沿用通用公式，**不额外加压缩率修正**。
+#### 级别修正
+
+```text
+受限模块 / 舰船：r_level = s_L × (L − 1)
+通用模块：r_level = r_uni
+炮塔：r_level = s_L × (L_turret − 1)
+```
+
+```text
+级别修正步长 s_L = 10%
+战斗机级别 L_Fighter = 1
+护卫艇级别 L_Corvette = 2
+护卫舰级别 L_Frigate = 3
+巡洋舰级别 L_Cruiser = 4
+主力舰级别 L_Capital = 5
+受限模块级别 L = 该模块 moduleSizes 对应的最高舰级级别（L_Fighter～L_Capital）
+通用模块级别修正 r_uni = 5%
+小型炮塔级别 L_Small = 1.5
+中型炮塔级别 L_Medium = 2.5
+大型炮塔级别 L_Large = 3.5
+巨型炮塔级别 L_Huge = 4.5
+```
+
+#### 科技修正
+
+```text
+r_tech,T = 对应科技等级的科技修正
+```
+
+```text
+T1 科技修正 r_tech,1 = 15%
+T2 科技修正 r_tech,2 = 30%
+T3 科技修正 r_tech,3 = 50%
+T4 科技修正 r_tech,4 = 110%
+T5 科技修正 r_tech,5 = 170%
+T6 科技修正 r_tech,6 = 200%
+```
+
+#### 按类别应用
+
+```text
+模块 / 炮塔 T 级价格 P_T = round(core_T × (1 + r_space) × (1 + r_level) × (1 + r_tech,T))
+BaseValue = P_1
+TechLevelPrices[T] = P_T（T = 1..6）
+
+燃料 / 可部署物价格 P = round(core_1 × (1 + r_space))
+（燃料与可部署物无科技等级，不乘级别、科技修正）
+```
+
+模块、炮塔、燃料、可部署物本体价格不乘阵营倍率。三种燃料的 `MaxStackSize` 统一改为 10（Small 20→10、Medium 10 不变、Large 5→10），空间修正中的 `MaxStackSize` 按调整后的 10 计算；第一版不额外加压缩率修正。
 
 | 燃料 | 堆叠 | 整组每格燃料 | 原价 | 新价 |
 | --- | ---: | ---: | ---: | ---: |
@@ -64,18 +147,56 @@ W_craft0 = 50 信用点/标准建造秒 → 工时费 = 5 × buildPoints
 | Medium | 10 | 25,000 | 2500 | 4411 |
 | Large | 10 | 55,556 | 12500 | 14788 |
 
+### 舰船
+
+```text
+材料成本 M_ship = Σ(建造配方数量 q_i × 矿石新价 P_ore,i)
+建造工时费 C_labor,ship = w_bp × 舰船建造点数 BP_ship
+核心成本 core_ship = M_ship + C_labor,ship
+级别修正 r_level,ship = s_L × (L_ship − 1)
+舰船价格 P_ship = round(core_ship × (1 + r_level,ship) × m_faction)
+```
+
+```text
+舰船配方数量 q_i = ShipData.BuildCost 中第 i 种矿石的消耗数量
+舰船建造点数 BP_ship = ShipData.BuildPointCost
+舰船级别 L_ship = 按 ShipData.SizeClass 取对应舰级级别（L_Fighter～L_Capital）
+阵营倍率 m_faction = 真特色取 m_true，广义特色取 m_broad，其余取 m_generic
+```
+
+舰船不计算空间/机库修正，也没有独立科技等级倍率；结果写入 `ShipData.Price`。零价舰船不修改。
+
 ### 阵营与蓝图
 
 ```text
-通用物品 100%；广义特色 110%；真特色 120%
-通用蓝图 = 10 × 物品最终价
-广义特色蓝图 = 11 × 物品最终价（基础价 × 12.1）
-真特色蓝图 = 12 × 物品最终价（基础价 × 14.4）
+物品目标价 P_item,target = round(P_item,1 × m_target)
+舰船目标价 P_ship,target = P_ship（舰船价已含阵营倍率）
+蓝图价格 P_blueprint = round(b_bp × P_target)
 ```
 
-- 真特色：Saidar / Sulaki 单一阵营独占的 8 艘船 + 8 张蓝图
-- 广义特色：Inari 舰船 4 艘 + 4 张蓝图；受限武器 Railgun 3 件 + PulseCannon 3 件及对应 6 张蓝图
-- 测试蓝图 `Blueprint_Ship_Fighter_Crab` 保持原值
+```text
+通用倍率 m_generic = 100%
+广义特色倍率 m_broad = 110%
+真特色倍率 m_true = 120%
+受限武器目标倍率 m_restricted = 110%（Railgun 3 件、PulseCannon 3 件）
+普通物品目标倍率 m_item = 100%
+通用蓝图倍数 b_generic = 10
+广义特色蓝图倍数 b_broad = 11
+真特色蓝图倍数 b_true = 12
+```
+
+- 真特色：单一阵营交易表独占的 8 艘 Saidar / Sulaki 舰船，以及对应的 8 张舰船蓝图。舰船价格乘 `m_true`，蓝图乘 `b_true`，等效于目标基础价的 `12 × 120% = 14.4×`。
+- 广义特色：4 艘 Inari 舰船及 4 张蓝图，以及受限武器 Railgun 3 件、PulseCannon 3 件及对应 6 张蓝图。舰船价格乘 `m_broad`，蓝图乘 `b_broad`，等效于目标基础价的 `11 × 110% = 12.1×`。
+- 其余通用物品与舰船：`m_generic`，蓝图乘 `b_generic`，等效于目标基础价的 `10×`。
+- 测试蓝图 `Blueprint_Ship_Fighter_Crab` 保持原值。
+
+### 不修改的内容
+
+- 非制造、非蓝图物品（`Item_Credits`、`Item_Commodities`、`Item_Food_Supplies`、`Item_Precious_Ingots`、`Item_DogTag`、`Item_DataLog_Bounty`、`Item_DataLog_BatoomasJournal`、`Item_Captain_Test`、`Item_Small_Testing_Afterburner`）
+- 6 个 Spinal 炮塔
+- 测试蓝图 `Blueprint_Ship_Fighter_Crab`
+- 零价舰船
+- 站点市场存档缓存 `StationItemPrice.BasePriceCredits`
 
 ## 校验结果
 

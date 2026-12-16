@@ -46,6 +46,15 @@ PRODUCT_SPACE_CLAMP = (Decimal("-0.20"), Decimal("1.00"))
 LEVEL_STEP = Decimal("0.10")
 UNIVERSAL_MODULE_LEVEL_MOD = Decimal("0.05")
 TECH_TABLE = [Decimal("0.15"), Decimal("0.30"), Decimal("0.50"), Decimal("1.10"), Decimal("1.70"), Decimal("2.00")]
+FUEL_REF_PER_CELL = Decimal("20000")   # Small: 2000 fuel * stack 10 / 1 cell
+FUEL_COMPRESS_SLOPE = Decimal("0.20")  # r_compress = 20% * (C - 1)
+# Bounty reward scheme A: continuous piecewise scaling by original credit value
+BOUNTY_LOW_BREAK = Decimal("100000")
+BOUNTY_HIGH_BREAK = Decimal("500000")
+BOUNTY_LOW_RATE = Decimal("1.75")
+BOUNTY_MID_RATE = Decimal("1.45")
+BOUNTY_HIGH_RATE = Decimal("1.30")
+BOUNTY_ROUND_STEP = Decimal("1000")
 RESTRICTED_WEAPON_ITEMS = {
     "Item_Railgun_Medium", "Item_Turret_Railgun_Large", "Item_Turret_Small_Railgun",
     "Item_PulseCannon_Medium", "Item_Turret_PulseCannon_Large", "Item_Turret_Small_PulseCannon",
@@ -92,6 +101,24 @@ def rh(x):
     # assets store prices as float32; report the actual value that will be read back
     f = struct.unpack("<f", struct.pack("<f", float(v)))[0]
     return int(round(f))
+
+
+def round_step(x, step):
+    step = D(step)
+    return int((D(x) / step).quantize(Decimal("1"), rounding=ROUND_HALF_UP) * step)
+
+
+def scale_bounty(x):
+    v = D(x)
+    if v <= BOUNTY_LOW_BREAK:
+        out = v * BOUNTY_LOW_RATE
+    elif v <= BOUNTY_HIGH_BREAK:
+        out = BOUNTY_LOW_BREAK * (BOUNTY_LOW_RATE - BOUNTY_MID_RATE) + v * BOUNTY_MID_RATE
+    else:
+        out = (BOUNTY_LOW_BREAK * (BOUNTY_LOW_RATE - BOUNTY_MID_RATE)
+               + BOUNTY_HIGH_BREAK * (BOUNTY_MID_RATE - BOUNTY_HIGH_RATE)
+               + v * BOUNTY_HIGH_RATE)
+    return round_step(out, BOUNTY_ROUND_STEP)
 
 
 def clamp(x, lo_hi):
@@ -144,6 +171,7 @@ def build():
     items = json.load(open(os.path.join(TOOLS, "reports", "items.json"), encoding="utf-8"))
     ships = json.load(open(os.path.join(TOOLS, "reports", "ships.json"), encoding="utf-8"))
     trades = json.load(open(os.path.join(TOOLS, "reports", "trades.json"), encoding="utf-8"))
+    bounty_tables = json.load(open(os.path.join(TOOLS, "reports", "bounty_tables.json"), encoding="utf-8"))["tables"]
     catalog_meta = parse_catalog_meta()
 
     item_by_row = {r["__row"]: r for r in items}
@@ -361,7 +389,14 @@ def build():
             labor = bp / V_REF * W_CRAFT0
             core = mat + labor
             fac, tier = item_faction(row)
-            new_price = rh(core * (D(1) + rs) * fac)
+            r_compress = Decimal(0)
+            if cat == "EItemCategory::Ic_Fuel":
+                fuel_amount = D(r.get("FuelAmount", 0))
+                cells = Decimal(gw * gh)
+                per_cell = fuel_amount * D(stack_new) / cells if cells > 0 else Decimal(0)
+                compression_ratio = per_cell / FUEL_REF_PER_CELL
+                r_compress = FUEL_COMPRESS_SLOPE * (compression_ratio - D(1))
+            new_price = rh(core * (D(1) + rs) * (D(1) + r_compress) * fac)
             craftable_t1_price[row] = new_price
             upd = item_updates.setdefault(table, {}).setdefault(row, {})
             upd["BaseValue"] = new_price
@@ -369,7 +404,10 @@ def build():
                 upd["MaxStack"] = stack_new
             old_ore = {x["__row"]: x["BaseValue"] for x in items if x["Category"] == "EItemCategory::Ic_Ore"}
             old_mat = sum(D(q) * D(old_ore[k]) for k, q in cost.items())
-            add_price_row("fuel" if cat == "EItemCategory::Ic_Fuel" else "deployable", table, row, 0, r["BaseValue"], new_price, mat_old=float(old_mat), mat_new=float(mat), labor=float(labor), rs=float(rs), rl=0.0, rt=0.0, fac=float(fac), note=f"stack {stack_old}->{stack_new}, tier={tier}" if stack_new != stack_old else f"stack unchanged, tier={tier}")
+            note = (f"stack {stack_old}->{stack_new}" if stack_new != stack_old else "stack unchanged") + f", tier={tier}"
+            if cat == "EItemCategory::Ic_Fuel":
+                note += f", compress={float(r_compress) * 100:.2f}%"
+            add_price_row("fuel" if cat == "EItemCategory::Ic_Fuel" else "deployable", table, row, 0, r["BaseValue"], new_price, mat_old=float(old_mat), mat_new=float(mat), labor=float(labor), rs=float(rs), rl=0.0, rt=0.0, fac=float(fac), note=note)
 
     # blueprints
     for row, r in item_by_row.items():
@@ -406,6 +444,23 @@ def build():
         upd["BaseValue"] = new_price
         add_price_row("blueprint", r["__table"], row, 0, r["BaseValue"], new_price, fac=float(mult), note=f"target={target}({target_kind}), tier={tier}, mult={mult}")
 
+    # ---------------- bounty tables (scheme A, continuous piecewise scaling) ----------------
+    bounty_updates = {}
+    bounty_rows_report = []
+    for table, tinfo in sorted(bounty_tables.items()):
+        rupd = {}
+        for r in tinfo["rows"]:
+            row = r["row"]
+            old_min = int(round(float(r["min"])))
+            old_max = int(round(float(r["max"])))
+            new_min = scale_bounty(old_min)
+            new_max = scale_bounty(old_max)
+            rupd[row] = {"Min": new_min, "Max": new_max}
+            bounty_rows_report.append(dict(table=table, row=row, old_min=old_min, old_max=old_max, new_min=new_min, new_max=new_max))
+        bounty_updates[table] = {"path": tinfo["path"], "rows": rupd}
+    if not bounty_updates:
+        errors.append("no bounty tables loaded")
+
     if errors:
         print("BUILD ERRORS:")
         for e in errors:
@@ -414,7 +469,7 @@ def build():
 
     # ---------------- write reports ----------------
     # expected values json for validator
-    expected = {"items": item_updates, "ships": ship_updates}
+    expected = {"items": item_updates, "ships": ship_updates, "bounties": bounty_updates}
     with open(os.path.join(REPORTS, "expected_values.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(expected, f, ensure_ascii=False, indent=1)
 
@@ -424,11 +479,19 @@ def build():
         for pr in price_rows:
             w.writerow(pr)
 
+    with open(os.path.join(REPORTS, "bounty_table.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["table", "row", "old_min", "old_max", "new_min", "new_max"], lineterminator="\n")
+        w.writeheader()
+        for br in bounty_rows_report:
+            w.writerow(br)
+
     summary = {
         "constants": {
             "ore": {"P0": float(ORE_P0), "W_mine": float(W_MINE), "s_R": float(ORE_S_R), "R_cap": float(ORE_R_CAP), "s_T": float(ORE_S_T), "transport_clamp": [float(x) for x in ORE_CLAMP]},
             "product": {"V_ref": float(V_REF), "W_craft0": float(W_CRAFT0), "s_S": float(PRODUCT_S_SPACE), "space_clamp": [float(x) for x in PRODUCT_SPACE_CLAMP], "level_step": float(LEVEL_STEP), "universal_module_level": float(UNIVERSAL_MODULE_LEVEL_MOD), "tech_table": [float(x) for x in TECH_TABLE]},
             "fuel_stack": FUEL_STACK,
+            "fuel_compress": {"ref_per_cell": float(FUEL_REF_PER_CELL), "slope": float(FUEL_COMPRESS_SLOPE)},
+            "bounty": {"low_break": int(BOUNTY_LOW_BREAK), "high_break": int(BOUNTY_HIGH_BREAK), "low_rate": float(BOUNTY_LOW_RATE), "mid_rate": float(BOUNTY_MID_RATE), "high_rate": float(BOUNTY_HIGH_RATE), "round_step": int(BOUNTY_ROUND_STEP)},
             "faction": {"true_ships": true_ships, "true_blueprints": true_blueprints, "broad_ships": broad_ships, "restricted_items": restricted_items},
             "mod_name": MOD_NAME,
         },
@@ -439,6 +502,8 @@ def build():
             "tables_items": len(item_updates),
             "ship_rows_updated": sum(len(v) for v in ship_updates.values()),
             "tables_ships": len(ship_updates),
+            "bounty_rows_updated": sum(len(v["rows"]) for v in bounty_updates.values()),
+            "tables_bounties": len(bounty_updates),
             "price_rows": len(price_rows),
         },
     }
@@ -613,12 +678,68 @@ def build():
         shutil.copyfile(src, os.path.join(WORK_MERGED, "chunks", cid))
         mman["chunk_paths"][cid] = path
         merged_added.append(os.path.basename(path))
+
+    # ---------------- patch base bounty tables and merge into container ----------------
+    base_utoc = os.path.join(TOOLS, "BasePaks", "Masada-Windows.utoc")
+    res = subprocess.run([RETOC, "list", "--path", base_utoc], capture_output=True, text=True, errors="replace")
+    if res.returncode != 0:
+        raise RuntimeError("retoc list base failed: " + res.stderr[:500])
+    base_chunk_by_path = {}
+    for line in res.stdout.splitlines():
+        parts = line.split(None, 3)
+        if len(parts) >= 4 and parts[2] == "ExportBundleData":
+            p = parts[3].strip().replace("\\", "/")
+            if p.startswith("../../../"):
+                p = p[9:]
+            base_chunk_by_path[p] = parts[1]
+    bounty_diff_report = []
+    merged_bounty_added = []
+    for table, tinfo in sorted(bounty_tables.items()):
+        rel_path = tinfo["path"].replace("\\", "/")
+        cid = base_chunk_by_path.get(rel_path)
+        if not cid:
+            raise RuntimeError(f"bounty table {table} not found in base container: {rel_path}")
+        if cid in mman["chunk_paths"]:
+            raise RuntimeError(f"bounty chunk collision {table} {cid}")
+        raw_path = os.path.join(TOOLS, "raw_base", *rel_path.split("/"))
+        raw0 = open(raw_path, "rb").read()
+        raw = bytearray(raw0)
+        upd_rows = bounty_updates[table]["rows"]
+        groups = collections.defaultdict(list)
+        for r in tinfo["rows"]:
+            row = r["row"]
+            old_min = int(round(float(r["min"])))
+            old_max = int(round(float(r["max"])))
+            groups[(old_min, old_max)].append(row)
+        expected_diffs = set()
+        for (old_min, old_max), rows in groups.items():
+            pat = struct.pack("<ii", old_min, old_max)
+            occ = [m.start() for m in re.finditer(re.escape(pat), raw0)]
+            if len(occ) != len(rows):
+                raise RuntimeError(f"bounty {table} pattern mismatch rows={len(rows)} occ={len(occ)} pair=({old_min},{old_max})")
+            new_min = upd_rows[rows[0]]["Min"]
+            new_max = upd_rows[rows[0]]["Max"]
+            new_pat = struct.pack("<ii", new_min, new_max)
+            for off in occ:
+                raw[off:off + 8] = new_pat
+                for b in range(8):
+                    expected_diffs.add(off + b)
+        actual_diffs = {i for i, (a, b) in enumerate(zip(raw0, raw)) if a != b}
+        if not actual_diffs.issubset(expected_diffs):
+            raise RuntimeError(f"bounty {table} unexpected diffs")
+        if actual_diffs:
+            open(os.path.join(WORK_MERGED, "chunks", cid), "wb").write(bytes(raw))
+            mman["chunk_paths"][cid] = "../../../" + rel_path
+            merged_bounty_added.append(os.path.basename(rel_path))
+        bounty_diff_report.append((table, len(tinfo["rows"]), len(actual_diffs)))
+
     with open(mman_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(mman, f, ensure_ascii=False, indent=1)
     merged_header_files = [f for f in os.listdir(os.path.join(WORK_MERGED, "chunks"))
                            if f.endswith("00000006") and len(f) == 24]
-    if len(mman["chunk_paths"]) != 38 or len(merged_header_files) != 1:
-        raise RuntimeError(f"merged chunk count unexpected: pkgs={len(mman['chunk_paths'])} headers={merged_header_files}")
+    expected_pkgs = 38 + len(bounty_tables)
+    if len(mman["chunk_paths"]) != expected_pkgs or len(merged_header_files) != 1 or len(merged_bounty_added) != len(bounty_tables):
+        raise RuntimeError(f"merged chunk count unexpected: pkgs={len(mman['chunk_paths'])} expected={expected_pkgs} headers={merged_header_files} bounty={len(merged_bounty_added)}")
 
     # ---------------- pack single merged container with unique container id + matching header chunk ----------------
     def pack_unique(work, out_utoc):
@@ -671,8 +792,10 @@ def build():
     build_report = {
         "item_diffs": item_diff_report,
         "ship_diffs": ship_diff_report,
+        "bounty_diffs": bounty_diff_report,
         "synced_overlapping_item_chunks": sync_count,
         "merged_extra_chunks": merged_added,
+        "merged_bounty_chunks": merged_bounty_added,
         "merged_packages": len(mman["chunk_paths"]),
         "container_id": f"{merged_cid:016x}",
         "container_header_chunk": merged_header,

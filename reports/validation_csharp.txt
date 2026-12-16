@@ -1,4 +1,4 @@
-checks=767 mismatches=0
+checks=1035 mismatches=0
 OK PriceCore DT_Items_Ore_ModuleOre: rows=6 expected_updates=6
 OK PriceCore DT_Items_Ore_ShipOre: rows=6 expected_updates=6
 OK PriceCore DT_Items_Deployables: rows=2 expected_updates=2
@@ -69,6 +69,28 @@ OK DefaultResolve DT_Ship_Stats_Corvettes: rows=7 expected_updates=7
 OK DefaultResolve DT_Ship_Stats_Cruisers: rows=5 expected_updates=5
 OK DefaultResolve DT_Ship_Stats_Fighters: rows=10 expected_updates=10
 OK DefaultResolve DT_Ship_Stats_Frigates: rows=8 expected_updates=8
+OK BountyCore DT_Encampments_Sulaki: rows=6 expected_updates=6
+OK BountyCore DT_Squads_Aramat_Exiles: rows=3 expected_updates=3
+OK BountyCore DT_Squads_Aramat_Mosashi: rows=7 expected_updates=7
+OK BountyCore DT_Squads_Aramat_Sulaki: rows=8 expected_updates=7
+OK BountyCore DT_Squads_Exodus_DustRaiders: rows=6 expected_updates=6
+OK BountyCore DT_Squads_Exodus_Exiles: rows=3 expected_updates=3
+OK BountyCore DT_Squads_Exodus_Sulaki: rows=11 expected_updates=10
+OK BountyCore DT_Squads_Harra_DustRaiders: rows=5 expected_updates=5
+OK BountyCore DT_Squads_Harra_Exiles: rows=7 expected_updates=7
+OK BountyCore DT_Squads_Harra_Mosashi: rows=7 expected_updates=7
+OK BountyCore DT_Squads_Harra_Sulaki: rows=6 expected_updates=6
+OK BountyDefaultResolve DT_Encampments_Sulaki: rows=6 expected_updates=6
+OK BountyDefaultResolve DT_Squads_Aramat_Exiles: rows=3 expected_updates=3
+OK BountyDefaultResolve DT_Squads_Aramat_Mosashi: rows=7 expected_updates=7
+OK BountyDefaultResolve DT_Squads_Aramat_Sulaki: rows=8 expected_updates=7
+OK BountyDefaultResolve DT_Squads_Exodus_DustRaiders: rows=6 expected_updates=6
+OK BountyDefaultResolve DT_Squads_Exodus_Exiles: rows=3 expected_updates=3
+OK BountyDefaultResolve DT_Squads_Exodus_Sulaki: rows=11 expected_updates=10
+OK BountyDefaultResolve DT_Squads_Harra_DustRaiders: rows=5 expected_updates=5
+OK BountyDefaultResolve DT_Squads_Harra_Exiles: rows=7 expected_updates=7
+OK BountyDefaultResolve DT_Squads_Harra_Mosashi: rows=7 expected_updates=7
+OK BountyDefaultResolve DT_Squads_Harra_Sulaki: rows=6 expected_updates=6
 OK PriceShips(overlap) DT_Blueprint_Armor_Hull: rows=21 expected_updates=21
 DESC PriceCore DT_Items/Item_Fuel_Large: cjk=True raw={"Namespace":"MasadaAdditionalDescriptions","Key":"Desc_Item_Fuel_Large","SourceString":"大型燃料电池。可为舰船补充燃料，常用于长途航行。\n巡航时燃料消耗得更快。","LocalizedString":"大型燃料电池。可为舰船补充燃料，常用于长途航行。\n巡航时燃料消耗
 DESC PriceCore DT_Blueprint_Armor_Hull/Blueprint_25mm_Armor_Plating: cjk=True raw={"Namespace":"MasadaAdditionalDescriptions","Key":"Desc_Blueprint_25mm_Armor_Plating","SourceString":"战机装甲板的制造图纸。\n装上后可提高装甲值。\n重型板材会增加机身质量。","LocalizedString":"战机装甲板的制造图纸。\n装上后可提高装

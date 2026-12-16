@@ -54,10 +54,10 @@
     "MaxStack": 10
    },
    "Item_Fuel_Medium": {
-    "BaseValue": 4411
+    "BaseValue": 4632
    },
    "Item_Fuel_Large": {
-    "BaseValue": 14788,
+    "BaseValue": 20046,
     "MaxStack": 10
    }
   },
@@ -1142,13 +1142,13 @@
     "BaseValue": 13700
    },
    "Item_BPC_Fuel_Medium": {
-    "BaseValue": 44110
+    "BaseValue": 46320
    },
    "Blueprint_Deployable_Cruise_Bubble": {
     "BaseValue": 1117200
    },
    "Blueprint_Fuel_Large": {
-    "BaseValue": 147880
+    "BaseValue": 200460
    },
    "Blueprint_Deployable_Cruise_Bubble_Small": {
     "BaseValue": 458850
@@ -1665,6 +1665,331 @@
    },
    "Frigate_Flak_Inari_Uchigatana": {
     "Price": 211993
+   }
+  }
+ },
+ "bounties": {
+  "DT_Encampments_Sulaki": {
+   "path": "Masada/Content/_Game/Data/Squads/Encampments/DT_Encampments_Sulaki.uasset",
+   "rows": {
+    "Sulaki_Encampment_Tier_1_Leader": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Sulaki_Encampment_Tier_2_Leader": {
+     "Min": 755000,
+     "Max": 885000
+    },
+    "Sulaki_Encampment_Tier_3_Leader": {
+     "Min": 1145000,
+     "Max": 1405000
+    },
+    "Sulaki_Encampment_Tier_4_Leader": {
+     "Min": 2055000,
+     "Max": 2445000
+    },
+    "Sulaki_Encampment_Tier_5_Leader": {
+     "Min": 3355000,
+     "Max": 4005000
+    },
+    "Sulaki_Encampment_Tier_6_Leader": {
+     "Min": 6605000,
+     "Max": 7905000
+    }
+   }
+  },
+  "DT_Squads_Aramat_Exiles": {
+   "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Exiles.uasset",
+   "rows": {
+    "Squad_Tier4_Frigate_Raiders": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_War_Band": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Battle_Fleet": {
+     "Min": 465000,
+     "Max": 538000
+    }
+   }
+  },
+  "DT_Squads_Aramat_Mosashi": {
+   "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Mosashi.uasset",
+   "rows": {
+    "Squad_Tier1_Fighter_Gang": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Raider_Pack": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Corvette_Raiders": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_Frigate_Raiders": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_War_Band": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Battle_Fleet": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Boss_Cruiser_Kurogane": {
+     "Min": 8555000,
+     "Max": 9855000
+    }
+   }
+  },
+  "DT_Squads_Aramat_Sulaki": {
+   "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Sulaki.uasset",
+   "rows": {
+    "Squad_Fighters_BeltHunters": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Corvettes_Roamer": {
+     "Min": 204000,
+     "Max": 210000
+    },
+    "Solo_Frigate_Assault": {
+     "Min": 233000,
+     "Max": 248000
+    },
+    "Squad_Support_Mixed": {
+     "Min": 291000,
+     "Max": 306000
+    },
+    "Squad_Support_Assault": {
+     "Min": 378000,
+     "Max": 393000
+    },
+    "Boss_Frigate_Vashtak": {
+     "Min": 1080000,
+     "Max": 1145000
+    },
+    "Boss_Capital_Neroham": {
+     "Min": 13105000,
+     "Max": 15705000
+    }
+   }
+  },
+  "DT_Squads_Exodus_DustRaiders": {
+   "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_DustRaiders.uasset",
+   "rows": {
+    "Solo_Fighter_BeltHunter": {
+     "Min": 70000,
+     "Max": 77000
+    },
+    "Squads_Fighters_BeltHunter_0": {
+     "Min": 140000,
+     "Max": 147000
+    },
+    "Solo_Corvette_Brute": {
+     "Min": 175000,
+     "Max": 190000
+    },
+    "Squad_Corvttes_Brutes": {
+     "Min": 175000,
+     "Max": 190000
+    },
+    "Squad_Mixed_FC_Roamers": {
+     "Min": 204000,
+     "Max": 207000
+    },
+    "Boss_Mixed_FCF_Guard": {
+     "Min": 885000,
+     "Max": 885000
+    }
+   }
+  },
+  "DT_Squads_Exodus_Exiles": {
+   "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_Exiles.uasset",
+   "rows": {
+    "Squad_Tier1_Fighter_Gang": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Raider_Pack": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Corvette_Raiders": {
+     "Min": 123000,
+     "Max": 140000
+    }
+   }
+  },
+  "DT_Squads_Exodus_Sulaki": {
+   "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_Sulaki.uasset",
+   "rows": {
+    "Squad_Fighters_BeltHunters": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Solo_Fighter_Aratak": {
+     "Min": 105000,
+     "Max": 109000
+    },
+    "Squad_Fighters_BubbleCampers": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Corvettes_Roamer": {
+     "Min": 204000,
+     "Max": 210000
+    },
+    "Solo_Frigate_Assault": {
+     "Min": 233000,
+     "Max": 248000
+    },
+    "Squad_Support_Mixed": {
+     "Min": 291000,
+     "Max": 306000
+    },
+    "Squad_Support_Assault": {
+     "Min": 378000,
+     "Max": 393000
+    },
+    "Boss_Fighter_Ithrak": {
+     "Min": 610000,
+     "Max": 683000
+    },
+    "Boss_Corvette_Gorrath": {
+     "Min": 885000,
+     "Max": 950000
+    },
+    "Boss_Frigate_Selmadra": {
+     "Min": 1405000,
+     "Max": 1535000
+    }
+   }
+  },
+  "DT_Squads_Harra_DustRaiders": {
+   "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_DustRaiders.uasset",
+   "rows": {
+    "Solo_Fighter_BeltHunter": {
+     "Min": 70000,
+     "Max": 77000
+    },
+    "Squads_Fighters_BeltHunter_0": {
+     "Min": 140000,
+     "Max": 147000
+    },
+    "Solo_Corvette_Brute": {
+     "Min": 175000,
+     "Max": 190000
+    },
+    "Squad_Corvttes_Brutes": {
+     "Min": 175000,
+     "Max": 190000
+    },
+    "Squad_Mixed_FC_Roamers": {
+     "Min": 204000,
+     "Max": 207000
+    }
+   }
+  },
+  "DT_Squads_Harra_Exiles": {
+   "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Exiles.uasset",
+   "rows": {
+    "Squad_Tier1_Fighter_Gang": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Raider_Pack": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Corvette_Raiders": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_Frigate_Raiders": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_War_Band": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Battle_Fleet": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Boss_Frigate_Sayf": {
+     "Min": 7905000,
+     "Max": 9205000
+    }
+   }
+  },
+  "DT_Squads_Harra_Mosashi": {
+   "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Mosashi.uasset",
+   "rows": {
+    "Squad_Tier1_Fighter_Gang": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Raider_Pack": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Corvette_Raiders": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_Frigate_Raiders": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_War_Band": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Battle_Fleet": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Boss_Cruiser_Kurogane": {
+     "Min": 8555000,
+     "Max": 9855000
+    }
+   }
+  },
+  "DT_Squads_Harra_Sulaki": {
+   "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Sulaki.uasset",
+   "rows": {
+    "Squad_Fighters_BeltHunters": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Fighters_BubbleCampers": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Corvettes_Roamer": {
+     "Min": 204000,
+     "Max": 210000
+    },
+    "Solo_Frigate_Assault": {
+     "Min": 233000,
+     "Max": 248000
+    },
+    "Squad_Support_Mixed": {
+     "Min": 291000,
+     "Max": 306000
+    },
+    "Squad_Support_Assault": {
+     "Min": 378000,
+     "Max": 393000
+    }
    }
   }
  }

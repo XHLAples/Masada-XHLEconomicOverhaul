@@ -178,6 +178,63 @@
    27
   ]
  ],
+ "bounty_diffs": [
+  [
+   "DT_Encampments_Sulaki",
+   6,
+   36
+  ],
+  [
+   "DT_Squads_Aramat_Exiles",
+   3,
+   18
+  ],
+  [
+   "DT_Squads_Aramat_Mosashi",
+   7,
+   39
+  ],
+  [
+   "DT_Squads_Aramat_Sulaki",
+   7,
+   42
+  ],
+  [
+   "DT_Squads_Exodus_DustRaiders",
+   6,
+   36
+  ],
+  [
+   "DT_Squads_Exodus_Exiles",
+   3,
+   15
+  ],
+  [
+   "DT_Squads_Exodus_Sulaki",
+   10,
+   60
+  ],
+  [
+   "DT_Squads_Harra_DustRaiders",
+   5,
+   30
+  ],
+  [
+   "DT_Squads_Harra_Exiles",
+   7,
+   39
+  ],
+  [
+   "DT_Squads_Harra_Mosashi",
+   7,
+   39
+  ],
+  [
+   "DT_Squads_Harra_Sulaki",
+   6,
+   36
+  ]
+ ],
  "synced_overlapping_item_chunks": 18,
  "merged_extra_chunks": [
   "DT_Ship_Stats_Capitals.uasset",
@@ -187,7 +244,20 @@
   "DT_Ship_Stats_Corvettes.uasset",
   "DT_Ship_Stats_Cruisers.uasset"
  ],
- "merged_packages": 38,
+ "merged_bounty_chunks": [
+  "DT_Encampments_Sulaki.uasset",
+  "DT_Squads_Aramat_Exiles.uasset",
+  "DT_Squads_Aramat_Mosashi.uasset",
+  "DT_Squads_Aramat_Sulaki.uasset",
+  "DT_Squads_Exodus_DustRaiders.uasset",
+  "DT_Squads_Exodus_Exiles.uasset",
+  "DT_Squads_Exodus_Sulaki.uasset",
+  "DT_Squads_Harra_DustRaiders.uasset",
+  "DT_Squads_Harra_Exiles.uasset",
+  "DT_Squads_Harra_Mosashi.uasset",
+  "DT_Squads_Harra_Sulaki.uasset"
+ ],
+ "merged_packages": 49,
  "container_id": "4a46d325b7f9ac56",
  "container_header_chunk": "56acf9b725d3464a00000006",
  "final_files": [

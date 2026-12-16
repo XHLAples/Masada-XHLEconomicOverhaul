@@ -13,13 +13,13 @@ DIST = os.path.join(PROJECT, "dist")
 MOD = {
     "id": "XHLEconomicOverhaul",
     "src_stem": "Masada-Windows_XHLEconomicOverhaul_99_P",
-    "manifest": "Masada Playtest 27304004 / XHL Economic Overhaul (single merged mod: ores, modules, turrets, fuel, deployables, blueprints, ships) / requires matching .utoc and .ucas\n",
+    "manifest": "Masada Playtest 27304004 / XHL Economic Overhaul (XHL经济大修) (single merged mod: ores, modules, turrets, fuel compression, deployables, blueprints, ships, bounty rewards) / requires matching .utoc and .ucas\n",
     "meta": {
         "id": "XHLEconomicOverhaul",
-        "title": "XHL Economic Overhaul",
+        "title": "XHL经济大修",
         "version": "1.1.0",
         "type": "pak",
-        "description": "XHL Economic Overhaul：单容器合并版，重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；调整燃料堆叠（三种均为10）。基于当前中文本地化数据表，需排在中文资源包之上。适配 Build 27304004。",
+        "description": "XHL Economic Overhaul（XHL经济大修）：单容器合并版，重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；燃料堆叠统一为10并加入压缩修正；按方案A分段上调赏金信用点。基于当前中文本地化数据表，需排在中文资源包之上。适配 Build 27304004。",
         "authors": ["XHLAples"],
         "builds": ["27304004"],
         "priority": 99,

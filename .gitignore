@@ -1,0 +1,23 @@
+# Local toolchain and extracted game data
+_tools/
+work_items/
+work_ships/
+work_merged/
+test_paks/
+
+# Build outputs and release archives
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,756 @@
+kind,table,row,tech,old,new,ratio,material_old,material_new,labor,space_mod,level_mod,tech_mod,faction_mod,note
+ore,DT_Items_Ore_ModuleOre,Item_Ore_Tratinite,0,100.0,149,1.49,,,,,,,,"D=25.0, mine=83.3, transport=-9.68%, rarity=23.40%"
+ore,DT_Items_Ore_ModuleOre,Item_Ore_Blumanite,0,2750.0,2179,0.7923636363636364,,,,,,,,"D=350.0, mine=1166.7, transport=-1.00%, rarity=80.90%"
+ore,DT_Items_Ore_ModuleOre,Item_Ore_Salican,0,600.0,476,0.7933333333333333,,,,,,,,"D=47.0, mine=156.7, transport=-8.88%, rarity=152.75%"
+ore,DT_Items_Ore_ModuleOre,Item_Ore_Galumite,0,24000.0,12405,0.516875,,,,,,,,"D=1070.0, mine=3566.7, transport=-2.00%, rarity=250.00%"
+ore,DT_Items_Ore_ModuleOre,Item_Ore_Hebalinazumtharain,0,41500.0,15858,0.38212048192771086,,,,,,,,"D=1040.0, mine=3466.7, transport=-9.47%, rarity=398.14%"
+ore,DT_Items_Ore_ModuleOre,Item_Ore_Rokannite,0,7200.0,2979,0.41375,,,,,,,,"D=135.0, mine=450.0, transport=-9.84%, rarity=560.82%"
+ore,DT_Items_Ore_ShipOre,Item_Ice,0,133.33333,122,0.9150000228750006,,,,,,,,"D=19.2, mine=63.9, transport=7.25%, rarity=0.00%"
+ore,DT_Items_Ore_ShipOre,Item_Bastal,0,300.0,383,1.2766666666666666,,,,,,,,"D=100.0, mine=333.3, transport=0.00%, rarity=0.00%"
+ore,DT_Items_Ore_ShipOre,Item_Corund,0,700.0,719,1.0271428571428571,,,,,,,,"D=130.0, mine=433.3, transport=-1.00%, rarity=50.36%"
+ore,DT_Items_Ore_ShipOre,Item_Dexalate,0,300.0,306,1.02,,,,,,,,"D=32.0, mine=106.7, transport=-9.07%, rarity=115.02%"
+ore,DT_Items_Ore_ShipOre,Item_Vulspar,0,8000.0,6471,0.808875,,,,,,,,"D=470.0, mine=1566.7, transport=30.50%, rarity=206.71%"
+ore,DT_Items_Ore_ShipOre,Item_Hephite,0,4250.0,6329,1.4891764705882353,,,,,,,,"D=140.0, mine=466.7, transport=22.50%, rarity=900.00%"
+ship,DT_Ship_Stats_Capitals,Capital_Battleship_Sulaki_Nashak,0,8349900.0,9640810,1.1546018515191798,6423000.0,6694293.0,192000.0,0.0,0.4,0.0,1.0,"tier=generic, bp=38400.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Sulaki_Heavy,0,25480.0,52409,2.0568681318681317,19600.0,21704.0,18000.0,0.0,0.1,0.0,1.2,"tier=true, bp=3600.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Orunai_Heavy_Shepperd,0,33800.0,52470,1.5523668639053254,26000.0,29700.0,18000.0,0.0,0.1,0.0,1.0,"tier=generic, bp=3600.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Bedulin_Worker_Amil,0,29770.0,47732,1.6033590863285185,22900.0,25393.0,18000.0,0.0,0.1,0.0,1.0,"tier=generic, bp=3600.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Bedulin_Support_Shafi,0,21190.0,40769,1.9239735724398301,16300.0,19063.0,18000.0,0.0,0.1,0.0,1.0,"tier=generic, bp=3600.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Bedulin_Heavy_Qaddaf,0,21970.0,41036,1.8678197542102868,16900.0,19305.0,18000.0,0.0,0.1,0.0,1.0,"tier=generic, bp=3600.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Inari_Heavy_Wakizashi,0,25870.0,49773,1.9239659837649787,19900.0,23135.0,18000.0,0.0,0.1,0.0,1.1,"tier=broad, bp=3600.0"
+ship,DT_Ship_Stats_Corvettes,Corvette_Saidar_Gunship_Acolytus,0,25220.0,52533,2.0829896907216496,19400.0,21798.0,18000.0,0.0,0.1,0.0,1.2,"tier=true, bp=3600.0"
+ship,DT_Ship_Stats_Cruisers,Cruiser_Inari_Destroyer_Odachi,0,1561430.0,1782434,1.1415394862401773,1201100.0,1150457.0,96000.0,0.0,0.3,0.0,1.1,"tier=broad, bp=19200.0"
+ship,DT_Ship_Stats_Cruisers,Small_Capital_Bedulin_Freighter_Zamila,0,942890.0,1053536,1.1173477287912694,725300.0,714412.0,96000.0,0.0,0.3,0.0,1.0,"tier=generic, bp=19200.0"
+ship,DT_Ship_Stats_Cruisers,Small_Capital_Bedulin_Light_Carrier_Hijin,0,1424670.0,1493207,1.0481072809843683,1095900.0,1052621.0,96000.0,0.0,0.3,0.0,1.0,"tier=generic, bp=19200.0"
+ship,DT_Ship_Stats_Cruisers,Small_Capital_Bedulin_Destroyer_Samum,0,1424670.0,1493207,1.0481072809843683,1095900.0,1052621.0,96000.0,0.0,0.3,0.0,1.0,"tier=generic, bp=19200.0"
+ship,DT_Ship_Stats_Cruisers,Cruiser_Scrapper_Light_Carrier_Carrion,0,1365000.0,1440095,1.055014652014652,1053700.0,1011765.0,96000.0,0.0,0.3,0.0,1.0,"tier=generic, bp=19200.0"
+ship,DT_Ship_Stats_Fighters,Figher_Orunai_LightWorker_Tiller,0,7800.0,16660,2.135897435897436,6000.0,7660.0,9000.0,0.0,0.0,0.0,1.0,"tier=generic, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Sulaki_Interceptor_Skiv,0,9750.0,22290,2.286153846153846,7500.0,9575.0,9000.0,0.0,0.0,0.0,1.2,"tier=true, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Bedulin_Interceptor_Sayyaf,0,10920.0,19724,1.8062271062271062,8400.0,10724.0,9000.0,0.0,0.0,0.0,1.0,"tier=generic, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Bedulin_Scout_Dalil,0,8580.0,17426,2.031002331002331,6600.0,8426.0,9000.0,0.0,0.0,0.0,1.0,"tier=generic, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Inari_Interceptor_Tanto,0,10530.0,21275,2.020417853751187,8100.0,10341.0,9000.0,0.0,0.0,0.0,1.1,"tier=broad, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Saidar_Interceptor_Lector,0,10140.0,22750,2.2435897435897436,7800.0,9958.0,9000.0,0.0,0.0,0.0,1.2,"tier=true, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Saidar_Bomber_Libator,0,16250.0,31230,1.9218461538461538,12500.0,17025.0,9000.0,0.0,0.0,0.0,1.2,"tier=true, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Drones_Interceptor_Prowler,0,15600.0,24320,1.558974358974359,12000.0,15320.0,9000.0,0.0,0.0,0.0,1.0,"tier=generic, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Figher_Scrapper_Raven,0,7800.0,16660,2.135897435897436,6000.0,7660.0,9000.0,0.0,0.0,0.0,1.0,"tier=generic, bp=1800.0"
+ship,DT_Ship_Stats_Fighters,Fighter_Orunai_Hound,0,11700.0,19724,1.685811965811966,8400.0,10724.0,9000.0,0.0,0.0,0.0,1.0,"tier=generic, bp=1800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Support_Orunai_Oxcart,0,160030.0,225689,1.4102918202836967,123100.0,134074.0,54000.0,0.0,0.2,0.0,1.0,"tier=generic, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Transport_Orunai_Oxen,0,115180.0,184500,1.6018405973259247,88600.0,99750.0,54000.0,0.0,0.2,0.0,1.0,"tier=generic, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Support_Sulaki_Madar,0,180050.0,286744,1.5925798389336296,138500.0,145128.0,54000.0,0.0,0.2,0.0,1.2,"tier=true, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Assault_Sulaki_Ratakin,0,144040.0,247182,1.7160649819494584,110800.0,117654.0,54000.0,0.0,0.2,0.0,1.2,"tier=true, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Support_Bedulin_Sannad,0,128310.0,192721,1.5019951679526147,98700.0,106601.0,54000.0,0.0,0.2,0.0,1.0,"tier=generic, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Assault_Bedulin_Battash,0,156910.0,224068,1.428003314001657,120700.0,132723.0,54000.0,0.0,0.2,0.0,1.0,"tier=generic, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Flak_Saidar_Diaconus,0,128310.0,231265,1.8023926428181747,98700.0,106601.0,54000.0,0.0,0.2,0.0,1.2,"tier=true, bp=10800.0"
+ship,DT_Ship_Stats_Frigates,Frigate_Flak_Inari_Uchigatana,0,128310.0,211993,1.6521939053853947,98700.0,106601.0,54000.0,0.0,0.2,0.0,1.1,"tier=broad, bp=10800.0"
+deployable,DT_Items_Deployables,Item_Deployable_Cruise_Bubble,0,46800.0,111720,2.387179487179487,36000.0,49800.0,30000.0,0.4,0.0,0.0,1.0,stack unchanged
+deployable,DT_Items_Deployables,Item_Deployable_Cruise_Bubble_Small,0,23400.0,45885,1.9608974358974358,18000.0,24900.0,15000.0,0.15,0.0,0.0,1.0,stack unchanged
+fuel,DT_Items,Item_Fuel_Small,0,500.0,1370,2.74,133.33333,122.0,1312.5,-0.045,0.0,0.0,1.0,stack 20->10
+fuel,DT_Items,Item_Fuel_Medium,0,2500.0,4411,1.7644,666.66665,610.0,3937.5,-0.03,0.0,0.0,1.0,stack unchanged
+fuel,DT_Items,Item_Fuel_Large,0,12500.0,14788,1.18304,3333.33325,3050.0,11812.5,-0.005,0.0,0.0,1.0,stack 5->10
+module,DT_Items_Modules_Armor_Hull,Item_25mm_Armor_Plating,1,2470.0,3883,1.5720647773279353,,2767.0,750.0,-0.04,0.0,0.15,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Armor_Hull,Item_25mm_Armor_Plating,2,6045.0,7155,1.183622828784119,,4946.0,787.5,-0.04,0.0,0.3,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Armor_Hull,Item_25mm_Armor_Plating,3,15405.0,16536,1.0734177215189873,,10658.0,825.0,-0.04,0.0,0.5,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Armor_Hull,Item_25mm_Armor_Plating,4,46605.0,48234,1.0349533311876409,,23063.0,862.5,-0.04,0.0,1.1,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Armor_Hull,Item_25mm_Armor_Plating,5,100555.0,103216,1.0264631296305504,,38921.0,900.0,-0.04,0.0,1.7,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Armor_Hull,Item_25mm_Armor_Plating,6,203515.0,209167,1.027771908704518,,71690.0,937.5,-0.04,0.0,2.0,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Armor_Hull,Item_50mm_Armor_Plating,1,4810.0,8361,1.7382536382536382,,5385.0,1500.0,-0.04,0.1,0.15,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Armor_Hull,Item_50mm_Armor_Plating,2,8385.0,12546,1.4962432915921289,,7564.0,1575.0,-0.04,0.1,0.3,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Armor_Hull,Item_50mm_Armor_Plating,3,25545.0,31183,1.220708553532981,,18036.0,1650.0,-0.04,0.1,0.5,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Armor_Hull,Item_50mm_Armor_Plating,4,56745.0,71331,1.2570446735395189,,30441.0,1725.0,-0.04,0.1,1.1,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Armor_Hull,Item_50mm_Armor_Plating,5,110695.0,137140,1.2388996792989746,,46299.0,1800.0,-0.04,0.1,1.7,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Armor_Hull,Item_50mm_Armor_Plating,6,241735.0,284740,1.1779014209775167,,88005.0,1875.0,-0.04,0.1,2.0,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Armor_Hull,Item_100mm_Armor_Plating_1,1,5980.0,13200,2.2073578595317724,,6662.0,3000.0,-0.01,0.2,0.15,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Armor_Hull,Item_100mm_Armor_Plating_1,2,9555.0,18519,1.9381475667189954,,8841.0,3150.0,-0.01,0.2,0.3,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Armor_Hull,Item_100mm_Armor_Plating_1,3,31395.0,45386,1.445644210861602,,22169.0,3300.0,-0.01,0.2,0.5,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Armor_Hull,Item_100mm_Armor_Plating_1,4,62595.0,94862,1.5154884575445322,,34574.0,3450.0,-0.01,0.2,1.1,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Armor_Hull,Item_100mm_Armor_Plating_1,5,116545.0,173313,1.4870908232871423,,50432.0,3600.0,-0.01,0.2,1.7,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Armor_Hull,Item_100mm_Armor_Plating_1,6,266305.0,362979,1.3630198456656841,,98096.0,3750.0,-0.01,0.2,2.0,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Armor_Hull,Item_200mm_Armor_Plating_2,1,8710.0,33781,3.8784156142365096,,9727.0,12000.0,0.04,0.3,0.15,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Armor_Hull,Item_200mm_Armor_Plating_2,2,15860.0,46902,2.957250945775536,,14085.0,12600.0,0.04,0.3,0.3,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Armor_Hull,Item_200mm_Armor_Plating_2,3,47840.0,94912,1.9839464882943143,,33601.0,13200.0,0.04,0.3,0.5,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Armor_Hull,Item_200mm_Armor_Plating_2,4,110240.0,205021,1.8597695936139333,,58411.0,13800.0,0.04,0.3,1.1,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Armor_Hull,Item_200mm_Armor_Plating_2,5,218140.0,381565,1.7491748418446869,,90127.0,14400.0,0.04,0.3,1.7,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Armor_Hull,Item_200mm_Armor_Plating_2,6,545740.0,849294,1.5562245758053286,,194392.0,15000.0,0.04,0.3,2.0,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Kinetic,1,1820.0,5896,3.2395604395604396,,2086.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Kinetic,2,5395.0,9717,1.801112140871177,,4265.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Kinetic,3,11635.0,17196,1.47795444778685,,8073.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Kinetic,4,42835.0,50651,1.1824676082642698,,20478.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Kinetic,5,96785.0,108690,1.1230045978199101,,36336.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Kinetic,6,218465.0,238331,1.0909344746298033,,75063.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Thermal,1,1820.0,5896,3.2395604395604396,,2086.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Thermal,2,5395.0,9717,1.801112140871177,,4265.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Thermal,3,11635.0,17196,1.47795444778685,,8073.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Thermal,4,42835.0,50651,1.1824676082642698,,20478.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Thermal,5,96785.0,108690,1.1230045978199101,,36336.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Thermal,6,218465.0,238331,1.0909344746298033,,75063.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Explosive,1,1820.0,5896,3.2395604395604396,,2086.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Explosive,2,5395.0,9717,1.801112140871177,,4265.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Explosive,3,11635.0,17196,1.47795444778685,,8073.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Explosive,4,42835.0,50651,1.1824676082642698,,20478.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Explosive,5,96785.0,108690,1.1230045978199101,,36336.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Armor_Resistance_Explosive,6,218465.0,238331,1.0909344746298033,,75063.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Armor_Repair,1,2730.0,4422,1.6197802197802198,,3065.0,750.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Armor_Repair,2,6305.0,7904,1.2536082474226804,,5244.0,787.5,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Armor_Repair,3,16445.0,18533,1.1269686834904227,,11432.0,825.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Armor_Repair,4,47645.0,52284,1.097365935565117,,23837.0,862.5,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Armor_Repair,5,101595.0,110483,1.0874846203061175,,39695.0,900.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Armor_Repair,6,204555.0,221966,1.0851164723424018,,72464.0,937.5,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Armor_Repair,1,7020.0,12975,1.8482905982905984,,7854.0,3000.0,-0.01,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Armor_Repair,2,14170.0,20759,1.4649964714184898,,12212.0,3150.0,-0.01,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Armor_Repair,3,39910.0,48680,1.2197444249561513,,27920.0,3300.0,-0.01,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Armor_Repair,4,71110.0,95559,1.343819434678667,,40325.0,3450.0,-0.01,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Armor_Repair,5,125060.0,167790,1.3416759955221493,,56183.0,3600.0,-0.01,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Armor_Repair,6,284180.0,344831,1.2134245900485607,,106826.0,3750.0,-0.01,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Armor_Repair,1,14040.0,34715,2.4725783475783474,,15644.0,12000.0,0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Armor_Repair,2,24765.0,49375,1.9937411669695135,,22181.0,12600.0,0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Armor_Repair,3,75465.0,108634,1.4395282581329092,,53121.0,13200.0,0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Armor_Repair,4,137865.0,210358,1.5258259891923258,,77931.0,13800.0,0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Armor_Repair,5,299715.0,412496,1.376294146105467,,125505.0,14400.0,0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Armor_Repair,6,748995.0,928736,1.2399762348213272,,268497.0,15000.0,0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Armor_Repair,1,33150.0,151852,4.580754147812971,,36971.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Armor_Repair,2,61750.0,211723,3.4287125506072873,,54403.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Armor_Repair,3,182650.0,421871,2.3097235149192445,,128183.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Armor_Repair,4,369850.0,841347,2.2748330404217927,,202613.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Armor_Repair,5,747500.0,1557561,2.0836936454849497,,313619.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Armor_Repair,6,2057900.0,3686145,1.7912167743816512,,730679.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Subsystem_Repair,1,2080.0,3559,1.7110576923076923,,2320.0,750.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Subsystem_Repair,2,5655.0,6927,1.2249336870026526,,4499.0,787.5,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Subsystem_Repair,3,13455.0,15247,1.1331846897064288,,9259.0,825.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Subsystem_Repair,4,44655.0,47684,1.0678311499272197,,21664.0,862.5,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Subsystem_Repair,5,98605.0,104569,1.0604837482886262,,37522.0,900.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Subsystem_Repair,6,201565.0,215395,1.0686131024731476,,70291.0,937.5,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Attrition_Repair,1,2080.0,3559,1.7110576923076923,,2320.0,750.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Attrition_Repair,2,5655.0,6927,1.2249336870026526,,4499.0,787.5,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Attrition_Repair,3,13455.0,15247,1.1331846897064288,,9259.0,825.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Attrition_Repair,4,44655.0,47684,1.0678311499272197,,21664.0,862.5,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Attrition_Repair,5,98605.0,104569,1.0604837482886262,,37522.0,900.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Small_Attrition_Repair,6,201565.0,215395,1.0686131024731476,,70291.0,937.5,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Subsystem_Repair,1,4420.0,9489,2.1468325791855203,,4938.0,3000.0,-0.01,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Subsystem_Repair,2,7995.0,13874,1.735334584115072,,7117.0,3150.0,-0.01,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Subsystem_Repair,3,24375.0,31829,1.3058051282051282,,17113.0,3300.0,-0.01,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Subsystem_Repair,4,55575.0,71967,1.294952766531714,,29518.0,3450.0,-0.01,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Subsystem_Repair,5,109525.0,137458,1.2550376626341018,,45376.0,3600.0,-0.01,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Subsystem_Repair,6,249925.0,292550,1.1705511653496048,,90061.0,3750.0,-0.01,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Attrition_Repair,1,4420.0,9489,2.1468325791855203,,4938.0,3000.0,-0.01,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Attrition_Repair,2,7995.0,13874,1.735334584115072,,7117.0,3150.0,-0.01,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Attrition_Repair,3,24375.0,31829,1.3058051282051282,,17113.0,3300.0,-0.01,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Attrition_Repair,4,55575.0,71967,1.294952766531714,,29518.0,3450.0,-0.01,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Attrition_Repair,5,109525.0,137458,1.2550376626341018,,45376.0,3600.0,-0.01,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Medium_Attrition_Repair,6,249925.0,292550,1.1705511653496048,,90061.0,3750.0,-0.01,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Subsystem_Repair,1,8710.0,27285,3.132606199770379,,9727.0,12000.0,0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Subsystem_Repair,2,15860.0,37882,2.3885245901639345,,14085.0,12600.0,0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Subsystem_Repair,3,47840.0,76660,1.6024247491638797,,33601.0,13200.0,0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Subsystem_Repair,4,110240.0,165594,1.502122641509434,,58411.0,13800.0,0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Subsystem_Repair,5,218140.0,308187,1.412794535619327,,90127.0,14400.0,0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Subsystem_Repair,6,545740.0,685968,1.2569501960640599,,194392.0,15000.0,0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Attrition_Repair,1,8710.0,27285,3.132606199770379,,9727.0,12000.0,0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Attrition_Repair,2,15860.0,37882,2.3885245901639345,,14085.0,12600.0,0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Attrition_Repair,3,47840.0,76660,1.6024247491638797,,33601.0,13200.0,0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Attrition_Repair,4,110240.0,165594,1.502122641509434,,58411.0,13800.0,0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Attrition_Repair,5,218140.0,308187,1.412794535619327,,90127.0,14400.0,0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Large_Attrition_Repair,6,545740.0,685968,1.2569501960640599,,194392.0,15000.0,0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Subsystem_Repair,1,20410.0,126443,6.19514943655071,,22753.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Subsystem_Repair,2,38285.0,169794,4.435000652997258,,33648.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Subsystem_Repair,3,112385.0,306918,2.730951639453664,,78868.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Subsystem_Repair,4,237185.0,599447,2.5273394185972973,,128488.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Subsystem_Repair,5,452985.0,1046936,2.3111935273794937,,191920.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Subsystem_Repair,6,1248585.0,2354939,1.8860862496345863,,445135.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Attrition_Repair,1,20410.0,126443,6.19514943655071,,22753.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Attrition_Repair,2,38285.0,169794,4.435000652997258,,33648.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Attrition_Repair,3,112385.0,306918,2.730951639453664,,78868.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Attrition_Repair,4,237185.0,599447,2.5273394185972973,,128488.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Attrition_Repair,5,452985.0,1046936,2.3111935273794937,,191920.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Capital_Attrition_Repair,6,1248585.0,2354939,1.8860862496345863,,445135.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Module_Damage_Control_Unit,1,1950.0,5994,3.0738461538461537,,2171.0,3000.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Damage_Control_Unit,2,5525.0,9828,1.7788235294117647,,4350.0,3150.0,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Damage_Control_Unit,3,12545.0,18044,1.438341968911917,,8634.0,3300.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Damage_Control_Unit,4,43745.0,51838,1.1850040004571951,,21039.0,3450.0,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Damage_Control_Unit,5,97695.0,110217,1.1281744203899893,,36897.0,3600.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Module_Damage_Control_Unit,6,228735.0,249035,1.0887489890047435,,78603.0,3750.0,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Armor_Hull,Item_Capital_Armor_Plating,1,20410.0,126443,6.19514943655071,,22753.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Capital_Armor_Plating,2,38285.0,169794,4.435000652997258,,33648.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Capital_Armor_Plating,3,112385.0,306918,2.730951639453664,,78868.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Capital_Armor_Plating,4,237185.0,599447,2.5273394185972973,,128488.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Capital_Armor_Plating,5,452985.0,1046936,2.3111935273794937,,191920.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Armor_Hull,Item_Capital_Armor_Plating,6,1248585.0,2354939,1.8860862496345863,,445135.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Astrionics,Item_Strike_Analyzer,1,13000.0,20750,1.5961538461538463,,14900.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Strike_Analyzer,2,23725.0,32219,1.358018967334036,,21437.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Strike_Analyzer,3,71305.0,81305,1.1402426197321367,,50473.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Strike_Analyzer,4,133705.0,166662,1.2464904079877341,,75283.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Strike_Analyzer,5,241605.0,301006,1.245859978063368,,106999.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Strike_Analyzer,6,559845.0,641194,1.1453062901338764,,208285.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Heat_Sink,1,9100.0,15568,1.7107692307692308,,10430.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Heat_Sink,2,16250.0,23506,1.446523076923077,,14788.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Heat_Sink,3,49010.0,57577,1.1748010610079576,,34780.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Heat_Sink,4,111410.0,133443,1.1977650121174042,,59590.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Heat_Sink,5,219310.0,258296,1.1777666317085405,,91306.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Heat_Sink,6,500110.0,557704,1.115162664213873,,180676.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Rangefinder,1,11700.0,19022,1.6258119658119659,,13410.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Rangefinder,2,22425.0,30266,1.3496544035674471,,19947.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Rangefinder,3,65325.0,74734,1.144033677765021,,46127.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Rangefinder,4,127725.0,157462,1.2328205128205127,,70937.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Rangefinder,5,235625.0,289178,1.2272806366047746,,102653.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Rangefinder,6,544505.0,619043,1.1368913049466947,,200960.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_PG_Upgrade,1,6500.0,12114,1.8636923076923078,,7450.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_PG_Upgrade,2,13650.0,19601,1.435970695970696,,11808.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_PG_Upgrade,3,37050.0,44435,1.1993252361673414,,26088.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_PG_Upgrade,4,68250.0,88785,1.3008791208791208,,38493.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_PG_Upgrade,5,122200.0,157719,1.2906628477905073,,54351.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_PG_Upgrade,6,281320.0,328842,1.168925067538746,,104994.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Neuralink,1,14300.0,22477,1.5718181818181818,,16390.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Neuralink,2,25025.0,34171,1.3654745254745255,,22927.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Neuralink,3,77285.0,87876,1.1370382351038364,,54819.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Neuralink,4,139685.0,175862,1.2589898700647886,,79629.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Neuralink,5,301535.0,355993,1.1806025834480243,,127203.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Target_Neuralink,6,694655.0,774359,1.1147389711439493,,252321.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Turret_Cap_Reduce,1,11700.0,19022,1.6258119658119659,,13410.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Turret_Cap_Reduce,2,22425.0,30266,1.3496544035674471,,19947.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Turret_Cap_Reduce,3,65325.0,74734,1.144033677765021,,46127.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Turret_Cap_Reduce,4,127725.0,157462,1.2328205128205127,,70937.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Turret_Cap_Reduce,5,235625.0,289178,1.2272806366047746,,102653.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Turret_Cap_Reduce,6,544505.0,619043,1.1368913049466947,,200960.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ShieldAmplifier_General,1,16900.0,25857,1.53,,19306.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ShieldAmplifier_General,2,31200.0,40848,1.3092307692307692,,28022.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ShieldAmplifier_General,3,92820.0,104216,1.1227752639517345,,65626.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ShieldAmplifier_General,4,186420.0,224997,1.2069359510782105,,102841.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ShieldAmplifier_General,5,348270.0,419167,1.203569069974445,,150415.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ShieldAmplifier_General,6,797550.0,898603,1.126704281863206,,293407.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Iteam_RepairEnhancer_General,1,16900.0,25857,1.53,,19306.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Iteam_RepairEnhancer_General,2,31200.0,40848,1.3092307692307692,,28022.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Iteam_RepairEnhancer_General,3,92820.0,104216,1.1227752639517345,,65626.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Iteam_RepairEnhancer_General,4,186420.0,224997,1.2069359510782105,,102841.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Iteam_RepairEnhancer_General,5,348270.0,419167,1.203569069974445,,150415.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Iteam_RepairEnhancer_General,6,797550.0,898603,1.126704281863206,,293407.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ResearchNetCore_General,1,100100.0,140278,1.4013786213786215,,114346.0,3000.0,-0.01,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ResearchNetCore_General,2,185900.0,229448,1.2342549757934373,,166642.0,3150.0,-0.01,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ResearchNetCore_General,3,550940.0,612333,1.1114331869169056,,389410.0,3300.0,-0.01,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ResearchNetCore_General,4,1112540.0,1345025,1.208967767451058,,612700.0,3450.0,-0.01,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ResearchNetCore_General,5,2083640.0,2530880,1.2146436044614233,,898144.0,3600.0,-0.01,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_ResearchNetCore_General,6,4741880.0,5450920,1.1495271917467333,,1744180.0,3750.0,-0.01,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_RemoteRepairEnhancer_General,1,16900.0,25857,1.53,,19306.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_RemoteRepairEnhancer_General,2,31200.0,40848,1.3092307692307692,,28022.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_RemoteRepairEnhancer_General,3,92820.0,104216,1.1227752639517345,,65626.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_RemoteRepairEnhancer_General,4,186420.0,224997,1.2069359510782105,,102841.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_RemoteRepairEnhancer_General,5,348270.0,419167,1.203569069974445,,150415.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_RemoteRepairEnhancer_General,6,797550.0,898603,1.126704281863206,,293407.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Sensor_Calibrator_General,1,9100.0,15568,1.7107692307692308,,10430.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Sensor_Calibrator_General,2,16250.0,23506,1.446523076923077,,14788.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Sensor_Calibrator_General,3,49010.0,57577,1.1748010610079576,,34780.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Sensor_Calibrator_General,4,111410.0,133443,1.1977650121174042,,59590.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Sensor_Calibrator_General,5,219310.0,258296,1.1777666317085405,,91306.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Astrionics,Item_Sensor_Calibrator_General,6,500110.0,557704,1.115162664213873,,180676.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Chassis,Item_Module_CPU_Mainframe_Upgrade,1,1040.0,4785,4.600961538461538,,1128.0,3000.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CPU_Mainframe_Upgrade,2,4615.0,8461,1.8333694474539546,,3307.0,3150.0,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CPU_Mainframe_Upgrade,3,8515.0,13588,1.5957721667645333,,5687.0,3300.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CPU_Mainframe_Upgrade,4,39715.0,45600,1.1481807881153216,,18092.0,3450.0,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CPU_Mainframe_Upgrade,5,93665.0,102196,1.0910799124539583,,33950.0,3600.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CPU_Mainframe_Upgrade,6,215345.0,231115,1.0732313264761197,,72677.0,3750.0,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Small_Afterburner,1,2990.0,4541,1.5187290969899665,,3363.0,750.0,-0.04,0.0,0.15,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Small_Afterburner,2,6565.0,7899,1.2031987814166032,,5542.0,787.5,-0.04,0.0,0.3,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Small_Afterburner,3,17485.0,18765,1.0732056048041179,,12206.0,825.0,-0.04,0.0,0.5,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Small_Afterburner,4,48685.0,51355,1.0548423539077745,,24611.0,862.5,-0.04,0.0,1.1,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Small_Afterburner,5,102635.0,107228,1.044750815998441,,40469.0,900.0,-0.04,0.0,1.7,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Small_Afterburner,6,205595.0,213625,1.0390573700722294,,73238.0,937.5,-0.04,0.0,2.0,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Fighter_Cruise_Booster,1,2990.0,4541,1.5187290969899665,,3363.0,750.0,-0.04,0.0,0.15,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Fighter_Cruise_Booster,2,6565.0,7899,1.2031987814166032,,5542.0,787.5,-0.04,0.0,0.3,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Fighter_Cruise_Booster,3,17485.0,18765,1.0732056048041179,,12206.0,825.0,-0.04,0.0,0.5,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Fighter_Cruise_Booster,4,48685.0,51355,1.0548423539077745,,24611.0,862.5,-0.04,0.0,1.1,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Fighter_Cruise_Booster,5,102635.0,107228,1.044750815998441,,40469.0,900.0,-0.04,0.0,1.7,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Fighter_Cruise_Booster,6,205595.0,213625,1.0390573700722294,,73238.0,937.5,-0.04,0.0,2.0,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Chassis,Item_Module_Medium_Afterburner,1,4940.0,11659,2.3601214574898783,,5534.0,3000.0,-0.01,0.2,0.15,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Medium_Afterburner,2,8515.0,16777,1.970287727539636,,7713.0,3150.0,-0.01,0.2,0.3,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Medium_Afterburner,3,26455.0,39135,1.4793044793044794,,18661.0,3300.0,-0.01,0.2,0.5,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Medium_Afterburner,4,57655.0,86111,1.4935564998699158,,31066.0,3450.0,-0.01,0.2,1.1,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Medium_Afterburner,5,111605.0,162061,1.452094440213252,,46924.0,3600.0,-0.01,0.2,1.7,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Medium_Afterburner,6,261365.0,350477,1.34094848200792,,94588.0,3750.0,-0.01,0.2,2.0,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Frigate_Cruise_Booster,1,4940.0,11659,2.3601214574898783,,5534.0,3000.0,-0.01,0.2,0.15,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Frigate_Cruise_Booster,2,8515.0,16777,1.970287727539636,,7713.0,3150.0,-0.01,0.2,0.3,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Frigate_Cruise_Booster,3,26455.0,39135,1.4793044793044794,,18661.0,3300.0,-0.01,0.2,0.5,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Frigate_Cruise_Booster,4,57655.0,86111,1.4935564998699158,,31066.0,3450.0,-0.01,0.2,1.1,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Frigate_Cruise_Booster,5,111605.0,162061,1.452094440213252,,46924.0,3600.0,-0.01,0.2,1.7,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Frigate_Cruise_Booster,6,261365.0,350477,1.34094848200792,,94588.0,3750.0,-0.01,0.2,2.0,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Chassis,Item_Module_Cargo_Extender,1,1040.0,5011,4.818269230769231,,1192.0,3000.0,-0.01,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Cargo_Extender,2,4615.0,8812,1.9094257854821235,,3371.0,3150.0,-0.01,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Cargo_Extender,3,8515.0,14113,1.657428068115091,,5751.0,3300.0,-0.01,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Cargo_Extender,4,39715.0,47165,1.1875865541986654,,18156.0,3450.0,-0.01,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Cargo_Extender,5,93665.0,105569,1.1270912293813058,,34014.0,3600.0,-0.01,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Cargo_Extender,6,215345.0,238537,1.1076969514035617,,72741.0,3750.0,-0.01,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CapBattery_General,1,1300.0,5205,4.003846153846154,,1490.0,3000.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CapBattery_General,2,4875.0,8936,1.833025641025641,,3669.0,3150.0,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CapBattery_General,3,9555.0,14855,1.554683411826269,,6525.0,3300.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CapBattery_General,4,40755.0,47374,1.162409520304257,,18930.0,3450.0,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CapBattery_General,5,94705.0,104477,1.1031835700332613,,34788.0,3600.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_CapBattery_General,6,216385.0,233649,1.0797837188344848,,73515.0,3750.0,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Nanofiber_General,1,1040.0,4859,4.672115384615385,,1192.0,3000.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Nanofiber_General,2,4615.0,8545,1.8515709642470206,,3371.0,3150.0,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Nanofiber_General,3,8515.0,13685,1.6071638285378744,,5751.0,3300.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Nanofiber_General,4,39715.0,45736,1.1516051869570691,,18156.0,3450.0,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Nanofiber_General,5,93665.0,102370,1.0929375967543906,,34014.0,3600.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Nanofiber_General,6,215345.0,231309,1.0741322064594023,,72741.0,3750.0,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Afterburner,1,3770.0,6991,1.8543766578249337,,4257.0,1500.0,-0.04,0.1,0.15,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Afterburner,2,7345.0,10998,1.497345132743363,,6436.0,1575.0,-0.04,0.1,0.3,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Afterburner,3,21385.0,26380,1.2335749357025954,,15004.0,1650.0,-0.04,0.1,0.5,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Afterburner,4,52585.0,64608,1.2286393458210516,,27409.0,1725.0,-0.04,0.1,1.1,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Afterburner,5,106535.0,128495,1.20612944102877,,43267.0,1800.0,-0.04,0.1,1.7,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Afterburner,6,228215.0,265697,1.1642398615340797,,81994.0,1875.0,-0.04,0.1,2.0,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Cruise_Booster,1,3770.0,6991,1.8543766578249337,,4257.0,1500.0,-0.04,0.1,0.15,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Cruise_Booster,2,7345.0,10998,1.497345132743363,,6436.0,1575.0,-0.04,0.1,0.3,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Cruise_Booster,3,21385.0,26380,1.2335749357025954,,15004.0,1650.0,-0.04,0.1,0.5,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Cruise_Booster,4,52585.0,64608,1.2286393458210516,,27409.0,1725.0,-0.04,0.1,1.1,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Cruise_Booster,5,106535.0,128495,1.20612944102877,,43267.0,1800.0,-0.04,0.1,1.7,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Corvette_Cruise_Booster,6,228215.0,265697,1.1642398615340797,,81994.0,1875.0,-0.04,0.1,2.0,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Afterburner,1,8840.0,34013,3.8476244343891404,,9876.0,12000.0,0.04,0.3,0.15,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Afterburner,2,15990.0,47163,2.94953095684803,,14234.0,12600.0,0.04,0.3,0.3,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Afterburner,3,47970.0,95215,1.9848863873254117,,33750.0,13200.0,0.04,0.3,0.5,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Afterburner,4,110370.0,205445,1.8614206759083085,,58560.0,13800.0,0.04,0.3,1.1,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Afterburner,5,218270.0,382109,1.7506253722453842,,90276.0,14400.0,0.04,0.3,1.7,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Afterburner,6,545870.0,849898,1.556960448458424,,194541.0,15000.0,0.04,0.3,2.0,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Cruise_Booster,1,8840.0,34013,3.8476244343891404,,9876.0,12000.0,0.04,0.3,0.15,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Cruise_Booster,2,15990.0,47163,2.94953095684803,,14234.0,12600.0,0.04,0.3,0.3,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Cruise_Booster,3,47970.0,95215,1.9848863873254117,,33750.0,13200.0,0.04,0.3,0.5,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Cruise_Booster,4,110370.0,205445,1.8614206759083085,,58560.0,13800.0,0.04,0.3,1.1,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Cruise_Booster,5,218270.0,382109,1.7506253722453842,,90276.0,14400.0,0.04,0.3,1.7,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Cruiser_Cruise_Booster,6,545870.0,849898,1.556960448458424,,194541.0,15000.0,0.04,0.3,2.0,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Afterburner,1,20540.0,126709,6.168889970788705,,22902.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Afterburner,2,38415.0,170095,4.427827671482494,,33797.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Afterburner,3,113295.0,308375,2.72187651705724,,79493.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Afterburner,4,238095.0,601487,2.526247926247926,,129113.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Afterburner,5,453895.0,1049558,2.312336553608213,,192545.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Afterburner,6,1249495.0,2357853,1.8870447660854985,,445760.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Cruise_Booster,1,20540.0,126709,6.168889970788705,,22902.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Cruise_Booster,2,38415.0,170095,4.427827671482494,,33797.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Cruise_Booster,3,113295.0,308375,2.72187651705724,,79493.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Cruise_Booster,4,238095.0,601487,2.526247926247926,,129113.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Cruise_Booster,5,453895.0,1049558,2.312336553608213,,192545.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Chassis,Item_Module_Capital_Cruise_Booster,6,1249495.0,2357853,1.8870447660854985,,445760.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Kinetic,1,2080.0,6241,3.0004807692307693,,2384.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Kinetic,2,5655.0,10107,1.7872679045092839,,4563.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Kinetic,3,13455.0,19086,1.41850613154961,,9323.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Kinetic,4,44655.0,53297,1.1935281603403873,,21728.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Kinetic,5,98605.0,112092,1.1367780538512247,,37586.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Kinetic,6,229645.0,251119,1.0935095473448149,,79292.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Thermal,1,2080.0,6241,3.0004807692307693,,2384.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Thermal,2,5655.0,10107,1.7872679045092839,,4563.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Thermal,3,13455.0,19086,1.41850613154961,,9323.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Thermal,4,44655.0,53297,1.1935281603403873,,21728.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Thermal,5,98605.0,112092,1.1367780538512247,,37586.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Thermal,6,229645.0,251119,1.0935095473448149,,79292.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Explosive,1,2080.0,6241,3.0004807692307693,,2384.0,3000.0,-0.04,0.05,0.15,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Explosive,2,5655.0,10107,1.7872679045092839,,4563.0,3150.0,-0.04,0.05,0.3,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Explosive,3,13455.0,19086,1.41850613154961,,9323.0,3300.0,-0.04,0.05,0.5,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Explosive,4,44655.0,53297,1.1935281603403873,,21728.0,3450.0,-0.04,0.05,1.1,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Explosive,5,98605.0,112092,1.1367780538512247,,37586.0,3600.0,-0.04,0.05,1.7,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Shield_Resistance_Explosive,6,229645.0,251119,1.0935095473448149,,79292.0,3750.0,-0.04,0.05,2.0,1.0,universal:Astrionic
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Booster,1,2730.0,4422,1.6197802197802198,,3065.0,750.0,-0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Booster,2,6305.0,7904,1.2536082474226804,,5244.0,787.5,-0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Booster,3,16445.0,18533,1.1269686834904227,,11432.0,825.0,-0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Booster,4,47645.0,52284,1.097365935565117,,23837.0,862.5,-0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Booster,5,101595.0,110483,1.0874846203061175,,39695.0,900.0,-0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Booster,6,204555.0,221966,1.0851164723424018,,72464.0,937.5,-0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Booster,1,7020.0,12975,1.8482905982905984,,7854.0,3000.0,-0.01,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Booster,2,14170.0,20759,1.4649964714184898,,12212.0,3150.0,-0.01,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Booster,3,39910.0,48680,1.2197444249561513,,27920.0,3300.0,-0.01,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Booster,4,71110.0,95559,1.343819434678667,,40325.0,3450.0,-0.01,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Booster,5,125060.0,167790,1.3416759955221493,,56183.0,3600.0,-0.01,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Booster,6,284180.0,344831,1.2134245900485607,,106826.0,3750.0,-0.01,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Booster,1,14040.0,34715,2.4725783475783474,,15644.0,12000.0,0.04,0.05,0.15,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Booster,2,24765.0,49375,1.9937411669695135,,22181.0,12600.0,0.04,0.05,0.3,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Booster,3,75465.0,108634,1.4395282581329092,,53121.0,13200.0,0.04,0.05,0.5,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Booster,4,137865.0,210358,1.5258259891923258,,77931.0,13800.0,0.04,0.05,1.1,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Booster,5,299715.0,412496,1.376294146105467,,125505.0,14400.0,0.04,0.05,1.7,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Booster,6,748995.0,928736,1.2399762348213272,,268497.0,15000.0,0.04,0.05,2.0,1.0,universal:Chassis
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Booster,1,33150.0,151852,4.580754147812971,,36971.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Booster,2,61750.0,211723,3.4287125506072873,,54403.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Booster,3,182650.0,421871,2.3097235149192445,,128183.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Booster,4,369850.0,841347,2.2748330404217927,,202613.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Booster,5,747500.0,1557561,2.0836936454849497,,313619.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Booster,6,2057900.0,3686145,1.7912167743816512,,730679.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Extender,1,3640.0,5363,1.4733516483516484,,4108.0,750.0,-0.04,0.0,0.15,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Extender,2,7215.0,8829,1.2237006237006236,,6287.0,787.5,-0.04,0.0,0.3,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Extender,3,20475.0,21894,1.0693040293040292,,14379.0,825.0,-0.04,0.0,0.5,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Extender,4,51675.0,55735,1.0785679729075957,,26784.0,862.5,-0.04,0.0,1.1,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Extender,5,105625.0,112861,1.0685065088757397,,42642.0,900.0,-0.04,0.0,1.7,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Shield,Item_Module_Small_Shield_Extender,6,208585.0,219884,1.0541697629263849,,75411.0,937.5,-0.04,0.0,2.0,1.0,moduleSizes=['Fighter']
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Extender,1,4810.0,11456,2.381704781704782,,5385.0,3000.0,-0.01,0.2,0.15,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Extender,2,8385.0,16547,1.9734048896839596,,7564.0,3150.0,-0.01,0.2,0.3,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Extender,3,25545.0,38021,1.4883930319044822,,18036.0,3300.0,-0.01,0.2,0.5,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Extender,4,56745.0,84551,1.4900167415631334,,30441.0,3450.0,-0.01,0.2,1.1,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Extender,5,110695.0,160056,1.4459189665296535,,46299.0,3600.0,-0.01,0.2,1.7,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Shield,Item_Module_Medium_Shield_Extender,6,251095.0,337632,1.3446384834425218,,90984.0,3750.0,-0.01,0.2,2.0,1.0,moduleSizes=['Frigate']
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Extender,1,8710.0,33781,3.8784156142365096,,9727.0,12000.0,0.04,0.3,0.15,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Extender,2,15860.0,46902,2.957250945775536,,14085.0,12600.0,0.04,0.3,0.3,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Extender,3,47840.0,94912,1.9839464882943143,,33601.0,13200.0,0.04,0.3,0.5,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Extender,4,110240.0,205021,1.8597695936139333,,58411.0,13800.0,0.04,0.3,1.1,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Extender,5,218140.0,381565,1.7491748418446869,,90127.0,14400.0,0.04,0.3,1.7,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Shield,Item_Module_Large_Shield_Extender,6,545740.0,849294,1.5562245758053286,,194392.0,15000.0,0.04,0.3,2.0,1.0,moduleSizes=['Cruiser']
+module,DT_Items_Modules_Shield,Item_Module_Corvette_Shield_Extender,1,4030.0,7275,1.805210918114144,,4491.0,1500.0,-0.04,0.1,0.15,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Shield,Item_Module_Corvette_Shield_Extender,2,7605.0,11319,1.48836291913215,,6670.0,1575.0,-0.04,0.1,0.3,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Shield,Item_Module_Corvette_Shield_Extender,3,22425.0,27505,1.2265328874024526,,15714.0,1650.0,-0.04,0.1,0.5,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Shield,Item_Module_Corvette_Shield_Extender,4,53625.0,66182,1.2341631701631701,,28119.0,1725.0,-0.04,0.1,1.1,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Shield,Item_Module_Corvette_Shield_Extender,5,107575.0,130519,1.2132837555194051,,43977.0,1800.0,-0.04,0.1,1.7,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Shield,Item_Module_Corvette_Shield_Extender,6,229255.0,267946,1.1687684019977753,,82704.0,1875.0,-0.04,0.1,2.0,1.0,moduleSizes=['Corvette']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Extender,1,20410.0,126443,6.19514943655071,,22753.0,48000.0,0.11,0.4,0.15,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Extender,2,38285.0,169794,4.435000652997258,,33648.0,50400.0,0.11,0.4,0.3,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Extender,3,112385.0,306918,2.730951639453664,,78868.0,52800.0,0.11,0.4,0.5,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Extender,4,237185.0,599447,2.5273394185972973,,128488.0,55200.0,0.11,0.4,1.1,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Extender,5,452985.0,1046936,2.3111935273794937,,191920.0,57600.0,0.11,0.4,1.7,1.0,moduleSizes=['Capital']
+module,DT_Items_Modules_Shield,Item_Module_Capital_Shield_Extender,6,1248585.0,2354939,1.8860862496345863,,445135.0,60000.0,0.11,0.4,2.0,1.0,moduleSizes=['Capital']
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Small,1,11440.0,16776,1.4664335664335664,,13048.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Small,2,22165.0,27584,1.244484547710354,,19585.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Small,3,63505.0,69886,1.100480277143532,,44813.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Small,4,125905.0,150243,1.19330447559668,,69623.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Small,5,233805.0,279241,1.1943328842411411,,101339.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Small,6,467805.0,534533,1.1426406301771037,,175814.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Medium,1,31200.0,54424,1.7443589743589745,,35568.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Medium,2,59800.0,87767,1.4676755852842809,,53000.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Medium,3,172120.0,218838,1.2714269114571228,,121544.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Medium,4,359320.0,485041,1.349885895580541,,195974.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Medium,5,736970.0,965774,1.3104658262887228,,306980.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_ElectronicWarfare,Item_Turret_GravityProjector_Medium,6,1691690.0,2111933,1.2484160809604596,,610838.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Shield_Emitter,1,7410.0,11450,1.5452091767881242,,8429.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Shield_Emitter,2,10985.0,15881,1.4456986800182066,,10608.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Shield_Emitter,3,26585.0,32757,1.2321609930411885,,20128.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Shield_Emitter,4,57785.0,72140,1.2484208704681146,,32533.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Shield_Emitter,5,111735.0,135888,1.2161632433883742,,48391.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Shield_Emitter,6,224055.0,258752,1.154859297940238,,84139.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Shield_Emitter_0,1,20280.0,38037,1.8755917159763313,,23052.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Shield_Emitter_0,2,31005.0,53118,1.7132075471698114,,29589.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Shield_Emitter_0,3,73125.0,105698,1.445442735042735,,55293.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Shield_Emitter_0,4,135525.0,208011,1.5348533480907582,,80103.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Shield_Emitter_0,5,297375.0,414605,1.394216057166877,,127677.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Shield_Emitter_0,6,681135.0,878863,1.2902919391897347,,249816.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Shield_Emitter_1,1,40170.0,117763,2.931615633557381,,45721.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Shield_Emitter_1,2,58045.0,156217,2.691308467568266,,56616.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Shield_Emitter_1,3,143065.0,297202,2.077391395519519,,108500.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Shield_Emitter_1,4,299065.0,611092,2.043341748449334,,170525.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Shield_Emitter_1,5,622765.0,1167769,1.875135885928079,,265673.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Shield_Emitter_1,6,1558765.0,2615431,1.6778866602727158,,563573.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Armor,1,6890.0,10762,1.5619738751814223,,7833.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Armor,2,10465.0,15105,1.4433827042522696,,10012.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Armor,3,26065.0,31860,1.2223287934011127,,19532.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Armor,4,57265.0,70885,1.2378416135510346,,31937.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Armor,5,111215.0,134275,1.2073461313671716,,47795.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Armor,6,223535.0,256959,1.149524682935558,,83543.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Armor_0,1,18850.0,35891,1.9040318302387267,,21413.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Armor_0,2,29575.0,50692,1.7140152155536772,,27950.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Armor_0,3,71695.0,102899,1.4352325824673966,,53654.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Armor_0,4,134095.0,204093,1.522003057533838,,78464.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Armor_0,5,241995.0,360820,1.4910225417880534,,110180.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Armor_0,6,560235.0,747878,1.3349362321168796,,211466.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Armor_1,1,37310.0,112226,3.0079335298847494,,42443.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Armor_1,2,55185.0,149958,2.717368850231041,,53338.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Armor_1,3,140205.0,289980,2.068257194821868,,105222.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Armor_1,4,265005.0,562720,2.123431633365408,,154842.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Armor_1,5,534755.0,1042690,1.9498461912464586,,234132.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Armor_1,6,1339715.0,2292686,1.711323677050716,,490326.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Subsystems,1,6500.0,10247,1.5764615384615384,,7386.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Subsystems,2,10075.0,14522,1.4413895781637718,,9565.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Subsystems,3,25675.0,31188,1.2147224926971762,,19085.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Subsystems,4,56875.0,69943,1.229767032967033,,31490.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Subsystems,5,110825.0,133065,1.2006767426122265,,47348.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Subsystems,6,223145.0,255614,1.1455062851509108,,83096.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Attrition,1,6500.0,10247,1.5764615384615384,,7386.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Attrition,2,10075.0,14522,1.4413895781637718,,9565.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Attrition,3,25675.0,31188,1.2147224926971762,,19085.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Attrition,4,56875.0,69943,1.229767032967033,,31490.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Attrition,5,110825.0,133065,1.2006767426122265,,47348.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Small_Remote_Repair_Attrition,6,223145.0,255614,1.1455062851509108,,83096.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Subsystems,1,17810.0,34330,1.9275687815833802,,20221.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Subsystems,2,28535.0,48927,1.7146311547222708,,26758.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Subsystems,3,70655.0,100863,1.4275422829240676,,52462.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Subsystems,4,133055.0,201243,1.5124798015858103,,77272.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Subsystems,5,240955.0,357156,1.4822518727563239,,108988.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Subsystems,6,549835.0,733632,1.3342766466303528,,207295.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Attrition,1,17810.0,34330,1.9275687815833802,,20221.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Attrition,2,28535.0,48927,1.7146311547222708,,26758.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Attrition,3,70655.0,100863,1.4275422829240676,,52462.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Attrition,4,133055.0,201243,1.5124798015858103,,77272.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Attrition,5,240955.0,357156,1.4822518727563239,,108988.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Medium_Remote_Repair_Attrition,6,549835.0,733632,1.3342766466303528,,207295.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Subsystems,1,35230.0,108200,3.0712460970763553,,40059.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Subsystems,2,53105.0,145407,2.7381037567084077,,50954.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Subsystems,3,138125.0,284727,2.0613719457013575,,102838.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Subsystems,4,262925.0,555366,2.1122601502329563,,152458.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Subsystems,5,532675.0,1033236,1.9397118317923687,,231748.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Subsystems,6,1328275.0,2269056,1.7082727597824245,,484963.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Attrition,1,35230.0,108200,3.0712460970763553,,40059.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Attrition,2,53105.0,145407,2.7381037567084077,,50954.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Attrition,3,138125.0,284727,2.0613719457013575,,102838.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Attrition,4,262925.0,555366,2.1122601502329563,,152458.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Attrition,5,532675.0,1033236,1.9397118317923687,,231748.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turret_Remote_Repair,Item_Turret_Large_Remote_Repair_Attrition,6,1328275.0,2269056,1.7082727597824245,,484963.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Capital,Item_Turret_Artillery_Capital,1,73060.0,484848,6.636298932384341,,82458.0,96000.0,0.75,0.35,0.15,1.0,turretSize=Huge
+turret,DT_Items_Turrets_Capital,Item_Turret_Artillery_Capital,2,144560.0,696676,4.81928610957388,,126038.0,100800.0,0.75,0.35,0.3,1.0,turretSize=Huge
+turret,DT_Items_Turrets_Capital,Item_Turret_Artillery_Capital,3,458120.0,1498971,3.2720051514886928,,317390.0,105600.0,0.75,0.35,0.5,1.0,turretSize=Huge
+turret,DT_Items_Turrets_Capital,Item_Turret_Artillery_Capital,4,926120.0,3045538,3.2884917721245626,,503465.0,110400.0,0.75,0.35,1.1,1.0,turretSize=Huge
+turret,DT_Items_Turrets_Capital,Item_Turret_Artillery_Capital,5,1843270.0,5665931,3.073847564382863,,773051.0,115200.0,0.75,0.35,1.7,1.0,turretSize=Huge
+turret,DT_Items_Turrets_Capital,Item_Turret_Artillery_Capital,6,5072470.0,13613713,2.6838429798500534,,1800806.0,120000.0,0.75,0.35,2.0,1.0,turretSize=Huge
+turret,DT_Items_Turrets_Large,Item_Turret_Railgun_Large,1,22490.0,83536,3.7143619386393953,,25457.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Railgun_Large,2,40365.0,117526,2.911581815929642,,36352.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Railgun_Large,3,125385.0,252557,2.0142521035211547,,88236.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Railgun_Large,4,250185.0,510328,2.039802546115874,,137856.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Railgun_Large,5,519935.0,975330,1.875869099021993,,217146.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Railgun_Large,6,1296815.0,2178463,1.6798564174535304,,464403.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Autocannon_Large,1,17550.0,73972,4.214928774928775,,19795.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Autocannon_Large,2,35425.0,106715,3.0124206069160198,,30690.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Autocannon_Large,3,120445.0,240083,1.9932998464029226,,82574.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Autocannon_Large,4,245245.0,492865,2.009684193357663,,132194.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Autocannon_Large,5,514995.0,952876,1.85026262390897,,211484.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Autocannon_Large,6,1291875.0,2153515,1.6669685534591194,,458741.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Artillery_Large,1,19630.0,77999,3.973458991339786,,22179.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Artillery_Large,2,37505.0,111267,2.966724436741768,,33074.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Artillery_Large,3,122525.0,245336,2.002334217506631,,84958.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Artillery_Large,4,247325.0,500218,2.0225128879005356,,134578.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Artillery_Large,5,517075.0,962330,1.8611033215684378,,213868.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Artillery_Large,6,1293955.0,2164020,1.6724074639380813,,461125.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_PulseCannon_Large,1,26650.0,91589,3.4367354596622888,,30225.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_PulseCannon_Large,2,44525.0,126630,2.844020213363279,,41120.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_PulseCannon_Large,3,129545.0,263062,2.0306611602145974,,93004.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_PulseCannon_Large,4,254345.0,525035,2.0642631071969175,,142624.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_PulseCannon_Large,5,524095.0,994238,1.897056831299669,,221914.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_PulseCannon_Large,6,1310335.0,2212598,1.6885742958861665,,472150.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Missile_Large,1,21060.0,80768,3.8351377018043684,,23818.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Missile_Large,2,38935.0,114396,2.9381276486451777,,34713.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Missile_Large,3,123955.0,248947,2.008365939252148,,86597.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Missile_Large,4,248755.0,505273,2.031207412916323,,136217.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Missile_Large,5,518505.0,968830,1.8685065717784786,,215507.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Missile_Large,6,1295385.0,2171241,1.676135666230503,,462764.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Harvester_Large,1,23140.0,84794,3.664390665514261,,26202.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Harvester_Large,2,41015.0,118948,2.9001097159575764,,37097.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Harvester_Large,3,126035.0,254199,2.0168921331376204,,88981.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Harvester_Large,4,250835.0,512626,2.043678115095581,,138601.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Harvester_Large,5,520585.0,978284,1.8792012831718163,,217891.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Harvester_Large,6,1297465.0,2181746,1.681545166921651,,465148.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Beam_Large,1,41015.0,103197,2.516079483115933,,37097.0,24000.0,0.175,0.25,0.15,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Beam_Large,2,62465.0,143912,2.30388217401745,,50171.0,25200.0,0.175,0.25,0.3,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Beam_Large,3,147485.0,283002,1.9188527646879343,,102055.0,26400.0,0.175,0.25,0.5,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Beam_Large,4,303485.0,591213,1.9480798062507207,,164080.0,27600.0,0.175,0.25,1.1,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Beam_Large,5,627185.0,1142211,1.8211707869288967,,259228.0,28800.0,0.175,0.25,1.7,1.0,turretSize=Large
+turret,DT_Items_Turrets_Large,Item_Turret_Beam_Large,6,1572545.0,2600159,1.653471919722488,,560107.0,30000.0,0.175,0.25,2.0,1.0,turretSize=Large
+turret,DT_Items_Turrets_Medium,Item_Turret_Harvester_Medium,1,11830.0,25357,2.1434488588334744,,13367.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Harvester_Medium,2,22555.0,38783,1.7194857016182665,,19904.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Harvester_Medium,3,64675.0,89158,1.3785543100115965,,45608.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Harvester_Medium,4,127075.0,184856,1.4546999803265788,,70418.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Harvester_Medium,5,234975.0,336087,1.430309607405043,,102134.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Harvester_Medium,6,543855.0,710222,1.3059032278824318,,200441.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Autocannon_Medium,1,8970.0,21065,2.3483835005574134,,10089.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Autocannon_Medium,2,19695.0,33932,1.722873825844123,,16626.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Autocannon_Medium,3,61815.0,83560,1.3517754590309796,,42330.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Autocannon_Medium,4,124215.0,177019,1.4251016382884514,,67140.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Autocannon_Medium,5,232115.0,326011,1.4045236197574478,,98856.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Turret_Autocannon_Medium,6,531635.0,688852,1.2957235697423986,,194184.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Missile_Medium,1,10660.0,23601,2.2139774859287056,,12026.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Missile_Medium,2,21385.0,36798,1.7207388356324527,,18563.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Missile_Medium,3,63505.0,86868,1.367892291945516,,44267.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Missile_Medium,4,125905.0,181650,1.4427544577260634,,69077.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Missile_Medium,5,233805.0,331965,1.4198370436902548,,100793.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Missile_Medium,6,533325.0,695468,1.3040228753574274,,196121.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Artillery_Medium,1,10010.0,22626,2.2603396603396604,,11281.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Artillery_Medium,2,20735.0,35696,1.7215336387750182,,17818.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Artillery_Medium,3,62855.0,85596,1.3618009704876302,,43522.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Artillery_Medium,4,125255.0,179868,1.4360145303580696,,68332.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Artillery_Medium,5,233155.0,329675,1.4139735369175013,,100048.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Artillery_Medium,6,532675.0,692923,1.3008363448631906,,195376.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Torpedo_Medium,1,12090.0,25747,2.129611248966088,,13665.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Torpedo_Medium,2,22815.0,39224,1.719219811527504,,20202.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Torpedo_Medium,3,64935.0,89667,1.380873180873181,,45906.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Torpedo_Medium,4,127335.0,185568,1.457321239250795,,70716.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Torpedo_Medium,5,235235.0,337003,1.4326226964524837,,102432.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Torpedo_Medium,6,544115.0,711240,1.3071501428925871,,200739.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_PulseCannon_Medium,1,13520.0,27893,2.0630917159763316,,15304.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_PulseCannon_Medium,2,24245.0,41650,1.7178799752526295,,21841.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_PulseCannon_Medium,3,66365.0,92466,1.3932946583289385,,47545.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_PulseCannon_Medium,4,128765.0,189487,1.4715722440104066,,72355.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_PulseCannon_Medium,5,236665.0,342041,1.4452538398157733,,104071.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_PulseCannon_Medium,6,545545.0,716838,1.313985097471336,,202378.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Beam_Medium,1,22555.0,33915,1.5036577255597428,,19904.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Beam_Medium,2,29705.0,45233,1.52274027941424,,24262.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Beam_Medium,3,71825.0,96601,1.344949530107901,,49966.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Beam_Medium,4,134225.0,195275,1.4548333022909294,,74776.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Beam_Medium,5,242125.0,349484,1.4434032008260196,,106492.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Beam_Medium,6,560365.0,735282,1.3121483318908211,,207778.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Railgun_Medium,1,11440.0,24771,2.165297202797203,,12920.0,6000.0,-0.01,0.15,0.15,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Railgun_Medium,2,22165.0,38122,1.7199187908865328,,19457.0,6300.0,-0.01,0.15,0.3,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Railgun_Medium,3,64285.0,88395,1.3750486116512406,,45161.0,6600.0,-0.01,0.15,0.5,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Railgun_Medium,4,126685.0,183787,1.4507400244701425,,69971.0,6900.0,-0.01,0.15,1.1,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Railgun_Medium,5,234585.0,334713,1.4268303599974423,,101687.0,7200.0,-0.01,0.15,1.7,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Medium,Item_Railgun_Medium,6,543465.0,708696,1.3040324583919847,,199994.0,7500.0,-0.01,0.15,2.0,1.0,turretSize=Medium
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Harvester,1,4290.0,7326,1.7076923076923076,,4853.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Harvester,2,7865.0,11220,1.4265734265734267,,7032.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Harvester,3,23465.0,27378,1.1667590027700832,,16552.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Harvester,4,54665.0,64609,1.1819079849995426,,28957.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Harvester,5,108615.0,126207,1.1619665792017677,,44815.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Harvester,6,220935.0,247994,1.122474936067169,,80563.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Autocannon_25mm,1,3250.0,5951,1.831076923076923,,3661.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Autocannon_25mm,2,6825.0,9666,1.4162637362637363,,5840.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Autocannon_25mm,3,22425.0,25585,1.1409141583054627,,15360.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Autocannon_25mm,4,53625.0,62099,1.15802331002331,,27765.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Autocannon_25mm,5,107575.0,122979,1.1431931210783175,,43623.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turrets_Small_Autocannon_25mm,6,210535.0,235447,1.118327119006341,,76392.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_CruiseMissile,1,3900.0,6811,1.7464102564102564,,4406.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_CruiseMissile,2,7475.0,10637,1.4230100334448161,,6585.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_CruiseMissile,3,23075.0,26706,1.1573564463705308,,16105.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_CruiseMissile,4,54275.0,63668,1.1730631045601105,,28510.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_CruiseMissile,5,108225.0,124996,1.154964194964195,,44368.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_CruiseMissile,6,220545.0,246649,1.1183613321544357,,80116.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Artillery,1,3640.0,6467,1.7766483516483516,,4108.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Artillery,2,7215.0,10249,1.4205128205128206,,6287.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Artillery,3,22815.0,26258,1.1509094893710279,,15807.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Artillery,4,54015.0,63041,1.167101731000648,,28212.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Artillery,5,107965.0,124190,1.1502801833927663,,44070.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Artillery,6,220285.0,245753,1.1156138638581836,,79818.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Torpedo,1,4420.0,7498,1.6963800904977375,,5002.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Torpedo,2,7995.0,11414,1.4276422764227643,,7181.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Torpedo,3,23595.0,27602,1.1698241152786608,,16701.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Torpedo,4,54795.0,64923,1.1848343826991514,,29106.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Torpedo,5,108745.0,126610,1.1642834153294404,,44964.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Torpedo,6,221065.0,248442,1.1238414041119127,,80712.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_PulseCannon,1,4940.0,8185,1.6568825910931173,,5598.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_PulseCannon,2,8515.0,12191,1.4317087492660012,,7777.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_PulseCannon,3,24115.0,28499,1.1817955629276384,,17297.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_PulseCannon,4,55315.0,66178,1.1963843442104312,,29702.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_PulseCannon,5,109265.0,128224,1.1735139340136365,,45560.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_PulseCannon,6,221585.0,250235,1.1292957555791232,,81308.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Beam,1,7865.0,9839,1.2509853782581055,,7032.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Beam,2,11440.0,14060,1.229020979020979,,9211.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Beam,3,27040.0,30656,1.1337278106508877,,18731.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Beam,4,58240.0,69198,1.1881524725274726,,31136.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Beam,5,112190.0,132106,1.1775202780996523,,46994.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Beam,6,224510.0,254549,1.1337980490846733,,82742.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Railgun,1,4160.0,7154,1.7197115384615385,,4704.0,1500.0,-0.045,0.05,0.15,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Railgun,2,7735.0,11026,1.4254686489980608,,6883.0,1575.0,-0.045,0.05,0.3,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Railgun,3,23335.0,27154,1.1636597385901006,,16403.0,1650.0,-0.045,0.05,0.5,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Railgun,4,54535.0,64296,1.1789859723113596,,28808.0,1725.0,-0.045,0.05,1.1,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Railgun,5,108485.0,125803,1.159634972576854,,44666.0,1800.0,-0.045,0.05,1.7,1.0,turretSize=Small
+turret,DT_Items_Turrets_Small,Item_Turret_Small_Railgun,6,220805.0,247546,1.1211068589932294,,80414.0,1875.0,-0.045,0.05,2.0,1.0,turretSize=Small
+blueprint,DT_Blueprints_Items,Item_Blueprint_Fuel_Small,0,5000.0,13700,2.74,,,,,,,10.0,"target=Item_Fuel_Small(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Items,Item_BPC_Fuel_Medium,0,25000.0,44110,1.7644,,,,,,,10.0,"target=Item_Fuel_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Items,Blueprint_Deployable_Cruise_Bubble,0,468000.0,1117200,2.387179487179487,,,,,,,10.0,"target=Item_Deployable_Cruise_Bubble(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Items,Blueprint_Fuel_Large,0,125000.0,147880,1.18304,,,,,,,10.0,"target=Item_Fuel_Large(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Items,Blueprint_Deployable_Cruise_Bubble_Small,0,234000.0,458850,1.9608974358974358,,,,,,,10.0,"target=Item_Deployable_Cruise_Bubble_Small(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_25mm_Armor_Plating,0,24700.0,38830,1.5720647773279353,,,,,,,10.0,"target=Item_25mm_Armor_Plating(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_50mm_Armor_Plating,0,48100.0,83610,1.7382536382536382,,,,,,,10.0,"target=Item_50mm_Armor_Plating(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_100mm_Armor_Plating_1,0,59800.0,132000,2.2073578595317724,,,,,,,10.0,"target=Item_100mm_Armor_Plating_1(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_200mm_Armor_Plating_2,0,87100.0,337810,3.8784156142365096,,,,,,,10.0,"target=Item_200mm_Armor_Plating_2(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Armor_Resistance_Kinetic,0,18200.0,58960,3.2395604395604396,,,,,,,10.0,"target=Item_Armor_Resistance_Kinetic(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Armor_Resistance_Thermal,0,18200.0,58960,3.2395604395604396,,,,,,,10.0,"target=Item_Armor_Resistance_Thermal(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Armor_Resistance_Explosive,0,18200.0,58960,3.2395604395604396,,,,,,,10.0,"target=Item_Armor_Resistance_Explosive(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Small_Armor_Repair,0,27300.0,44220,1.6197802197802198,,,,,,,10.0,"target=Item_Module_Small_Armor_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Medium_Armor_Repair,0,70200.0,129750,1.8482905982905984,,,,,,,10.0,"target=Item_Module_Medium_Armor_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Large_Armor_Repair,0,140400.0,347150,2.4725783475783474,,,,,,,10.0,"target=Item_Module_Large_Armor_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Capital_Armor_Repair,0,331500.0,1518520,4.580754147812971,,,,,,,10.0,"target=Item_Module_Capital_Armor_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Small_Subsystem_Repair,0,20800.0,35590,1.7110576923076923,,,,,,,10.0,"target=Item_Module_Small_Subsystem_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Small_Attrition_Repair,0,20800.0,35590,1.7110576923076923,,,,,,,10.0,"target=Item_Module_Small_Attrition_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Medium_Subsystem_Repair,0,44200.0,94890,2.1468325791855203,,,,,,,10.0,"target=Item_Module_Medium_Subsystem_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Medium_Attrition_Repair,0,44200.0,94890,2.1468325791855203,,,,,,,10.0,"target=Item_Module_Medium_Attrition_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Large_Subsystem_Repair,0,87100.0,272850,3.132606199770379,,,,,,,10.0,"target=Item_Module_Large_Subsystem_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Large_Attrition_Repair,0,87100.0,272850,3.132606199770379,,,,,,,10.0,"target=Item_Module_Large_Attrition_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Capital_Subsystem_Repair,0,204100.0,1264430,6.19514943655071,,,,,,,10.0,"target=Item_Module_Capital_Subsystem_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Capital_Attrition_Repair,0,204100.0,1264430,6.19514943655071,,,,,,,10.0,"target=Item_Module_Capital_Attrition_Repair(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Module_Damage_Control_Unit,0,19500.0,59940,3.0738461538461537,,,,,,,10.0,"target=Item_Module_Damage_Control_Unit(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Armor_Hull,Blueprint_Capital_Armor_Plating,0,204100.0,1264430,6.19514943655071,,,,,,,10.0,"target=Item_Capital_Armor_Plating(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_Astrionics_Strike_Analyzer,0,130000.0,207500,1.5961538461538463,,,,,,,10.0,"target=Item_Strike_Analyzer(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_Astrionics_Target_Rangefinder,0,117000.0,190220,1.6258119658119659,,,,,,,10.0,"target=Item_Target_Rangefinder(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_Astrionics_Targeting_Neuralink,0,143000.0,224770,1.5718181818181818,,,,,,,10.0,"target=Item_Target_Neuralink(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_Heat_Sink,0,91000.0,155680,1.7107692307692308,,,,,,,10.0,"target=Item_Heat_Sink(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_PG_Upgrade,0,65000.0,121140,1.8636923076923078,,,,,,,10.0,"target=Item_PG_Upgrade(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_Turret_Cap_Reduce,0,117000.0,190220,1.6258119658119659,,,,,,,10.0,"target=Item_Turret_Cap_Reduce(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_ShieldAmplifier_General,0,169000.0,258570,1.53,,,,,,,10.0,"target=Item_ShieldAmplifier_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_RepairEnhancer_General,0,169000.0,258570,1.53,,,,,,,10.0,"target=Iteam_RepairEnhancer_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_ResearchNetCore_General,0,1001000.0,1402780,1.4013786213786215,,,,,,,10.0,"target=Item_ResearchNetCore_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_RemoteRepairEnhancer_General,0,169000.0,258570,1.53,,,,,,,10.0,"target=Item_RemoteRepairEnhancer_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Astrionics,Blueprint_Sensor_Calibrator_General,0,91000.0,155680,1.7107692307692308,,,,,,,10.0,"target=Item_Sensor_Calibrator_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Nanofiber_General,0,10400.0,48590,4.672115384615385,,,,,,,10.0,"target=Item_Module_Nanofiber_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_CPU_Mainframe_Upgrade,0,10400.0,47850,4.600961538461538,,,,,,,10.0,"target=Item_Module_CPU_Mainframe_Upgrade(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Small_Afterburner,0,29900.0,45410,1.5187290969899665,,,,,,,10.0,"target=Item_Module_Small_Afterburner(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Fighter_Cruise_Booster,0,29900.0,45410,1.5187290969899665,,,,,,,10.0,"target=Item_Module_Fighter_Cruise_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Medium_Afterburner,0,49400.0,116590,2.3601214574898783,,,,,,,10.0,"target=Item_Module_Medium_Afterburner(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Frigate_Cruise_Booster,0,49400.0,116590,2.3601214574898783,,,,,,,10.0,"target=Item_Module_Frigate_Cruise_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Cargo_Extender,0,10400.0,50110,4.818269230769231,,,,,,,10.0,"target=Item_Module_Cargo_Extender(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_CapBattery_General,0,13000.0,52050,4.003846153846154,,,,,,,10.0,"target=Item_Module_CapBattery_General(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Corvette_Afterburner,0,37700.0,69910,1.8543766578249337,,,,,,,10.0,"target=Item_Module_Corvette_Afterburner(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Corvette_Cruise_Booster,0,37700.0,69910,1.8543766578249337,,,,,,,10.0,"target=Item_Module_Corvette_Cruise_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Cruiser_Afterburner,0,88400.0,340130,3.8476244343891404,,,,,,,10.0,"target=Item_Module_Cruiser_Afterburner(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Cruiser_Cruise_Booster,0,88400.0,340130,3.8476244343891404,,,,,,,10.0,"target=Item_Module_Cruiser_Cruise_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Capital_Afterburner,0,205400.0,1267090,6.168889970788705,,,,,,,10.0,"target=Item_Module_Capital_Afterburner(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Chassis,Blueprint_Module_Capital_Cruise_Booster,0,205400.0,1267090,6.168889970788705,,,,,,,10.0,"target=Item_Module_Capital_Cruise_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Shield_Resistance_Kinetic,0,20800.0,62410,3.0004807692307693,,,,,,,10.0,"target=Item_Shield_Resistance_Kinetic(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Shield_Resistance_Thermal,0,20800.0,62410,3.0004807692307693,,,,,,,10.0,"target=Item_Shield_Resistance_Thermal(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Shield_Resistance_Explosive,0,20800.0,62410,3.0004807692307693,,,,,,,10.0,"target=Item_Shield_Resistance_Explosive(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Small_Shield_Booster,0,27300.0,44220,1.6197802197802198,,,,,,,10.0,"target=Item_Module_Small_Shield_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Medium_Shield_Booster,0,70200.0,129750,1.8482905982905984,,,,,,,10.0,"target=Item_Module_Medium_Shield_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Large_Shield_Booster,0,140400.0,347150,2.4725783475783474,,,,,,,10.0,"target=Item_Module_Large_Shield_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Capital_Shield_Booster,0,331500.0,1518520,4.580754147812971,,,,,,,10.0,"target=Item_Module_Capital_Shield_Booster(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Small_Shield_Extender,0,36400.0,53630,1.4733516483516484,,,,,,,10.0,"target=Item_Module_Small_Shield_Extender(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Medium_Shield_Extender,0,48100.0,114560,2.381704781704782,,,,,,,10.0,"target=Item_Module_Medium_Shield_Extender(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Large_Shield_Extender,0,87100.0,337810,3.8784156142365096,,,,,,,10.0,"target=Item_Module_Large_Shield_Extender(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Corvette_Shield_Extender,0,40300.0,72750,1.805210918114144,,,,,,,10.0,"target=Item_Module_Corvette_Shield_Extender(item), tier=generic, mult=10"
+blueprint,DT_Blueprint_Shield,Blueprint_Module_Capital_Shield_Extender,0,204100.0,1264430,6.19514943655071,,,,,,,10.0,"target=Item_Module_Capital_Shield_Extender(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Capitals,Blueprint_Ship_Capital_Battleship_Sulaki_Nashak,0,83499000.0,96408096,1.1546018036144146,,,,,,,10.0,"target=Capital_Battleship_Sulaki_Nashak(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Sulaki_Heavy,0,254800.0,628908,2.468241758241758,,,,,,,12.0,"target=Corvette_Sulaki_Heavy(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Orunai_Heavy_Shepperd,0,338000.0,524700,1.5523668639053254,,,,,,,10.0,"target=Corvette_Orunai_Heavy_Shepperd(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Bedulin_Worker_Amil,0,297700.0,477320,1.6033590863285185,,,,,,,10.0,"target=Corvette_Bedulin_Worker_Amil(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Bedulin_Support_Shafi,0,211900.0,407690,1.9239735724398301,,,,,,,10.0,"target=Corvette_Bedulin_Support_Shafi(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Bedulin_Heavy_Qaddaf,0,219700.0,410360,1.8678197542102868,,,,,,,10.0,"target=Corvette_Bedulin_Heavy_Qaddaf(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Inari_Heavy_Wakizashi,0,258700.0,547503,2.1163625821414764,,,,,,,11.0,"target=Corvette_Inari_Heavy_Wakizashi(ship), tier=broad, mult=11"
+blueprint,DT_Blueprints_Ships_Corvettes,Blueprint_Ship_Corvette_Saidar_Gunship_Acolytus,0,252200.0,630396,2.4995876288659793,,,,,,,12.0,"target=Corvette_Saidar_Gunship_Acolytus(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Cruisers,Blueprint_Ship_Cruiser_Inari_Destroyer_Odachi,0,15614300.0,19606774,1.255693434864195,,,,,,,11.0,"target=Cruiser_Inari_Destroyer_Odachi(ship), tier=broad, mult=11"
+blueprint,DT_Blueprints_Ships_Cruisers,Blueprint_Ship_Small_Capital_Bedulin_Freighter_Zamila,0,9428900.0,10535360,1.1173477287912694,,,,,,,10.0,"target=Small_Capital_Bedulin_Freighter_Zamila(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Cruisers,Blueprint_Ship_Small_Capital_Bedulin_Light_Carrier_Hijin,0,14246700.0,14932070,1.0481072809843683,,,,,,,10.0,"target=Small_Capital_Bedulin_Light_Carrier_Hijin(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Cruisers,Blueprint_Ship_Small_Capital_Bedulin_Destroyer_Samum,0,14246700.0,14932070,1.0481072809843683,,,,,,,10.0,"target=Small_Capital_Bedulin_Destroyer_Samum(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Cruisers,Blueprint_Ship_Cruiser_Scrapper_Light_Carrier_Carrion,0,13650000.0,14400950,1.055014652014652,,,,,,,10.0,"target=Cruiser_Scrapper_Light_Carrier_Carrion(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Figher_Orunai_LightWorker_Tiller,0,78000.0,166600,2.135897435897436,,,,,,,10.0,"target=Figher_Orunai_LightWorker_Tiller(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Figher_Scrapper_Raven,0,78000.0,166600,2.135897435897436,,,,,,,10.0,"target=Figher_Scrapper_Raven(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Orunai_Hound,0,117000.0,197240,1.685811965811966,,,,,,,10.0,"target=Fighter_Orunai_Hound(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Sulaki_Interceptor_Skiv,0,97500.0,267480,2.7433846153846155,,,,,,,12.0,"target=Fighter_Sulaki_Interceptor_Skiv(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Bedulin_Interceptor_Sayyaf,0,109200.0,197240,1.8062271062271062,,,,,,,10.0,"target=Fighter_Bedulin_Interceptor_Sayyaf(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Bedulin_Scout_Dalil,0,85800.0,174260,2.031002331002331,,,,,,,10.0,"target=Fighter_Bedulin_Scout_Dalil(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Inari_Interceptor_Tanto,0,105300.0,234025,2.222459639126306,,,,,,,11.0,"target=Fighter_Inari_Interceptor_Tanto(ship), tier=broad, mult=11"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Saidar_Interceptor_Lector,0,101400.0,273000,2.6923076923076925,,,,,,,12.0,"target=Fighter_Saidar_Interceptor_Lector(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Fighters,Blueprint_Ship_Fighter_Saidar_Bomber_Libator,0,162500.0,374760,2.306215384615385,,,,,,,12.0,"target=Fighter_Saidar_Bomber_Libator(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Support_Orunai_Oxcart,0,1600300.0,2256890,1.4102918202836967,,,,,,,10.0,"target=Frigate_Support_Orunai_Oxcart(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Transport_Orunai_Oxen,0,1151800.0,1845000,1.6018405973259247,,,,,,,10.0,"target=Frigate_Transport_Orunai_Oxen(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Support_Sulaki_Madar,0,1800500.0,3440928,1.9110958067203554,,,,,,,12.0,"target=Frigate_Support_Sulaki_Madar(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Assault_Sulaki_Ratakin,0,1440400.0,2966184,2.0592779783393502,,,,,,,12.0,"target=Frigate_Assault_Sulaki_Ratakin(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Support_Bedulin_Sannad,0,1283100.0,1927210,1.5019951679526147,,,,,,,10.0,"target=Frigate_Support_Bedulin_Sannad(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Assault_Bedulin_Battash,0,1569100.0,2240680,1.428003314001657,,,,,,,10.0,"target=Frigate_Assault_Bedulin_Battash(ship), tier=generic, mult=10"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Flak_Saidar_Diaconus,0,1283100.0,2775180,2.1628711713818096,,,,,,,12.0,"target=Frigate_Flak_Saidar_Diaconus(ship), tier=true, mult=12"
+blueprint,DT_Blueprints_Ships_Frigates,Blueprint_Ship_Frigate_Flak_Inari_Uchigatana,0,1283100.0,2331923,1.8174132959239342,,,,,,,11.0,"target=Frigate_Flak_Inari_Uchigatana(ship), tier=broad, mult=11"
+blueprint,DT_Blueprints_Electronic_Warfare_Turrets,Blueprint_Turret_GravityProjector_Small,0,114400.0,167760,1.4664335664335664,,,,,,,10.0,"target=Item_Turret_GravityProjector_Small(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Electronic_Warfare_Turrets,Blueprint_Turret_GravityProjector_Medium,0,312000.0,544240,1.7443589743589745,,,,,,,10.0,"target=Item_Turret_GravityProjector_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Huge_Turrets,Blueprint_Turret_Artillery_Capital,0,730600.0,4848480,6.636298932384341,,,,,,,10.0,"target=Item_Turret_Artillery_Capital(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_Railgun_Large,0,224900.0,1010790,4.494397510004446,,,,,,,11.0,"target=Item_Turret_Railgun_Large(item), tier=broad, mult=11"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_Autocannon_Large,0,175500.0,739720,4.214928774928775,,,,,,,10.0,"target=Item_Turret_Autocannon_Large(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_Artillery_Large,0,196300.0,779990,3.973458991339786,,,,,,,10.0,"target=Item_Turret_Artillery_Large(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_PulseCannon_Large,0,266500.0,1108228,4.158454033771107,,,,,,,11.0,"target=Item_Turret_PulseCannon_Large(item), tier=broad, mult=11"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_Missile_Large,0,210600.0,807680,3.8351377018043684,,,,,,,10.0,"target=Item_Turret_Missile_Large(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_Harvester_Large,0,231400.0,847940,3.664390665514261,,,,,,,10.0,"target=Item_Turret_Harvester_Large(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Large_Turrets,Blueprint_Turret_Beam_Large,0,410150.0,1031970,2.516079483115933,,,,,,,10.0,"target=Item_Turret_Beam_Large(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Turret_Harvester_Medium,0,118300.0,253570,2.1434488588334744,,,,,,,10.0,"target=Item_Turret_Harvester_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Turret_Autocannon_Medium,0,89700.0,210650,2.3483835005574134,,,,,,,10.0,"target=Item_Turret_Autocannon_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Missile_Medium,0,106600.0,236010,2.2139774859287056,,,,,,,10.0,"target=Item_Missile_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Artillery_Medium,0,100100.0,226260,2.2603396603396604,,,,,,,10.0,"target=Item_Artillery_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Torpedo_Medium,0,120900.0,257470,2.129611248966088,,,,,,,10.0,"target=Item_Torpedo_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_PulseCannon_Medium,0,135200.0,337502,2.4963165680473374,,,,,,,11.0,"target=Item_PulseCannon_Medium(item), tier=broad, mult=11"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Beam_Medium,0,225550.0,339150,1.5036577255597428,,,,,,,10.0,"target=Item_Beam_Medium(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Medium_Turrets,Blueprint_Railgun_Medium,0,114400.0,299728,2.62,,,,,,,11.0,"target=Item_Railgun_Medium(item), tier=broad, mult=11"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Small_Shield_Emitter,0,74100.0,114500,1.5452091767881242,,,,,,,10.0,"target=Item_Turret_Small_Shield_Emitter(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Medium_Shield_Emitter_0,0,202800.0,380370,1.8755917159763313,,,,,,,10.0,"target=Item_Turret_Medium_Shield_Emitter_0(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Large_Shield_Emitter_1,0,401700.0,1177630,2.931615633557381,,,,,,,10.0,"target=Item_Turret_Large_Shield_Emitter_1(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Small_Remote_Repair_Armor,0,68900.0,107620,1.5619738751814223,,,,,,,10.0,"target=Item_Turret_Small_Remote_Repair_Armor(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Medium_Remote_Repair_Armor_0,0,188500.0,358910,1.9040318302387267,,,,,,,10.0,"target=Item_Turret_Medium_Remote_Repair_Armor_0(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Large_Remote_Repair_Armor_1,0,373100.0,1122260,3.0079335298847494,,,,,,,10.0,"target=Item_Turret_Large_Remote_Repair_Armor_1(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Small_Remote_Repair_Subsystems,0,65000.0,102470,1.5764615384615384,,,,,,,10.0,"target=Item_Turret_Small_Remote_Repair_Subsystems(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Small_Remote_Repair_Attrition,0,65000.0,102470,1.5764615384615384,,,,,,,10.0,"target=Item_Turret_Small_Remote_Repair_Attrition(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Medium_Remote_Repair_Subsystems,0,178100.0,343300,1.9275687815833802,,,,,,,10.0,"target=Item_Turret_Medium_Remote_Repair_Subsystems(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Medium_Remote_Repair_Attrition,0,178100.0,343300,1.9275687815833802,,,,,,,10.0,"target=Item_Turret_Medium_Remote_Repair_Attrition(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Large_Remote_Repair_Subsystems,0,352300.0,1082000,3.0712460970763553,,,,,,,10.0,"target=Item_Turret_Large_Remote_Repair_Subsystems(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Remote_Repair_Turrets,Blueprint_Turret_Large_Remote_Repair_Attrition,0,352300.0,1082000,3.0712460970763553,,,,,,,10.0,"target=Item_Turret_Large_Remote_Repair_Attrition(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turrets_Small_Harvester,0,42900.0,73260,1.7076923076923076,,,,,,,10.0,"target=Item_Turrets_Small_Harvester(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turrets_Small_Autocannon_25mm,0,32500.0,59510,1.831076923076923,,,,,,,10.0,"target=Item_Turrets_Small_Autocannon_25mm(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turret_Small_CruiseMissile,0,39000.0,68110,1.7464102564102564,,,,,,,10.0,"target=Item_Turret_Small_CruiseMissile(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turret_Small_Artillery,0,36400.0,64670,1.7766483516483516,,,,,,,10.0,"target=Item_Turret_Small_Artillery(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turret_Small_Torpedo,0,44200.0,74980,1.6963800904977375,,,,,,,10.0,"target=Item_Turret_Small_Torpedo(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turret_Small_PulseCannon,0,49400.0,99044,2.004939271255061,,,,,,,11.0,"target=Item_Turret_Small_PulseCannon(item), tier=broad, mult=11"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turret_Small_Beam,0,78650.0,98390,1.2509853782581055,,,,,,,10.0,"target=Item_Turret_Small_Beam(item), tier=generic, mult=10"
+blueprint,DT_Blueprints_Small_Turrets,Blueprint_Turret_Small_Railgun,0,41600.0,86559,2.0807451923076923,,,,,,,11.0,"target=Item_Turret_Small_Railgun(item), tier=broad, mult=11"

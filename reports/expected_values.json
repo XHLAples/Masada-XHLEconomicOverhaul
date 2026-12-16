@@ -1,0 +1,1671 @@
+{
+ "items": {
+  "DT_Items_Ore_ModuleOre": {
+   "Item_Ore_Tratinite": {
+    "BaseValue": 149
+   },
+   "Item_Ore_Blumanite": {
+    "BaseValue": 2179
+   },
+   "Item_Ore_Salican": {
+    "BaseValue": 476
+   },
+   "Item_Ore_Galumite": {
+    "BaseValue": 12405
+   },
+   "Item_Ore_Hebalinazumtharain": {
+    "BaseValue": 15858
+   },
+   "Item_Ore_Rokannite": {
+    "BaseValue": 2979
+   }
+  },
+  "DT_Items_Ore_ShipOre": {
+   "Item_Ice": {
+    "BaseValue": 122
+   },
+   "Item_Bastal": {
+    "BaseValue": 383
+   },
+   "Item_Corund": {
+    "BaseValue": 719
+   },
+   "Item_Dexalate": {
+    "BaseValue": 306
+   },
+   "Item_Vulspar": {
+    "BaseValue": 6471
+   },
+   "Item_Hephite": {
+    "BaseValue": 6329
+   }
+  },
+  "DT_Items_Deployables": {
+   "Item_Deployable_Cruise_Bubble": {
+    "BaseValue": 111720
+   },
+   "Item_Deployable_Cruise_Bubble_Small": {
+    "BaseValue": 45885
+   }
+  },
+  "DT_Items": {
+   "Item_Fuel_Small": {
+    "BaseValue": 1370,
+    "MaxStack": 10
+   },
+   "Item_Fuel_Medium": {
+    "BaseValue": 4411
+   },
+   "Item_Fuel_Large": {
+    "BaseValue": 14788,
+    "MaxStack": 10
+   }
+  },
+  "DT_Items_Modules_Armor_Hull": {
+   "Item_25mm_Armor_Plating": {
+    "BaseValue": 3883,
+    "TechPrices": [
+     3883,
+     7155,
+     16536,
+     48234,
+     103216,
+     209167
+    ]
+   },
+   "Item_50mm_Armor_Plating": {
+    "BaseValue": 8361,
+    "TechPrices": [
+     8361,
+     12546,
+     31183,
+     71331,
+     137140,
+     284740
+    ]
+   },
+   "Item_100mm_Armor_Plating_1": {
+    "BaseValue": 13200,
+    "TechPrices": [
+     13200,
+     18519,
+     45386,
+     94862,
+     173313,
+     362979
+    ]
+   },
+   "Item_200mm_Armor_Plating_2": {
+    "BaseValue": 33781,
+    "TechPrices": [
+     33781,
+     46902,
+     94912,
+     205021,
+     381565,
+     849294
+    ]
+   },
+   "Item_Armor_Resistance_Kinetic": {
+    "BaseValue": 5896,
+    "TechPrices": [
+     5896,
+     9717,
+     17196,
+     50651,
+     108690,
+     238331
+    ]
+   },
+   "Item_Armor_Resistance_Thermal": {
+    "BaseValue": 5896,
+    "TechPrices": [
+     5896,
+     9717,
+     17196,
+     50651,
+     108690,
+     238331
+    ]
+   },
+   "Item_Armor_Resistance_Explosive": {
+    "BaseValue": 5896,
+    "TechPrices": [
+     5896,
+     9717,
+     17196,
+     50651,
+     108690,
+     238331
+    ]
+   },
+   "Item_Module_Small_Armor_Repair": {
+    "BaseValue": 4422,
+    "TechPrices": [
+     4422,
+     7904,
+     18533,
+     52284,
+     110483,
+     221966
+    ]
+   },
+   "Item_Module_Medium_Armor_Repair": {
+    "BaseValue": 12975,
+    "TechPrices": [
+     12975,
+     20759,
+     48680,
+     95559,
+     167790,
+     344831
+    ]
+   },
+   "Item_Module_Large_Armor_Repair": {
+    "BaseValue": 34715,
+    "TechPrices": [
+     34715,
+     49375,
+     108634,
+     210358,
+     412496,
+     928736
+    ]
+   },
+   "Item_Module_Capital_Armor_Repair": {
+    "BaseValue": 151852,
+    "TechPrices": [
+     151852,
+     211723,
+     421871,
+     841347,
+     1557561,
+     3686145
+    ]
+   },
+   "Item_Module_Small_Subsystem_Repair": {
+    "BaseValue": 3559,
+    "TechPrices": [
+     3559,
+     6927,
+     15247,
+     47684,
+     104569,
+     215395
+    ]
+   },
+   "Item_Module_Small_Attrition_Repair": {
+    "BaseValue": 3559,
+    "TechPrices": [
+     3559,
+     6927,
+     15247,
+     47684,
+     104569,
+     215395
+    ]
+   },
+   "Item_Module_Medium_Subsystem_Repair": {
+    "BaseValue": 9489,
+    "TechPrices": [
+     9489,
+     13874,
+     31829,
+     71967,
+     137458,
+     292550
+    ]
+   },
+   "Item_Module_Medium_Attrition_Repair": {
+    "BaseValue": 9489,
+    "TechPrices": [
+     9489,
+     13874,
+     31829,
+     71967,
+     137458,
+     292550
+    ]
+   },
+   "Item_Module_Large_Subsystem_Repair": {
+    "BaseValue": 27285,
+    "TechPrices": [
+     27285,
+     37882,
+     76660,
+     165594,
+     308187,
+     685968
+    ]
+   },
+   "Item_Module_Large_Attrition_Repair": {
+    "BaseValue": 27285,
+    "TechPrices": [
+     27285,
+     37882,
+     76660,
+     165594,
+     308187,
+     685968
+    ]
+   },
+   "Item_Module_Capital_Subsystem_Repair": {
+    "BaseValue": 126443,
+    "TechPrices": [
+     126443,
+     169794,
+     306918,
+     599447,
+     1046936,
+     2354939
+    ]
+   },
+   "Item_Module_Capital_Attrition_Repair": {
+    "BaseValue": 126443,
+    "TechPrices": [
+     126443,
+     169794,
+     306918,
+     599447,
+     1046936,
+     2354939
+    ]
+   },
+   "Item_Module_Damage_Control_Unit": {
+    "BaseValue": 5994,
+    "TechPrices": [
+     5994,
+     9828,
+     18044,
+     51838,
+     110217,
+     249035
+    ]
+   },
+   "Item_Capital_Armor_Plating": {
+    "BaseValue": 126443,
+    "TechPrices": [
+     126443,
+     169794,
+     306918,
+     599447,
+     1046936,
+     2354939
+    ]
+   }
+  },
+  "DT_Items_Modules_Astrionics": {
+   "Item_Strike_Analyzer": {
+    "BaseValue": 20750,
+    "TechPrices": [
+     20750,
+     32219,
+     81305,
+     166662,
+     301006,
+     641194
+    ]
+   },
+   "Item_Heat_Sink": {
+    "BaseValue": 15568,
+    "TechPrices": [
+     15568,
+     23506,
+     57577,
+     133443,
+     258296,
+     557704
+    ]
+   },
+   "Item_Target_Rangefinder": {
+    "BaseValue": 19022,
+    "TechPrices": [
+     19022,
+     30266,
+     74734,
+     157462,
+     289178,
+     619043
+    ]
+   },
+   "Item_PG_Upgrade": {
+    "BaseValue": 12114,
+    "TechPrices": [
+     12114,
+     19601,
+     44435,
+     88785,
+     157719,
+     328842
+    ]
+   },
+   "Item_Target_Neuralink": {
+    "BaseValue": 22477,
+    "TechPrices": [
+     22477,
+     34171,
+     87876,
+     175862,
+     355993,
+     774359
+    ]
+   },
+   "Item_Turret_Cap_Reduce": {
+    "BaseValue": 19022,
+    "TechPrices": [
+     19022,
+     30266,
+     74734,
+     157462,
+     289178,
+     619043
+    ]
+   },
+   "Item_ShieldAmplifier_General": {
+    "BaseValue": 25857,
+    "TechPrices": [
+     25857,
+     40848,
+     104216,
+     224997,
+     419167,
+     898603
+    ]
+   },
+   "Iteam_RepairEnhancer_General": {
+    "BaseValue": 25857,
+    "TechPrices": [
+     25857,
+     40848,
+     104216,
+     224997,
+     419167,
+     898603
+    ]
+   },
+   "Item_ResearchNetCore_General": {
+    "BaseValue": 140278,
+    "TechPrices": [
+     140278,
+     229448,
+     612333,
+     1345025,
+     2530880,
+     5450920
+    ]
+   },
+   "Item_RemoteRepairEnhancer_General": {
+    "BaseValue": 25857,
+    "TechPrices": [
+     25857,
+     40848,
+     104216,
+     224997,
+     419167,
+     898603
+    ]
+   },
+   "Item_Sensor_Calibrator_General": {
+    "BaseValue": 15568,
+    "TechPrices": [
+     15568,
+     23506,
+     57577,
+     133443,
+     258296,
+     557704
+    ]
+   }
+  },
+  "DT_Items_Modules_Chassis": {
+   "Item_Module_CPU_Mainframe_Upgrade": {
+    "BaseValue": 4785,
+    "TechPrices": [
+     4785,
+     8461,
+     13588,
+     45600,
+     102196,
+     231115
+    ]
+   },
+   "Item_Module_Small_Afterburner": {
+    "BaseValue": 4541,
+    "TechPrices": [
+     4541,
+     7899,
+     18765,
+     51355,
+     107228,
+     213625
+    ]
+   },
+   "Item_Module_Fighter_Cruise_Booster": {
+    "BaseValue": 4541,
+    "TechPrices": [
+     4541,
+     7899,
+     18765,
+     51355,
+     107228,
+     213625
+    ]
+   },
+   "Item_Module_Medium_Afterburner": {
+    "BaseValue": 11659,
+    "TechPrices": [
+     11659,
+     16777,
+     39135,
+     86111,
+     162061,
+     350477
+    ]
+   },
+   "Item_Module_Frigate_Cruise_Booster": {
+    "BaseValue": 11659,
+    "TechPrices": [
+     11659,
+     16777,
+     39135,
+     86111,
+     162061,
+     350477
+    ]
+   },
+   "Item_Module_Cargo_Extender": {
+    "BaseValue": 5011,
+    "TechPrices": [
+     5011,
+     8812,
+     14113,
+     47165,
+     105569,
+     238537
+    ]
+   },
+   "Item_Module_CapBattery_General": {
+    "BaseValue": 5205,
+    "TechPrices": [
+     5205,
+     8936,
+     14855,
+     47374,
+     104477,
+     233649
+    ]
+   },
+   "Item_Module_Nanofiber_General": {
+    "BaseValue": 4859,
+    "TechPrices": [
+     4859,
+     8545,
+     13685,
+     45736,
+     102370,
+     231309
+    ]
+   },
+   "Item_Module_Corvette_Afterburner": {
+    "BaseValue": 6991,
+    "TechPrices": [
+     6991,
+     10998,
+     26380,
+     64608,
+     128495,
+     265697
+    ]
+   },
+   "Item_Module_Corvette_Cruise_Booster": {
+    "BaseValue": 6991,
+    "TechPrices": [
+     6991,
+     10998,
+     26380,
+     64608,
+     128495,
+     265697
+    ]
+   },
+   "Item_Module_Cruiser_Afterburner": {
+    "BaseValue": 34013,
+    "TechPrices": [
+     34013,
+     47163,
+     95215,
+     205445,
+     382109,
+     849898
+    ]
+   },
+   "Item_Module_Cruiser_Cruise_Booster": {
+    "BaseValue": 34013,
+    "TechPrices": [
+     34013,
+     47163,
+     95215,
+     205445,
+     382109,
+     849898
+    ]
+   },
+   "Item_Module_Capital_Afterburner": {
+    "BaseValue": 126709,
+    "TechPrices": [
+     126709,
+     170095,
+     308375,
+     601487,
+     1049558,
+     2357853
+    ]
+   },
+   "Item_Module_Capital_Cruise_Booster": {
+    "BaseValue": 126709,
+    "TechPrices": [
+     126709,
+     170095,
+     308375,
+     601487,
+     1049558,
+     2357853
+    ]
+   }
+  },
+  "DT_Items_Modules_Shield": {
+   "Item_Shield_Resistance_Kinetic": {
+    "BaseValue": 6241,
+    "TechPrices": [
+     6241,
+     10107,
+     19086,
+     53297,
+     112092,
+     251119
+    ]
+   },
+   "Item_Shield_Resistance_Thermal": {
+    "BaseValue": 6241,
+    "TechPrices": [
+     6241,
+     10107,
+     19086,
+     53297,
+     112092,
+     251119
+    ]
+   },
+   "Item_Shield_Resistance_Explosive": {
+    "BaseValue": 6241,
+    "TechPrices": [
+     6241,
+     10107,
+     19086,
+     53297,
+     112092,
+     251119
+    ]
+   },
+   "Item_Module_Small_Shield_Booster": {
+    "BaseValue": 4422,
+    "TechPrices": [
+     4422,
+     7904,
+     18533,
+     52284,
+     110483,
+     221966
+    ]
+   },
+   "Item_Module_Medium_Shield_Booster": {
+    "BaseValue": 12975,
+    "TechPrices": [
+     12975,
+     20759,
+     48680,
+     95559,
+     167790,
+     344831
+    ]
+   },
+   "Item_Module_Large_Shield_Booster": {
+    "BaseValue": 34715,
+    "TechPrices": [
+     34715,
+     49375,
+     108634,
+     210358,
+     412496,
+     928736
+    ]
+   },
+   "Item_Module_Capital_Shield_Booster": {
+    "BaseValue": 151852,
+    "TechPrices": [
+     151852,
+     211723,
+     421871,
+     841347,
+     1557561,
+     3686145
+    ]
+   },
+   "Item_Module_Small_Shield_Extender": {
+    "BaseValue": 5363,
+    "TechPrices": [
+     5363,
+     8829,
+     21894,
+     55735,
+     112861,
+     219884
+    ]
+   },
+   "Item_Module_Medium_Shield_Extender": {
+    "BaseValue": 11456,
+    "TechPrices": [
+     11456,
+     16547,
+     38021,
+     84551,
+     160056,
+     337632
+    ]
+   },
+   "Item_Module_Large_Shield_Extender": {
+    "BaseValue": 33781,
+    "TechPrices": [
+     33781,
+     46902,
+     94912,
+     205021,
+     381565,
+     849294
+    ]
+   },
+   "Item_Module_Corvette_Shield_Extender": {
+    "BaseValue": 7275,
+    "TechPrices": [
+     7275,
+     11319,
+     27505,
+     66182,
+     130519,
+     267946
+    ]
+   },
+   "Item_Module_Capital_Shield_Extender": {
+    "BaseValue": 126443,
+    "TechPrices": [
+     126443,
+     169794,
+     306918,
+     599447,
+     1046936,
+     2354939
+    ]
+   }
+  },
+  "DT_Items_ElectronicWarfare": {
+   "Item_Turret_GravityProjector_Small": {
+    "BaseValue": 16776,
+    "TechPrices": [
+     16776,
+     27584,
+     69886,
+     150243,
+     279241,
+     534533
+    ]
+   },
+   "Item_Turret_GravityProjector_Medium": {
+    "BaseValue": 54424,
+    "TechPrices": [
+     54424,
+     87767,
+     218838,
+     485041,
+     965774,
+     2111933
+    ]
+   }
+  },
+  "DT_Items_Turret_Remote_Repair": {
+   "Item_Turret_Small_Shield_Emitter": {
+    "BaseValue": 11450,
+    "TechPrices": [
+     11450,
+     15881,
+     32757,
+     72140,
+     135888,
+     258752
+    ]
+   },
+   "Item_Turret_Medium_Shield_Emitter_0": {
+    "BaseValue": 38037,
+    "TechPrices": [
+     38037,
+     53118,
+     105698,
+     208011,
+     414605,
+     878863
+    ]
+   },
+   "Item_Turret_Large_Shield_Emitter_1": {
+    "BaseValue": 117763,
+    "TechPrices": [
+     117763,
+     156217,
+     297202,
+     611092,
+     1167769,
+     2615431
+    ]
+   },
+   "Item_Turret_Small_Remote_Repair_Armor": {
+    "BaseValue": 10762,
+    "TechPrices": [
+     10762,
+     15105,
+     31860,
+     70885,
+     134275,
+     256959
+    ]
+   },
+   "Item_Turret_Medium_Remote_Repair_Armor_0": {
+    "BaseValue": 35891,
+    "TechPrices": [
+     35891,
+     50692,
+     102899,
+     204093,
+     360820,
+     747878
+    ]
+   },
+   "Item_Turret_Large_Remote_Repair_Armor_1": {
+    "BaseValue": 112226,
+    "TechPrices": [
+     112226,
+     149958,
+     289980,
+     562720,
+     1042690,
+     2292686
+    ]
+   },
+   "Item_Turret_Small_Remote_Repair_Subsystems": {
+    "BaseValue": 10247,
+    "TechPrices": [
+     10247,
+     14522,
+     31188,
+     69943,
+     133065,
+     255614
+    ]
+   },
+   "Item_Turret_Small_Remote_Repair_Attrition": {
+    "BaseValue": 10247,
+    "TechPrices": [
+     10247,
+     14522,
+     31188,
+     69943,
+     133065,
+     255614
+    ]
+   },
+   "Item_Turret_Medium_Remote_Repair_Subsystems": {
+    "BaseValue": 34330,
+    "TechPrices": [
+     34330,
+     48927,
+     100863,
+     201243,
+     357156,
+     733632
+    ]
+   },
+   "Item_Turret_Medium_Remote_Repair_Attrition": {
+    "BaseValue": 34330,
+    "TechPrices": [
+     34330,
+     48927,
+     100863,
+     201243,
+     357156,
+     733632
+    ]
+   },
+   "Item_Turret_Large_Remote_Repair_Subsystems": {
+    "BaseValue": 108200,
+    "TechPrices": [
+     108200,
+     145407,
+     284727,
+     555366,
+     1033236,
+     2269056
+    ]
+   },
+   "Item_Turret_Large_Remote_Repair_Attrition": {
+    "BaseValue": 108200,
+    "TechPrices": [
+     108200,
+     145407,
+     284727,
+     555366,
+     1033236,
+     2269056
+    ]
+   }
+  },
+  "DT_Items_Turrets_Capital": {
+   "Item_Turret_Artillery_Capital": {
+    "BaseValue": 484848,
+    "TechPrices": [
+     484848,
+     696676,
+     1498971,
+     3045538,
+     5665931,
+     13613713
+    ]
+   }
+  },
+  "DT_Items_Turrets_Large": {
+   "Item_Turret_Railgun_Large": {
+    "BaseValue": 83536,
+    "TechPrices": [
+     83536,
+     117526,
+     252557,
+     510328,
+     975330,
+     2178463
+    ]
+   },
+   "Item_Turret_Autocannon_Large": {
+    "BaseValue": 73972,
+    "TechPrices": [
+     73972,
+     106715,
+     240083,
+     492865,
+     952876,
+     2153515
+    ]
+   },
+   "Item_Turret_Artillery_Large": {
+    "BaseValue": 77999,
+    "TechPrices": [
+     77999,
+     111267,
+     245336,
+     500218,
+     962330,
+     2164020
+    ]
+   },
+   "Item_Turret_PulseCannon_Large": {
+    "BaseValue": 91589,
+    "TechPrices": [
+     91589,
+     126630,
+     263062,
+     525035,
+     994238,
+     2212598
+    ]
+   },
+   "Item_Turret_Missile_Large": {
+    "BaseValue": 80768,
+    "TechPrices": [
+     80768,
+     114396,
+     248947,
+     505273,
+     968830,
+     2171241
+    ]
+   },
+   "Item_Turret_Harvester_Large": {
+    "BaseValue": 84794,
+    "TechPrices": [
+     84794,
+     118948,
+     254199,
+     512626,
+     978284,
+     2181746
+    ]
+   },
+   "Item_Turret_Beam_Large": {
+    "BaseValue": 103197,
+    "TechPrices": [
+     103197,
+     143912,
+     283002,
+     591213,
+     1142211,
+     2600159
+    ]
+   }
+  },
+  "DT_Items_Turrets_Medium": {
+   "Item_Turret_Harvester_Medium": {
+    "BaseValue": 25357,
+    "TechPrices": [
+     25357,
+     38783,
+     89158,
+     184856,
+     336087,
+     710222
+    ]
+   },
+   "Item_Turret_Autocannon_Medium": {
+    "BaseValue": 21065,
+    "TechPrices": [
+     21065,
+     33932,
+     83560,
+     177019,
+     326011,
+     688852
+    ]
+   },
+   "Item_Missile_Medium": {
+    "BaseValue": 23601,
+    "TechPrices": [
+     23601,
+     36798,
+     86868,
+     181650,
+     331965,
+     695468
+    ]
+   },
+   "Item_Artillery_Medium": {
+    "BaseValue": 22626,
+    "TechPrices": [
+     22626,
+     35696,
+     85596,
+     179868,
+     329675,
+     692923
+    ]
+   },
+   "Item_Torpedo_Medium": {
+    "BaseValue": 25747,
+    "TechPrices": [
+     25747,
+     39224,
+     89667,
+     185568,
+     337003,
+     711240
+    ]
+   },
+   "Item_PulseCannon_Medium": {
+    "BaseValue": 27893,
+    "TechPrices": [
+     27893,
+     41650,
+     92466,
+     189487,
+     342041,
+     716838
+    ]
+   },
+   "Item_Beam_Medium": {
+    "BaseValue": 33915,
+    "TechPrices": [
+     33915,
+     45233,
+     96601,
+     195275,
+     349484,
+     735282
+    ]
+   },
+   "Item_Railgun_Medium": {
+    "BaseValue": 24771,
+    "TechPrices": [
+     24771,
+     38122,
+     88395,
+     183787,
+     334713,
+     708696
+    ]
+   }
+  },
+  "DT_Items_Turrets_Small": {
+   "Item_Turrets_Small_Harvester": {
+    "BaseValue": 7326,
+    "TechPrices": [
+     7326,
+     11220,
+     27378,
+     64609,
+     126207,
+     247994
+    ]
+   },
+   "Item_Turrets_Small_Autocannon_25mm": {
+    "BaseValue": 5951,
+    "TechPrices": [
+     5951,
+     9666,
+     25585,
+     62099,
+     122979,
+     235447
+    ]
+   },
+   "Item_Turret_Small_CruiseMissile": {
+    "BaseValue": 6811,
+    "TechPrices": [
+     6811,
+     10637,
+     26706,
+     63668,
+     124996,
+     246649
+    ]
+   },
+   "Item_Turret_Small_Artillery": {
+    "BaseValue": 6467,
+    "TechPrices": [
+     6467,
+     10249,
+     26258,
+     63041,
+     124190,
+     245753
+    ]
+   },
+   "Item_Turret_Small_Torpedo": {
+    "BaseValue": 7498,
+    "TechPrices": [
+     7498,
+     11414,
+     27602,
+     64923,
+     126610,
+     248442
+    ]
+   },
+   "Item_Turret_Small_PulseCannon": {
+    "BaseValue": 8185,
+    "TechPrices": [
+     8185,
+     12191,
+     28499,
+     66178,
+     128224,
+     250235
+    ]
+   },
+   "Item_Turret_Small_Beam": {
+    "BaseValue": 9839,
+    "TechPrices": [
+     9839,
+     14060,
+     30656,
+     69198,
+     132106,
+     254549
+    ]
+   },
+   "Item_Turret_Small_Railgun": {
+    "BaseValue": 7154,
+    "TechPrices": [
+     7154,
+     11026,
+     27154,
+     64296,
+     125803,
+     247546
+    ]
+   }
+  },
+  "DT_Blueprints_Items": {
+   "Item_Blueprint_Fuel_Small": {
+    "BaseValue": 13700
+   },
+   "Item_BPC_Fuel_Medium": {
+    "BaseValue": 44110
+   },
+   "Blueprint_Deployable_Cruise_Bubble": {
+    "BaseValue": 1117200
+   },
+   "Blueprint_Fuel_Large": {
+    "BaseValue": 147880
+   },
+   "Blueprint_Deployable_Cruise_Bubble_Small": {
+    "BaseValue": 458850
+   }
+  },
+  "DT_Blueprint_Armor_Hull": {
+   "Blueprint_25mm_Armor_Plating": {
+    "BaseValue": 38830
+   },
+   "Blueprint_50mm_Armor_Plating": {
+    "BaseValue": 83610
+   },
+   "Blueprint_100mm_Armor_Plating_1": {
+    "BaseValue": 132000
+   },
+   "Blueprint_200mm_Armor_Plating_2": {
+    "BaseValue": 337810
+   },
+   "Blueprint_Armor_Resistance_Kinetic": {
+    "BaseValue": 58960
+   },
+   "Blueprint_Armor_Resistance_Thermal": {
+    "BaseValue": 58960
+   },
+   "Blueprint_Armor_Resistance_Explosive": {
+    "BaseValue": 58960
+   },
+   "Blueprint_Module_Small_Armor_Repair": {
+    "BaseValue": 44220
+   },
+   "Blueprint_Module_Medium_Armor_Repair": {
+    "BaseValue": 129750
+   },
+   "Blueprint_Module_Large_Armor_Repair": {
+    "BaseValue": 347150
+   },
+   "Blueprint_Module_Capital_Armor_Repair": {
+    "BaseValue": 1518520
+   },
+   "Blueprint_Module_Small_Subsystem_Repair": {
+    "BaseValue": 35590
+   },
+   "Blueprint_Module_Small_Attrition_Repair": {
+    "BaseValue": 35590
+   },
+   "Blueprint_Module_Medium_Subsystem_Repair": {
+    "BaseValue": 94890
+   },
+   "Blueprint_Module_Medium_Attrition_Repair": {
+    "BaseValue": 94890
+   },
+   "Blueprint_Module_Large_Subsystem_Repair": {
+    "BaseValue": 272850
+   },
+   "Blueprint_Module_Large_Attrition_Repair": {
+    "BaseValue": 272850
+   },
+   "Blueprint_Module_Capital_Subsystem_Repair": {
+    "BaseValue": 1264430
+   },
+   "Blueprint_Module_Capital_Attrition_Repair": {
+    "BaseValue": 1264430
+   },
+   "Blueprint_Module_Damage_Control_Unit": {
+    "BaseValue": 59940
+   },
+   "Blueprint_Capital_Armor_Plating": {
+    "BaseValue": 1264430
+   }
+  },
+  "DT_Blueprint_Astrionics": {
+   "Blueprint_Astrionics_Strike_Analyzer": {
+    "BaseValue": 207500
+   },
+   "Blueprint_Astrionics_Target_Rangefinder": {
+    "BaseValue": 190220
+   },
+   "Blueprint_Astrionics_Targeting_Neuralink": {
+    "BaseValue": 224770
+   },
+   "Blueprint_Heat_Sink": {
+    "BaseValue": 155680
+   },
+   "Blueprint_PG_Upgrade": {
+    "BaseValue": 121140
+   },
+   "Blueprint_Turret_Cap_Reduce": {
+    "BaseValue": 190220
+   },
+   "Blueprint_ShieldAmplifier_General": {
+    "BaseValue": 258570
+   },
+   "Blueprint_RepairEnhancer_General": {
+    "BaseValue": 258570
+   },
+   "Blueprint_ResearchNetCore_General": {
+    "BaseValue": 1402780
+   },
+   "Blueprint_RemoteRepairEnhancer_General": {
+    "BaseValue": 258570
+   },
+   "Blueprint_Sensor_Calibrator_General": {
+    "BaseValue": 155680
+   }
+  },
+  "DT_Blueprint_Chassis": {
+   "Blueprint_Module_Nanofiber_General": {
+    "BaseValue": 48590
+   },
+   "Blueprint_Module_CPU_Mainframe_Upgrade": {
+    "BaseValue": 47850
+   },
+   "Blueprint_Module_Small_Afterburner": {
+    "BaseValue": 45410
+   },
+   "Blueprint_Module_Fighter_Cruise_Booster": {
+    "BaseValue": 45410
+   },
+   "Blueprint_Module_Medium_Afterburner": {
+    "BaseValue": 116590
+   },
+   "Blueprint_Module_Frigate_Cruise_Booster": {
+    "BaseValue": 116590
+   },
+   "Blueprint_Module_Cargo_Extender": {
+    "BaseValue": 50110
+   },
+   "Blueprint_Module_CapBattery_General": {
+    "BaseValue": 52050
+   },
+   "Blueprint_Module_Corvette_Afterburner": {
+    "BaseValue": 69910
+   },
+   "Blueprint_Module_Corvette_Cruise_Booster": {
+    "BaseValue": 69910
+   },
+   "Blueprint_Module_Cruiser_Afterburner": {
+    "BaseValue": 340130
+   },
+   "Blueprint_Module_Cruiser_Cruise_Booster": {
+    "BaseValue": 340130
+   },
+   "Blueprint_Module_Capital_Afterburner": {
+    "BaseValue": 1267090
+   },
+   "Blueprint_Module_Capital_Cruise_Booster": {
+    "BaseValue": 1267090
+   }
+  },
+  "DT_Blueprint_Shield": {
+   "Blueprint_Shield_Resistance_Kinetic": {
+    "BaseValue": 62410
+   },
+   "Blueprint_Shield_Resistance_Thermal": {
+    "BaseValue": 62410
+   },
+   "Blueprint_Shield_Resistance_Explosive": {
+    "BaseValue": 62410
+   },
+   "Blueprint_Module_Small_Shield_Booster": {
+    "BaseValue": 44220
+   },
+   "Blueprint_Module_Medium_Shield_Booster": {
+    "BaseValue": 129750
+   },
+   "Blueprint_Module_Large_Shield_Booster": {
+    "BaseValue": 347150
+   },
+   "Blueprint_Module_Capital_Shield_Booster": {
+    "BaseValue": 1518520
+   },
+   "Blueprint_Module_Small_Shield_Extender": {
+    "BaseValue": 53630
+   },
+   "Blueprint_Module_Medium_Shield_Extender": {
+    "BaseValue": 114560
+   },
+   "Blueprint_Module_Large_Shield_Extender": {
+    "BaseValue": 337810
+   },
+   "Blueprint_Module_Corvette_Shield_Extender": {
+    "BaseValue": 72750
+   },
+   "Blueprint_Module_Capital_Shield_Extender": {
+    "BaseValue": 1264430
+   }
+  },
+  "DT_Blueprints_Ships_Capitals": {
+   "Blueprint_Ship_Capital_Battleship_Sulaki_Nashak": {
+    "BaseValue": 96408096
+   }
+  },
+  "DT_Blueprints_Ships_Corvettes": {
+   "Blueprint_Ship_Corvette_Sulaki_Heavy": {
+    "BaseValue": 628908
+   },
+   "Blueprint_Ship_Corvette_Orunai_Heavy_Shepperd": {
+    "BaseValue": 524700
+   },
+   "Blueprint_Ship_Corvette_Bedulin_Worker_Amil": {
+    "BaseValue": 477320
+   },
+   "Blueprint_Ship_Corvette_Bedulin_Support_Shafi": {
+    "BaseValue": 407690
+   },
+   "Blueprint_Ship_Corvette_Bedulin_Heavy_Qaddaf": {
+    "BaseValue": 410360
+   },
+   "Blueprint_Ship_Corvette_Inari_Heavy_Wakizashi": {
+    "BaseValue": 547503
+   },
+   "Blueprint_Ship_Corvette_Saidar_Gunship_Acolytus": {
+    "BaseValue": 630396
+   }
+  },
+  "DT_Blueprints_Ships_Cruisers": {
+   "Blueprint_Ship_Cruiser_Inari_Destroyer_Odachi": {
+    "BaseValue": 19606774
+   },
+   "Blueprint_Ship_Small_Capital_Bedulin_Freighter_Zamila": {
+    "BaseValue": 10535360
+   },
+   "Blueprint_Ship_Small_Capital_Bedulin_Light_Carrier_Hijin": {
+    "BaseValue": 14932070
+   },
+   "Blueprint_Ship_Small_Capital_Bedulin_Destroyer_Samum": {
+    "BaseValue": 14932070
+   },
+   "Blueprint_Ship_Cruiser_Scrapper_Light_Carrier_Carrion": {
+    "BaseValue": 14400950
+   }
+  },
+  "DT_Blueprints_Ships_Fighters": {
+   "Blueprint_Ship_Figher_Orunai_LightWorker_Tiller": {
+    "BaseValue": 166600
+   },
+   "Blueprint_Ship_Figher_Scrapper_Raven": {
+    "BaseValue": 166600
+   },
+   "Blueprint_Ship_Fighter_Orunai_Hound": {
+    "BaseValue": 197240
+   },
+   "Blueprint_Ship_Fighter_Sulaki_Interceptor_Skiv": {
+    "BaseValue": 267480
+   },
+   "Blueprint_Ship_Fighter_Bedulin_Interceptor_Sayyaf": {
+    "BaseValue": 197240
+   },
+   "Blueprint_Ship_Fighter_Bedulin_Scout_Dalil": {
+    "BaseValue": 174260
+   },
+   "Blueprint_Ship_Fighter_Inari_Interceptor_Tanto": {
+    "BaseValue": 234025
+   },
+   "Blueprint_Ship_Fighter_Saidar_Interceptor_Lector": {
+    "BaseValue": 273000
+   },
+   "Blueprint_Ship_Fighter_Saidar_Bomber_Libator": {
+    "BaseValue": 374760
+   }
+  },
+  "DT_Blueprints_Ships_Frigates": {
+   "Blueprint_Ship_Frigate_Support_Orunai_Oxcart": {
+    "BaseValue": 2256890
+   },
+   "Blueprint_Ship_Frigate_Transport_Orunai_Oxen": {
+    "BaseValue": 1845000
+   },
+   "Blueprint_Ship_Frigate_Support_Sulaki_Madar": {
+    "BaseValue": 3440928
+   },
+   "Blueprint_Ship_Frigate_Assault_Sulaki_Ratakin": {
+    "BaseValue": 2966184
+   },
+   "Blueprint_Ship_Frigate_Support_Bedulin_Sannad": {
+    "BaseValue": 1927210
+   },
+   "Blueprint_Ship_Frigate_Assault_Bedulin_Battash": {
+    "BaseValue": 2240680
+   },
+   "Blueprint_Ship_Frigate_Flak_Saidar_Diaconus": {
+    "BaseValue": 2775180
+   },
+   "Blueprint_Ship_Frigate_Flak_Inari_Uchigatana": {
+    "BaseValue": 2331923
+   }
+  },
+  "DT_Blueprints_Electronic_Warfare_Turrets": {
+   "Blueprint_Turret_GravityProjector_Small": {
+    "BaseValue": 167760
+   },
+   "Blueprint_Turret_GravityProjector_Medium": {
+    "BaseValue": 544240
+   }
+  },
+  "DT_Blueprints_Huge_Turrets": {
+   "Blueprint_Turret_Artillery_Capital": {
+    "BaseValue": 4848480
+   }
+  },
+  "DT_Blueprints_Large_Turrets": {
+   "Blueprint_Turret_Railgun_Large": {
+    "BaseValue": 1010790
+   },
+   "Blueprint_Turret_Autocannon_Large": {
+    "BaseValue": 739720
+   },
+   "Blueprint_Turret_Artillery_Large": {
+    "BaseValue": 779990
+   },
+   "Blueprint_Turret_PulseCannon_Large": {
+    "BaseValue": 1108228
+   },
+   "Blueprint_Turret_Missile_Large": {
+    "BaseValue": 807680
+   },
+   "Blueprint_Turret_Harvester_Large": {
+    "BaseValue": 847940
+   },
+   "Blueprint_Turret_Beam_Large": {
+    "BaseValue": 1031970
+   }
+  },
+  "DT_Blueprints_Medium_Turrets": {
+   "Blueprint_Turret_Harvester_Medium": {
+    "BaseValue": 253570
+   },
+   "Blueprint_Turret_Autocannon_Medium": {
+    "BaseValue": 210650
+   },
+   "Blueprint_Missile_Medium": {
+    "BaseValue": 236010
+   },
+   "Blueprint_Artillery_Medium": {
+    "BaseValue": 226260
+   },
+   "Blueprint_Torpedo_Medium": {
+    "BaseValue": 257470
+   },
+   "Blueprint_PulseCannon_Medium": {
+    "BaseValue": 337502
+   },
+   "Blueprint_Beam_Medium": {
+    "BaseValue": 339150
+   },
+   "Blueprint_Railgun_Medium": {
+    "BaseValue": 299728
+   }
+  },
+  "DT_Blueprints_Remote_Repair_Turrets": {
+   "Blueprint_Turret_Small_Shield_Emitter": {
+    "BaseValue": 114500
+   },
+   "Blueprint_Turret_Medium_Shield_Emitter_0": {
+    "BaseValue": 380370
+   },
+   "Blueprint_Turret_Large_Shield_Emitter_1": {
+    "BaseValue": 1177630
+   },
+   "Blueprint_Turret_Small_Remote_Repair_Armor": {
+    "BaseValue": 107620
+   },
+   "Blueprint_Turret_Medium_Remote_Repair_Armor_0": {
+    "BaseValue": 358910
+   },
+   "Blueprint_Turret_Large_Remote_Repair_Armor_1": {
+    "BaseValue": 1122260
+   },
+   "Blueprint_Turret_Small_Remote_Repair_Subsystems": {
+    "BaseValue": 102470
+   },
+   "Blueprint_Turret_Small_Remote_Repair_Attrition": {
+    "BaseValue": 102470
+   },
+   "Blueprint_Turret_Medium_Remote_Repair_Subsystems": {
+    "BaseValue": 343300
+   },
+   "Blueprint_Turret_Medium_Remote_Repair_Attrition": {
+    "BaseValue": 343300
+   },
+   "Blueprint_Turret_Large_Remote_Repair_Subsystems": {
+    "BaseValue": 1082000
+   },
+   "Blueprint_Turret_Large_Remote_Repair_Attrition": {
+    "BaseValue": 1082000
+   }
+  },
+  "DT_Blueprints_Small_Turrets": {
+   "Blueprint_Turrets_Small_Harvester": {
+    "BaseValue": 73260
+   },
+   "Blueprint_Turrets_Small_Autocannon_25mm": {
+    "BaseValue": 59510
+   },
+   "Blueprint_Turret_Small_CruiseMissile": {
+    "BaseValue": 68110
+   },
+   "Blueprint_Turret_Small_Artillery": {
+    "BaseValue": 64670
+   },
+   "Blueprint_Turret_Small_Torpedo": {
+    "BaseValue": 74980
+   },
+   "Blueprint_Turret_Small_PulseCannon": {
+    "BaseValue": 99044
+   },
+   "Blueprint_Turret_Small_Beam": {
+    "BaseValue": 98390
+   },
+   "Blueprint_Turret_Small_Railgun": {
+    "BaseValue": 86559
+   }
+  }
+ },
+ "ships": {
+  "DT_Ship_Stats_Capitals": {
+   "Capital_Battleship_Sulaki_Nashak": {
+    "Price": 9640810
+   }
+  },
+  "DT_Ship_Stats_Corvettes": {
+   "Corvette_Sulaki_Heavy": {
+    "Price": 52409
+   },
+   "Corvette_Orunai_Heavy_Shepperd": {
+    "Price": 52470
+   },
+   "Corvette_Bedulin_Worker_Amil": {
+    "Price": 47732
+   },
+   "Corvette_Bedulin_Support_Shafi": {
+    "Price": 40769
+   },
+   "Corvette_Bedulin_Heavy_Qaddaf": {
+    "Price": 41036
+   },
+   "Corvette_Inari_Heavy_Wakizashi": {
+    "Price": 49773
+   },
+   "Corvette_Saidar_Gunship_Acolytus": {
+    "Price": 52533
+   }
+  },
+  "DT_Ship_Stats_Cruisers": {
+   "Cruiser_Inari_Destroyer_Odachi": {
+    "Price": 1782434
+   },
+   "Small_Capital_Bedulin_Freighter_Zamila": {
+    "Price": 1053536
+   },
+   "Small_Capital_Bedulin_Light_Carrier_Hijin": {
+    "Price": 1493207
+   },
+   "Small_Capital_Bedulin_Destroyer_Samum": {
+    "Price": 1493207
+   },
+   "Cruiser_Scrapper_Light_Carrier_Carrion": {
+    "Price": 1440095
+   }
+  },
+  "DT_Ship_Stats_Fighters": {
+   "Figher_Orunai_LightWorker_Tiller": {
+    "Price": 16660
+   },
+   "Fighter_Sulaki_Interceptor_Skiv": {
+    "Price": 22290
+   },
+   "Fighter_Bedulin_Interceptor_Sayyaf": {
+    "Price": 19724
+   },
+   "Fighter_Bedulin_Scout_Dalil": {
+    "Price": 17426
+   },
+   "Fighter_Inari_Interceptor_Tanto": {
+    "Price": 21275
+   },
+   "Fighter_Saidar_Interceptor_Lector": {
+    "Price": 22750
+   },
+   "Fighter_Saidar_Bomber_Libator": {
+    "Price": 31230
+   },
+   "Fighter_Drones_Interceptor_Prowler": {
+    "Price": 24320
+   },
+   "Figher_Scrapper_Raven": {
+    "Price": 16660
+   },
+   "Fighter_Orunai_Hound": {
+    "Price": 19724
+   }
+  },
+  "DT_Ship_Stats_Frigates": {
+   "Frigate_Support_Orunai_Oxcart": {
+    "Price": 225689
+   },
+   "Frigate_Transport_Orunai_Oxen": {
+    "Price": 184500
+   },
+   "Frigate_Support_Sulaki_Madar": {
+    "Price": 286744
+   },
+   "Frigate_Assault_Sulaki_Ratakin": {
+    "Price": 247182
+   },
+   "Frigate_Support_Bedulin_Sannad": {
+    "Price": 192721
+   },
+   "Frigate_Assault_Bedulin_Battash": {
+    "Price": 224068
+   },
+   "Frigate_Flak_Saidar_Diaconus": {
+    "Price": 231265
+   },
+   "Frigate_Flak_Inari_Uchigatana": {
+    "Price": 211993
+   }
+  }
+ }
+}

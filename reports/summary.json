@@ -1,0 +1,231 @@
+{
+ "constants": {
+  "ore": {
+   "P0": 50.0,
+   "W_mine": 500.0,
+   "s_R": 1.0,
+   "R_cap": 10.0,
+   "s_T": 0.1,
+   "transport_clamp": [
+    -0.2,
+    0.5
+   ]
+  },
+  "product": {
+   "V_ref": 10.0,
+   "W_craft0": 50.0,
+   "s_S": 0.05,
+   "space_clamp": [
+    -0.2,
+    1.0
+   ],
+   "level_step": 0.1,
+   "universal_module_level": 0.05,
+   "tech_table": [
+    0.15,
+    0.3,
+    0.5,
+    1.1,
+    1.7,
+    2.0
+   ]
+  },
+  "fuel_stack": {
+   "Item_Fuel_Small": 10,
+   "Item_Fuel_Medium": 10,
+   "Item_Fuel_Large": 10
+  },
+  "faction": {
+   "true_ships": [
+    "Corvette_Saidar_Gunship_Acolytus",
+    "Corvette_Sulaki_Heavy",
+    "Fighter_Saidar_Bomber_Libator",
+    "Fighter_Saidar_Interceptor_Lector",
+    "Fighter_Sulaki_Interceptor_Skiv",
+    "Frigate_Assault_Sulaki_Ratakin",
+    "Frigate_Flak_Saidar_Diaconus",
+    "Frigate_Support_Sulaki_Madar"
+   ],
+   "true_blueprints": [
+    "Blueprint_Ship_Corvette_Saidar_Gunship_Acolytus",
+    "Blueprint_Ship_Corvette_Sulaki_Heavy",
+    "Blueprint_Ship_Fighter_Saidar_Bomber_Libator",
+    "Blueprint_Ship_Fighter_Saidar_Interceptor_Lector",
+    "Blueprint_Ship_Fighter_Sulaki_Interceptor_Skiv",
+    "Blueprint_Ship_Frigate_Assault_Sulaki_Ratakin",
+    "Blueprint_Ship_Frigate_Flak_Saidar_Diaconus",
+    "Blueprint_Ship_Frigate_Support_Sulaki_Madar"
+   ],
+   "broad_ships": [
+    "Corvette_Inari_Heavy_Wakizashi",
+    "Cruiser_Inari_Destroyer_Odachi",
+    "Fighter_Inari_Interceptor_Tanto",
+    "Frigate_Flak_Inari_Uchigatana"
+   ],
+   "restricted_items": [
+    "Item_PulseCannon_Medium",
+    "Item_Railgun_Medium",
+    "Item_Turret_PulseCannon_Large",
+    "Item_Turret_Railgun_Large",
+    "Item_Turret_Small_PulseCannon",
+    "Item_Turret_Small_Railgun"
+   ]
+  },
+  "mod_name": "Masada-Windows_MasadaPrice_99_P"
+ },
+ "ore_info": {
+  "Item_Ore_Tratinite": {
+   "D": 25.0,
+   "A": 0.6566666666666666,
+   "R": 1.2340351046845908,
+   "c_mine": 83.33333333333333,
+   "r_transport": -0.09675,
+   "r_rarity": 0.23403510468459066,
+   "price": 149,
+   "old": 100.0,
+   "w_v_d": 0.001
+  },
+  "Item_Ore_Blumanite": {
+   "D": 350.0,
+   "A": 0.30556666666666665,
+   "R": 1.8090351762169319,
+   "c_mine": 1166.6666666666667,
+   "r_transport": -0.01,
+   "r_rarity": 0.8090351762169319,
+   "price": 2179,
+   "old": 2750.0,
+   "w_v_d": 0.04
+  },
+  "Item_Ore_Salican": {
+   "D": 47.0,
+   "A": 0.15653333333333333,
+   "R": 2.5275315374715146,
+   "c_mine": 156.66666666666666,
+   "r_transport": -0.08875,
+   "r_rarity": 1.5275315374715144,
+   "price": 476,
+   "old": 600.0,
+   "w_v_d": 0.001
+  },
+  "Item_Ore_Galumite": {
+   "D": 1070.0,
+   "A": 0.08163333333333334,
+   "R": 3.499985416757812,
+   "c_mine": 3566.6666666666665,
+   "r_transport": -0.02,
+   "r_rarity": 2.499985416757812,
+   "price": 12405,
+   "old": 24000.0,
+   "w_v_d": 0.04
+  },
+  "Item_Ore_Hebalinazumtharain": {
+   "D": 1040.0,
+   "A": 0.0403,
+   "R": 4.981354813867179,
+   "c_mine": 3466.6666666666665,
+   "r_transport": -0.09475,
+   "r_rarity": 3.981354813867179,
+   "price": 15858,
+   "old": 41500.0,
+   "w_v_d": 0.001
+  },
+  "Item_Ore_Rokannite": {
+   "D": 135.0,
+   "A": 0.0229,
+   "R": 6.608186004550898,
+   "c_mine": 450.0,
+   "r_transport": -0.09835,
+   "r_rarity": 5.608186004550898,
+   "price": 2979,
+   "old": 7200.0,
+   "w_v_d": 0.001
+  },
+  "Item_Ice": {
+   "D": 19.166666,
+   "A": 1.0,
+   "R": 1.0,
+   "c_mine": 63.888886666666664,
+   "r_transport": 0.0725,
+   "r_rarity": 0.0,
+   "price": 122,
+   "old": 133.33333,
+   "w_v_d": 0.09
+  },
+  "Item_Bastal": {
+   "D": 100.0,
+   "A": 1.0,
+   "R": 1.0,
+   "c_mine": 333.3333333333333,
+   "r_transport": 0.0,
+   "r_rarity": 0.0,
+   "price": 383,
+   "old": 300.0,
+   "w_v_d": 0.04
+  },
+  "Item_Corund": {
+   "D": 130.0,
+   "A": 0.4423,
+   "R": 1.5036318982290577,
+   "c_mine": 433.3333333333333,
+   "r_transport": -0.01,
+   "r_rarity": 0.5036318982290577,
+   "price": 719,
+   "old": 700.0,
+   "w_v_d": 0.04
+  },
+  "Item_Dexalate": {
+   "D": 32.0,
+   "A": 0.2163,
+   "R": 2.150164762687653,
+   "c_mine": 106.66666666666667,
+   "r_transport": -0.09075,
+   "r_rarity": 1.1501647626876532,
+   "price": 306,
+   "old": 300.0,
+   "w_v_d": 0.001
+  },
+  "Item_Vulspar": {
+   "D": 470.0,
+   "A": 0.1063,
+   "R": 3.067138360658722,
+   "c_mine": 1566.6666666666667,
+   "r_transport": 0.305,
+   "r_rarity": 2.067138360658722,
+   "price": 6471,
+   "old": 8000.0,
+   "w_v_d": 0.18
+  },
+  "Item_Hephite": {
+   "D": 140.0,
+   "A": 0.007266666666666667,
+   "R": 10.0,
+   "c_mine": 466.6666666666667,
+   "r_transport": 0.225,
+   "r_rarity": 9.0,
+   "price": 6329,
+   "old": 4250.0,
+   "w_v_d": 0.18
+  }
+ },
+ "ore_price": {
+  "Item_Ore_Tratinite": 149,
+  "Item_Ore_Blumanite": 2179,
+  "Item_Ore_Salican": 476,
+  "Item_Ore_Galumite": 12405,
+  "Item_Ore_Hebalinazumtharain": 15858,
+  "Item_Ore_Rokannite": 2979,
+  "Item_Ice": 122,
+  "Item_Bastal": 383,
+  "Item_Corund": 719,
+  "Item_Dexalate": 306,
+  "Item_Vulspar": 6471,
+  "Item_Hephite": 6329
+ },
+ "counts": {
+  "item_rows_updated": 244,
+  "tables_items": 30,
+  "ship_rows_updated": 31,
+  "tables_ships": 5,
+  "price_rows": 755
+ }
+}

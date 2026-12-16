@@ -1,12 +1,12 @@
-# Masada 物价重制 Mod（Build 27304004）
+# XHL Economic Overhaul（Build 27304004）
 
 ## 安装
 
-只导入一个资源 Mod：
+只导入一个资源 Mod（ID：`XHLEconomicOverhaul`）：
 
-- `dist/MasadaPrice.zip`：单容器合并版，内含全部改动（矿石、模块、炮塔、燃料、可部署物、蓝图 + 舰船 `ShipData.Price`）
+- `dist/XHLEconomicOverhaul.zip`：单容器合并版，内含全部改动（矿石、模块、炮塔、燃料、可部署物、蓝图 + 舰船 `ShipData.Price`）
 
-优先级设为 `99`，高于现有中文资源包（DescrZH 80、ItemNamesZH 90）。容器编号独立（管理器显示为 `9f5088c970f538a7`），不再与 DescrZH / ItemNamesZH 或其它 Mod 冲突。之前拆分的 `MasadaPriceCore.zip`、`MasadaPriceShips.zip`、`MasadaPriceBundle.zip` 已作废并被替换。
+优先级设为 `99`，高于现有中文资源包（DescrZH 80、ItemNamesZH 90）。容器编号独立（管理器显示为 `56acf9b725d3464a`），不再与 DescrZH / ItemNamesZH 或其它 Mod 冲突。之前拆分的临时测试包已作废并被替换。
 
 ## 计算规则
 

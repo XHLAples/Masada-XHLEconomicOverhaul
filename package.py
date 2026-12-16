@@ -11,16 +11,16 @@ BUILD = os.path.join(PROJECT, "build")
 DIST = os.path.join(PROJECT, "dist")
 
 MOD = {
-    "id": "MasadaPrice",
-    "src_stem": "Masada-Windows_MasadaPrice_99_P",
-    "manifest": "Masada Playtest 27304004 / price rebalance (single merged mod: ores, modules, turrets, fuel, deployables, blueprints, ships) / requires matching .utoc and .ucas\n",
+    "id": "XHLEconomicOverhaul",
+    "src_stem": "Masada-Windows_XHLEconomicOverhaul_99_P",
+    "manifest": "Masada Playtest 27304004 / XHL Economic Overhaul (single merged mod: ores, modules, turrets, fuel, deployables, blueprints, ships) / requires matching .utoc and .ucas\n",
     "meta": {
-        "id": "MasadaPrice",
-        "title": "Masada 物价重制",
+        "id": "XHLEconomicOverhaul",
+        "title": "XHL Economic Overhaul",
         "version": "1.1.0",
         "type": "pak",
-        "description": "单容器合并版：重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；调整燃料堆叠（三种均为10）。基于当前中文本地化数据表，需排在中文资源包之上。适配 Build 27304004。",
-        "authors": ["MasadaPriceMod"],
+        "description": "XHL Economic Overhaul：单容器合并版，重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；调整燃料堆叠（三种均为10）。基于当前中文本地化数据表，需排在中文资源包之上。适配 Build 27304004。",
+        "authors": ["XHLAples"],
         "builds": ["27304004"],
         "priority": 99,
         "dependencies": [],

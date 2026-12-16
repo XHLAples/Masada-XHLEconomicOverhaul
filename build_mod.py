@@ -25,7 +25,7 @@ RAW_SHIPS = os.path.join(TOOLS, "raw_unpack_descrzh")
 CATALOG = r"C:\SW\GAME\Steam\steamapps\common\Masada\Windows\Masada\Binaries\Win64\ue4ss\Mods\MasadaSquad\Scripts\catalog.lua"
 
 # Single merged mod container (unique stem => unique container_id, no conflict with zh mods)
-MOD_NAME = "Masada-Windows_MasadaPrice_99_P"
+MOD_NAME = "Masada-Windows_XHLEconomicOverhaul_99_P"
 
 # ---------------- final constants ----------------
 ORE_P0 = Decimal("50")

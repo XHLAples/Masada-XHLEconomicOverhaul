@@ -18,9 +18,9 @@ MOD = {
     "meta": {
         "id": "XHLEconomicOverhaul",
         "title": "XHL经济大修",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "type": "pak",
-        "description": "XHL Economic Overhaul（XHL经济大修）：单容器合并版，重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；燃料堆叠统一为10并加入压缩修正；按方案A分段上调赏金信用点（14张表120行）。基于当前中文本地化数据表，需排在中文资源包之上。适配 Build 27496805。",
+        "description": "XHL Economic Overhaul（XHL经济大修）：单容器合并版，重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；燃料堆叠采用20/20/20（Large由原版10提高到20），压缩率按单件单格燃料密度重校；按方案A分段上调赏金信用点（14张表120行）。基于当前中文本地化数据表，需排在中文资源包之上。适配 Build 27496805。",
         "authors": ["XHLAples"],
         "builds": ["27496805"],
         "priority": 99,

@@ -47,7 +47,7 @@ PRODUCT_SPACE_CLAMP = (Decimal("-0.20"), Decimal("1.00"))
 LEVEL_STEP = Decimal("0.10")
 UNIVERSAL_MODULE_LEVEL_MOD = Decimal("0.05")
 TECH_TABLE = [Decimal("0.15"), Decimal("0.30"), Decimal("0.50"), Decimal("1.10"), Decimal("1.70"), Decimal("2.00")]
-FUEL_REF_PER_CELL = Decimal("20000")   # Small: 2000 fuel * stack 10 / 1 cell
+FUEL_REF_DENSITY = Decimal("2000")     # Small: 2000 fuel / (1x1 cell), stack-independent
 FUEL_COMPRESS_SLOPE = Decimal("0.20")  # r_compress = 20% * (C - 1)
 # Bounty reward scheme A: continuous piecewise scaling by original credit value
 BOUNTY_LOW_BREAK = Decimal("100000")
@@ -67,7 +67,7 @@ EXCLUDED_ITEM_ROWS = {
     "Item_Spinal_Orunai_Fighter_Tiller", "Item_Spinal_Bedulin_Corvette_Amil", "Item_Spinal_Orunai_Fighter_Hound",
     "Blueprint_Ship_Fighter_Crab",
 }
-FUEL_STACK = {"Item_Fuel_Small": 10, "Item_Fuel_Medium": 10, "Item_Fuel_Large": 10}
+FUEL_STACK = {"Item_Fuel_Small": 20, "Item_Fuel_Medium": 20, "Item_Fuel_Large": 20}
 
 # asteroid data extracted from DT_Asteroids / DT_AsteroidBelt (Aramat, Exodus, Harra)
 ORE_ASTEROID = {
@@ -439,8 +439,9 @@ def build():
             if cat == "EItemCategory::Ic_Fuel":
                 fuel_amount = D(r.get("FuelAmount", 0))
                 cells = Decimal(gw * gh)
-                per_cell = fuel_amount * D(stack_new) / cells if cells > 0 else Decimal(0)
-                compression_ratio = per_cell / FUEL_REF_PER_CELL
+                # compression is intrinsic fuel density per item cell, independent of stack size
+                item_density = fuel_amount / cells if cells > 0 else Decimal(0)
+                compression_ratio = item_density / FUEL_REF_DENSITY
                 r_compress = FUEL_COMPRESS_SLOPE * (compression_ratio - D(1))
             new_price = rh(core * (D(1) + rs) * (D(1) + r_compress) * fac)
             craftable_t1_price[row] = new_price
@@ -537,7 +538,7 @@ def build():
             "ore": {"P0": float(ORE_P0), "W_mine": float(W_MINE), "s_R": float(ORE_S_R), "R_cap": float(ORE_R_CAP), "s_T": float(ORE_S_T), "transport_clamp": [float(x) for x in ORE_CLAMP]},
             "product": {"V_ref": float(V_REF), "W_craft0": float(W_CRAFT0), "s_S": float(PRODUCT_S_SPACE), "space_clamp": [float(x) for x in PRODUCT_SPACE_CLAMP], "level_step": float(LEVEL_STEP), "universal_module_level": float(UNIVERSAL_MODULE_LEVEL_MOD), "tech_table": [float(x) for x in TECH_TABLE]},
             "fuel_stack": FUEL_STACK,
-            "fuel_compress": {"ref_per_cell": float(FUEL_REF_PER_CELL), "slope": float(FUEL_COMPRESS_SLOPE)},
+            "fuel_compress": {"ref_density": float(FUEL_REF_DENSITY), "slope": float(FUEL_COMPRESS_SLOPE)},
             "bounty": {"low_break": int(BOUNTY_LOW_BREAK), "high_break": int(BOUNTY_HIGH_BREAK), "low_rate": float(BOUNTY_LOW_RATE), "mid_rate": float(BOUNTY_MID_RATE), "high_rate": float(BOUNTY_HIGH_RATE), "round_step": int(BOUNTY_ROUND_STEP)},
             "faction": {"true_ships": true_ships, "true_blueprints": true_blueprints, "broad_ships": broad_ships, "restricted_items": restricted_items},
             "mod_name": MOD_NAME,

@@ -31,12 +31,12 @@
    ]
   },
   "fuel_stack": {
-   "Item_Fuel_Small": 10,
-   "Item_Fuel_Medium": 10,
-   "Item_Fuel_Large": 10
+   "Item_Fuel_Small": 20,
+   "Item_Fuel_Medium": 20,
+   "Item_Fuel_Large": 20
   },
   "fuel_compress": {
-   "ref_per_cell": 20000.0,
+   "ref_density": 2000.0,
    "slope": 0.2
   },
   "bounty": {

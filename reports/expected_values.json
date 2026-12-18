@@ -50,16 +50,16 @@
   },
   "DT_Items": {
    "Item_Fuel_Small": {
-    "BaseValue": 1370,
-    "MaxStack": 10
+    "BaseValue": 1366,
+    "MaxStack": 20
    },
    "Item_Fuel_Medium": {
-    "BaseValue": 4632,
-    "MaxStack": 10
+    "BaseValue": 4584,
+    "MaxStack": 20
    },
    "Item_Fuel_Large": {
-    "BaseValue": 20046,
-    "MaxStack": 10
+    "BaseValue": 19593,
+    "MaxStack": 20
    }
   },
   "DT_Items_Modules_Armor_Hull": {
@@ -1140,16 +1140,16 @@
   },
   "DT_Blueprints_Items": {
    "Item_Blueprint_Fuel_Small": {
-    "BaseValue": 13700
+    "BaseValue": 13660
    },
    "Item_BPC_Fuel_Medium": {
-    "BaseValue": 46320
+    "BaseValue": 45840
    },
    "Blueprint_Deployable_Cruise_Bubble": {
     "BaseValue": 1117200
    },
    "Blueprint_Fuel_Large": {
-    "BaseValue": 200460
+    "BaseValue": 195930
    },
    "Blueprint_Deployable_Cruise_Bubble_Small": {
     "BaseValue": 458850

@@ -54,7 +54,8 @@
     "MaxStack": 10
    },
    "Item_Fuel_Medium": {
-    "BaseValue": 4632
+    "BaseValue": 4632,
+    "MaxStack": 10
    },
    "Item_Fuel_Large": {
     "BaseValue": 20046,
@@ -731,140 +732,6 @@
     ]
    }
   },
-  "DT_Items_Turret_Remote_Repair": {
-   "Item_Turret_Small_Shield_Emitter": {
-    "BaseValue": 11450,
-    "TechPrices": [
-     11450,
-     15881,
-     32757,
-     72140,
-     135888,
-     258752
-    ]
-   },
-   "Item_Turret_Medium_Shield_Emitter_0": {
-    "BaseValue": 38037,
-    "TechPrices": [
-     38037,
-     53118,
-     105698,
-     208011,
-     414605,
-     878863
-    ]
-   },
-   "Item_Turret_Large_Shield_Emitter_1": {
-    "BaseValue": 117763,
-    "TechPrices": [
-     117763,
-     156217,
-     297202,
-     611092,
-     1167769,
-     2615431
-    ]
-   },
-   "Item_Turret_Small_Remote_Repair_Armor": {
-    "BaseValue": 10762,
-    "TechPrices": [
-     10762,
-     15105,
-     31860,
-     70885,
-     134275,
-     256959
-    ]
-   },
-   "Item_Turret_Medium_Remote_Repair_Armor_0": {
-    "BaseValue": 35891,
-    "TechPrices": [
-     35891,
-     50692,
-     102899,
-     204093,
-     360820,
-     747878
-    ]
-   },
-   "Item_Turret_Large_Remote_Repair_Armor_1": {
-    "BaseValue": 112226,
-    "TechPrices": [
-     112226,
-     149958,
-     289980,
-     562720,
-     1042690,
-     2292686
-    ]
-   },
-   "Item_Turret_Small_Remote_Repair_Subsystems": {
-    "BaseValue": 10247,
-    "TechPrices": [
-     10247,
-     14522,
-     31188,
-     69943,
-     133065,
-     255614
-    ]
-   },
-   "Item_Turret_Small_Remote_Repair_Attrition": {
-    "BaseValue": 10247,
-    "TechPrices": [
-     10247,
-     14522,
-     31188,
-     69943,
-     133065,
-     255614
-    ]
-   },
-   "Item_Turret_Medium_Remote_Repair_Subsystems": {
-    "BaseValue": 34330,
-    "TechPrices": [
-     34330,
-     48927,
-     100863,
-     201243,
-     357156,
-     733632
-    ]
-   },
-   "Item_Turret_Medium_Remote_Repair_Attrition": {
-    "BaseValue": 34330,
-    "TechPrices": [
-     34330,
-     48927,
-     100863,
-     201243,
-     357156,
-     733632
-    ]
-   },
-   "Item_Turret_Large_Remote_Repair_Subsystems": {
-    "BaseValue": 108200,
-    "TechPrices": [
-     108200,
-     145407,
-     284727,
-     555366,
-     1033236,
-     2269056
-    ]
-   },
-   "Item_Turret_Large_Remote_Repair_Attrition": {
-    "BaseValue": 108200,
-    "TechPrices": [
-     108200,
-     145407,
-     284727,
-     555366,
-     1033236,
-     2269056
-    ]
-   }
-  },
   "DT_Items_Turrets_Capital": {
    "Item_Turret_Artillery_Capital": {
     "BaseValue": 484848,
@@ -1134,6 +1001,140 @@
      70725,
      138384,
      272300
+    ]
+   }
+  },
+  "DT_Items_Turret_Remote_Repair": {
+   "Item_Turret_Small_Shield_Emitter": {
+    "BaseValue": 11450,
+    "TechPrices": [
+     11450,
+     15881,
+     32757,
+     72140,
+     135888,
+     258752
+    ]
+   },
+   "Item_Turret_Medium_Shield_Emitter_0": {
+    "BaseValue": 38037,
+    "TechPrices": [
+     38037,
+     53118,
+     105698,
+     208011,
+     414605,
+     878863
+    ]
+   },
+   "Item_Turret_Large_Shield_Emitter_1": {
+    "BaseValue": 117763,
+    "TechPrices": [
+     117763,
+     156217,
+     297202,
+     611092,
+     1167769,
+     2615431
+    ]
+   },
+   "Item_Turret_Small_Remote_Repair_Armor": {
+    "BaseValue": 10762,
+    "TechPrices": [
+     10762,
+     15105,
+     31860,
+     70885,
+     134275,
+     256959
+    ]
+   },
+   "Item_Turret_Medium_Remote_Repair_Armor_0": {
+    "BaseValue": 35891,
+    "TechPrices": [
+     35891,
+     50692,
+     102899,
+     204093,
+     360820,
+     747878
+    ]
+   },
+   "Item_Turret_Large_Remote_Repair_Armor_1": {
+    "BaseValue": 112226,
+    "TechPrices": [
+     112226,
+     149958,
+     289980,
+     562720,
+     1042690,
+     2292686
+    ]
+   },
+   "Item_Turret_Small_Remote_Repair_Subsystems": {
+    "BaseValue": 10247,
+    "TechPrices": [
+     10247,
+     14522,
+     31188,
+     69943,
+     133065,
+     255614
+    ]
+   },
+   "Item_Turret_Small_Remote_Repair_Attrition": {
+    "BaseValue": 10247,
+    "TechPrices": [
+     10247,
+     14522,
+     31188,
+     69943,
+     133065,
+     255614
+    ]
+   },
+   "Item_Turret_Medium_Remote_Repair_Subsystems": {
+    "BaseValue": 34330,
+    "TechPrices": [
+     34330,
+     48927,
+     100863,
+     201243,
+     357156,
+     733632
+    ]
+   },
+   "Item_Turret_Medium_Remote_Repair_Attrition": {
+    "BaseValue": 34330,
+    "TechPrices": [
+     34330,
+     48927,
+     100863,
+     201243,
+     357156,
+     733632
+    ]
+   },
+   "Item_Turret_Large_Remote_Repair_Subsystems": {
+    "BaseValue": 108200,
+    "TechPrices": [
+     108200,
+     145407,
+     284727,
+     555366,
+     1033236,
+     2269056
+    ]
+   },
+   "Item_Turret_Large_Remote_Repair_Attrition": {
+    "BaseValue": 108200,
+    "TechPrices": [
+     108200,
+     145407,
+     284727,
+     555366,
+     1033236,
+     2269056
     ]
    }
   },
@@ -1701,15 +1702,35 @@
   "DT_Squads_Aramat_Exiles": {
    "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Exiles.uasset",
    "rows": {
-    "Squad_Tier4_Frigate_Raiders": {
+    "Squad_Tier3_Warband_BeltHunters": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_StrikeGroup_BeltHunters": {
      "Min": 204000,
      "Max": 233000
     },
-    "Squad_Tier5_War_Band": {
+    "Squad_Tier5_BattleFleet_BeltHunters": {
      "Min": 291000,
      "Max": 320000
     },
-    "Squad_Tier6_Battle_Fleet": {
+    "Squad_Tier6_Armada_BeltHunters": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_BattleFleet_Random": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Armada_Random": {
      "Min": 465000,
      "Max": 538000
     }
@@ -1718,58 +1739,127 @@
   "DT_Squads_Aramat_Mosashi": {
    "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Mosashi.uasset",
    "rows": {
-    "Squad_Tier1_Fighter_Gang": {
+    "Squad_Tier1_Scouts_Roamers": {
      "Min": 35000,
      "Max": 44000
     },
-    "Squad_Tier2_Raider_Pack": {
+    "Squad_Tier2_Pack_Roamers": {
      "Min": 70000,
      "Max": 88000
     },
-    "Squad_Tier3_Corvette_Raiders": {
+    "Squad_Tier3_Warband_Roamers": {
      "Min": 123000,
      "Max": 140000
     },
-    "Squad_Tier4_Frigate_Raiders": {
+    "Squad_Tier4_StrikeGroup_Roamers": {
      "Min": 204000,
      "Max": 233000
     },
-    "Squad_Tier5_War_Band": {
+    "Squad_Tier5_BattleFleet_Roamers": {
      "Min": 291000,
      "Max": 320000
     },
-    "Squad_Tier6_Battle_Fleet": {
+    "Squad_Tier6_Armada_Roamers": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_BattleFleet_Random": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Armada_Random": {
      "Min": 465000,
      "Max": 538000
     },
     "Boss_Cruiser_Kurogane": {
      "Min": 8555000,
      "Max": 9855000
+    },
+    "Boss_Frigate_Raizan": {
+     "Min": 2705000,
+     "Max": 3355000
+    }
+   }
+  },
+  "DT_Squads_Aramat_Saidar": {
+   "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Saidar.uasset",
+   "rows": {
+    "Boss_Fighter_Mordane": {
+     "Min": 1275000,
+     "Max": 1405000
+    },
+    "Boss_Frigate_Aurelian": {
+     "Min": 4005000,
+     "Max": 4655000
     }
    }
   },
   "DT_Squads_Aramat_Sulaki": {
    "path": "Masada/Content/_Game/Data/Squads/Aramat/DT_Squads_Aramat_Sulaki.uasset",
    "rows": {
-    "Squad_Fighters_BeltHunters": {
+    "Squad_Tier1_Scouts_Roamers": {
+     "Min": 105000,
+     "Max": 109000
+    },
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 175000,
      "Max": 181000
     },
-    "Squad_Corvettes_Roamer": {
-     "Min": 204000,
-     "Max": 210000
+    "Squad_Tier3_Warband_Roamers": {
+     "Min": 219000,
+     "Max": 240000
     },
-    "Solo_Frigate_Assault": {
-     "Min": 233000,
-     "Max": 248000
+    "Squad_Tier4_StrikeGroup_BeltHunters": {
+     "Min": 306000,
+     "Max": 335000
     },
-    "Squad_Support_Mixed": {
-     "Min": 291000,
-     "Max": 306000
+    "Squad_Tier5_BattleFleet_Roamers": {
+     "Min": 393000,
+     "Max": 422000
     },
-    "Squad_Support_Assault": {
-     "Min": 378000,
-     "Max": 393000
+    "Squad_Tier6_Armada_Roamers": {
+     "Min": 509000,
+     "Max": 567000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 105000,
+     "Max": 109000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 219000,
+     "Max": 240000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 306000,
+     "Max": 335000
+    },
+    "Squad_Tier5_BattleFleet_Random": {
+     "Min": 393000,
+     "Max": 422000
+    },
+    "Squad_Tier6_Armada_Random": {
+     "Min": 509000,
+     "Max": 567000
     },
     "Boss_Frigate_Vashtak": {
      "Min": 1080000,
@@ -1784,79 +1874,116 @@
   "DT_Squads_Exodus_DustRaiders": {
    "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_DustRaiders.uasset",
    "rows": {
-    "Solo_Fighter_BeltHunter": {
+    "Squad_Tier1_Scouts_BeltHunters": {
      "Min": 70000,
      "Max": 77000
     },
-    "Squads_Fighters_BeltHunter_0": {
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 140000,
      "Max": 147000
     },
-    "Solo_Corvette_Brute": {
-     "Min": 175000,
-     "Max": 190000
-    },
-    "Squad_Corvttes_Brutes": {
-     "Min": 175000,
-     "Max": 190000
-    },
-    "Squad_Mixed_FC_Roamers": {
+    "Squad_Tier3_Warband_Roamers": {
      "Min": 204000,
-     "Max": 207000
+     "Max": 219000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 70000,
+     "Max": 77000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 140000,
+     "Max": 147000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 204000,
+     "Max": 219000
     },
     "Boss_Mixed_FCF_Guard": {
      "Min": 885000,
      "Max": 885000
+    },
+    "Boss_Fighter_Rattik": {
+     "Min": 320000,
+     "Max": 393000
     }
    }
   },
   "DT_Squads_Exodus_Exiles": {
    "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_Exiles.uasset",
    "rows": {
-    "Squad_Tier1_Fighter_Gang": {
+    "Squad_Tier1_Scouts_BeltHunters": {
      "Min": 35000,
      "Max": 44000
     },
-    "Squad_Tier2_Raider_Pack": {
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 70000,
      "Max": 88000
     },
-    "Squad_Tier3_Corvette_Raiders": {
+    "Squad_Tier3_Warband_BeltHunters": {
      "Min": 123000,
      "Max": 140000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 123000,
+     "Max": 140000
+    }
+   }
+  },
+  "DT_Squads_Exodus_Saidar": {
+   "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_Saidar.uasset",
+   "rows": {
+    "Boss_Corvette_Severin": {
+     "Min": 1015000,
+     "Max": 1080000
     }
    }
   },
   "DT_Squads_Exodus_Sulaki": {
    "path": "Masada/Content/_Game/Data/Squads/Exodus/DT_Squads_Exodus_Sulaki.uasset",
    "rows": {
-    "Squad_Fighters_BeltHunters": {
-     "Min": 175000,
-     "Max": 181000
-    },
-    "Solo_Fighter_Aratak": {
+    "Squad_Tier1_Scouts_Roamers": {
      "Min": 105000,
      "Max": 109000
     },
-    "Squad_Fighters_BubbleCampers": {
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 175000,
      "Max": 181000
     },
-    "Squad_Corvettes_Roamer": {
-     "Min": 204000,
-     "Max": 210000
+    "Squad_Tier2_Pack_BubbleCampers": {
+     "Min": 175000,
+     "Max": 181000
     },
-    "Solo_Frigate_Assault": {
-     "Min": 233000,
-     "Max": 248000
+    "Squad_Tier3_Warband_Roamers": {
+     "Min": 219000,
+     "Max": 240000
     },
-    "Squad_Support_Mixed": {
-     "Min": 291000,
-     "Max": 306000
+    "Squad_Tier4_StrikeGroup_BeltHunters": {
+     "Min": 306000,
+     "Max": 335000
     },
-    "Squad_Support_Assault": {
-     "Min": 378000,
-     "Max": 393000
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 105000,
+     "Max": 109000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 219000,
+     "Max": 240000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 306000,
+     "Max": 335000
     },
     "Boss_Fighter_Ithrak": {
      "Min": 610000,
@@ -1872,123 +1999,224 @@
     }
    }
   },
+  "DT_Squads_Harra_Drones": {
+   "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Drones.uasset",
+   "rows": {
+    "Boss_Fighter_Cipher": {
+     "Min": 820000,
+     "Max": 885000
+    }
+   }
+  },
   "DT_Squads_Harra_DustRaiders": {
    "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_DustRaiders.uasset",
    "rows": {
-    "Solo_Fighter_BeltHunter": {
+    "Squad_Tier1_Scouts_BeltHunters": {
      "Min": 70000,
      "Max": 77000
     },
-    "Squads_Fighters_BeltHunter_0": {
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 140000,
      "Max": 147000
     },
-    "Solo_Corvette_Brute": {
-     "Min": 175000,
-     "Max": 190000
-    },
-    "Squad_Corvttes_Brutes": {
-     "Min": 175000,
-     "Max": 190000
-    },
-    "Squad_Mixed_FC_Roamers": {
+    "Squad_Tier3_Warband_Roamers": {
      "Min": 204000,
-     "Max": 207000
+     "Max": 219000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 70000,
+     "Max": 77000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 140000,
+     "Max": 147000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 204000,
+     "Max": 219000
+    },
+    "Boss_Corvette_Burrak": {
+     "Min": 683000,
+     "Max": 755000
     }
    }
   },
   "DT_Squads_Harra_Exiles": {
    "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Exiles.uasset",
    "rows": {
-    "Squad_Tier1_Fighter_Gang": {
+    "Squad_Tier1_Scouts_BeltHunters": {
      "Min": 35000,
      "Max": 44000
     },
-    "Squad_Tier2_Raider_Pack": {
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 70000,
      "Max": 88000
     },
-    "Squad_Tier3_Corvette_Raiders": {
+    "Squad_Tier3_Warband_BeltHunters": {
      "Min": 123000,
      "Max": 140000
     },
-    "Squad_Tier4_Frigate_Raiders": {
+    "Squad_Tier4_StrikeGroup_BeltHunters": {
      "Min": 204000,
      "Max": 233000
     },
-    "Squad_Tier5_War_Band": {
+    "Squad_Tier5_BattleFleet_BeltHunters": {
      "Min": 291000,
      "Max": 320000
     },
-    "Squad_Tier6_Battle_Fleet": {
+    "Squad_Tier6_Armada_BeltHunters": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_BattleFleet_Random": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Armada_Random": {
      "Min": 465000,
      "Max": 538000
     },
     "Boss_Frigate_Sayf": {
      "Min": 7905000,
      "Max": 9205000
+    },
+    "Squad_Tier3_Corvette_Raiders": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Boss_Fighter_Layth": {
+     "Min": 918000,
+     "Max": 983000
+    },
+    "Boss_Corvette_Najma": {
+     "Min": 1340000,
+     "Max": 1470000
     }
    }
   },
   "DT_Squads_Harra_Mosashi": {
    "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Mosashi.uasset",
    "rows": {
-    "Squad_Tier1_Fighter_Gang": {
+    "Squad_Tier1_Scouts_Roamers": {
      "Min": 35000,
      "Max": 44000
     },
-    "Squad_Tier2_Raider_Pack": {
+    "Squad_Tier2_Pack_Roamers": {
      "Min": 70000,
      "Max": 88000
     },
-    "Squad_Tier3_Corvette_Raiders": {
+    "Squad_Tier3_Warband_Roamers": {
      "Min": 123000,
      "Max": 140000
     },
-    "Squad_Tier4_Frigate_Raiders": {
+    "Squad_Tier4_StrikeGroup_Roamers": {
      "Min": 204000,
      "Max": 233000
     },
-    "Squad_Tier5_War_Band": {
+    "Squad_Tier5_BattleFleet_Roamers": {
      "Min": 291000,
      "Max": 320000
     },
-    "Squad_Tier6_Battle_Fleet": {
+    "Squad_Tier6_Armada_Roamers": {
+     "Min": 465000,
+     "Max": 538000
+    },
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 35000,
+     "Max": 44000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 70000,
+     "Max": 88000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 123000,
+     "Max": 140000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 204000,
+     "Max": 233000
+    },
+    "Squad_Tier5_BattleFleet_Random": {
+     "Min": 291000,
+     "Max": 320000
+    },
+    "Squad_Tier6_Armada_Random": {
      "Min": 465000,
      "Max": 538000
     },
     "Boss_Cruiser_Kurogane": {
      "Min": 8555000,
      "Max": 9855000
+    },
+    "Boss_Fighter_Hayate": {
+     "Min": 983000,
+     "Max": 1048000
     }
    }
   },
   "DT_Squads_Harra_Sulaki": {
    "path": "Masada/Content/_Game/Data/Squads/Harra/DT_Squads_Harra_Sulaki.uasset",
    "rows": {
-    "Squad_Fighters_BeltHunters": {
+    "Squad_Tier1_Scouts_Roamers": {
+     "Min": 105000,
+     "Max": 109000
+    },
+    "Squad_Tier2_Pack_BeltHunters": {
      "Min": 175000,
      "Max": 181000
     },
-    "Squad_Fighters_BubbleCampers": {
+    "Squad_Tier2_Pack_BubbleCampers": {
      "Min": 175000,
      "Max": 181000
     },
-    "Squad_Corvettes_Roamer": {
-     "Min": 204000,
-     "Max": 210000
+    "Squad_Tier3_Warband_Roamers": {
+     "Min": 219000,
+     "Max": 240000
     },
-    "Solo_Frigate_Assault": {
-     "Min": 233000,
-     "Max": 248000
+    "Squad_Tier4_StrikeGroup_BeltHunters": {
+     "Min": 306000,
+     "Max": 335000
     },
-    "Squad_Support_Mixed": {
-     "Min": 291000,
-     "Max": 306000
+    "Squad_Tier5_BattleFleet_Roamers": {
+     "Min": 393000,
+     "Max": 422000
     },
-    "Squad_Support_Assault": {
-     "Min": 378000,
-     "Max": 393000
+    "Squad_Tier1_Scouts_Random": {
+     "Min": 105000,
+     "Max": 109000
+    },
+    "Squad_Tier2_Pack_Random": {
+     "Min": 175000,
+     "Max": 181000
+    },
+    "Squad_Tier3_Warband_Random": {
+     "Min": 219000,
+     "Max": 240000
+    },
+    "Squad_Tier4_StrikeGroup_Random": {
+     "Min": 306000,
+     "Max": 335000
+    },
+    "Squad_Tier5_BattleFleet_Random": {
+     "Min": 393000,
+     "Max": 422000
     }
    }
   }

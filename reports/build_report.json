@@ -186,78 +186,96 @@
   ],
   [
    "DT_Squads_Aramat_Exiles",
-   3,
-   18
+   8,
+   46
   ],
   [
    "DT_Squads_Aramat_Mosashi",
-   7,
-   39
+   14,
+   78
+  ],
+  [
+   "DT_Squads_Aramat_Saidar",
+   2,
+   12
   ],
   [
    "DT_Squads_Aramat_Sulaki",
+   14,
+   84
+  ],
+  [
+   "DT_Squads_Exodus_DustRaiders",
+   8,
+   48
+  ],
+  [
+   "DT_Squads_Exodus_Exiles",
+   6,
+   30
+  ],
+  [
+   "DT_Squads_Exodus_Saidar",
+   1,
+   6
+  ],
+  [
+   "DT_Squads_Exodus_Sulaki",
+   12,
+   72
+  ],
+  [
+   "DT_Squads_Harra_Drones",
+   1,
+   6
+  ],
+  [
+   "DT_Squads_Harra_DustRaiders",
    7,
    42
   ],
   [
-   "DT_Squads_Exodus_DustRaiders",
-   6,
-   36
-  ],
-  [
-   "DT_Squads_Exodus_Exiles",
-   3,
-   15
-  ],
-  [
-   "DT_Squads_Exodus_Sulaki",
-   10,
-   60
-  ],
-  [
-   "DT_Squads_Harra_DustRaiders",
-   5,
-   30
-  ],
-  [
    "DT_Squads_Harra_Exiles",
-   7,
-   39
+   16,
+   89
   ],
   [
    "DT_Squads_Harra_Mosashi",
-   7,
-   39
+   14,
+   78
   ],
   [
    "DT_Squads_Harra_Sulaki",
-   6,
-   36
+   11,
+   66
   ]
  ],
  "synced_overlapping_item_chunks": 18,
  "merged_extra_chunks": [
-  "DT_Ship_Stats_Capitals.uasset",
+  "DT_Ship_Stats_Cruisers.uasset",
   "DT_Escape_Pods.uasset",
-  "DT_Ship_Stats_Fighters.uasset",
+  "DT_Ship_Stats_Capitals.uasset",
   "DT_Ship_Stats_Frigates.uasset",
   "DT_Ship_Stats_Corvettes.uasset",
-  "DT_Ship_Stats_Cruisers.uasset"
+  "DT_Ship_Stats_Fighters.uasset"
  ],
  "merged_bounty_chunks": [
   "DT_Encampments_Sulaki.uasset",
   "DT_Squads_Aramat_Exiles.uasset",
   "DT_Squads_Aramat_Mosashi.uasset",
+  "DT_Squads_Aramat_Saidar.uasset",
   "DT_Squads_Aramat_Sulaki.uasset",
   "DT_Squads_Exodus_DustRaiders.uasset",
   "DT_Squads_Exodus_Exiles.uasset",
+  "DT_Squads_Exodus_Saidar.uasset",
   "DT_Squads_Exodus_Sulaki.uasset",
+  "DT_Squads_Harra_Drones.uasset",
   "DT_Squads_Harra_DustRaiders.uasset",
   "DT_Squads_Harra_Exiles.uasset",
   "DT_Squads_Harra_Mosashi.uasset",
   "DT_Squads_Harra_Sulaki.uasset"
  ],
- "merged_packages": 49,
+ "merged_packages": 52,
  "container_id": "212f6c37dca5e2ad",
  "container_header_chunk": "ade2a5dc376c2f2100000006",
  "final_files": [

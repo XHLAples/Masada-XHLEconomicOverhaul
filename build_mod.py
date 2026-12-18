@@ -22,7 +22,8 @@ WORK_MERGED = os.path.join(PROJECT, "work_merged")
 RETOC = os.path.join(TOOLS, "retoc", "retoc.exe")
 RAW_ITEMS = os.path.join(TOOLS, "raw_unpack_itemnames")
 RAW_SHIPS = os.path.join(TOOLS, "raw_unpack_descrzh")
-CATALOG = r"C:\SW\GAME\Steam\steamapps\common\Masada\Windows\Masada\Binaries\Win64\ue4ss\Mods\MasadaSquad\Scripts\catalog.lua"
+GAME_REPORTS = os.path.join(TOOLS, "reports")
+CATALOG_META = os.path.join(GAME_REPORTS, "catalog_meta.json")
 
 # Single merged mod container (submission stem: Masada-Windows_<ID>_1_P)
 MOD_NAME = "Masada-Windows_XHLEconomicOverhaul_1_P"
@@ -127,24 +128,68 @@ def clamp(x, lo_hi):
 
 
 def parse_catalog_meta():
-    """Parse moduleSizes / moduleCategory / turretSize from catalog.lua for ItemData rows."""
-    s = open(CATALOG, encoding="utf-8").read()
+    """Load moduleSizes / moduleCategory / turretSize derived from ModuleData/TurretData tables."""
+    data = json.load(open(CATALOG_META, encoding="utf-8"))
     meta = {}
-    for line in s.splitlines():
-        m = re.match(r'\s*\["([^"]+)"\]\s*=\s*\{(.*)\},\s*$', line)
-        if not m:
-            continue
-        id_, body = m.group(1), m.group(2)
-        sizes_m = re.search(r"\bmoduleSizes\s*=\s*\{([^}]*)\}", body)
-        cat_m = re.search(r'\bmoduleCategory\s*=\s*"([^"]*)"', body)
-        tsize_m = re.search(r'\bturretSize\s*=\s*"([^"]*)"', body)
-        if sizes_m or cat_m or tsize_m:
-            meta[id_] = {
-                "sizes": re.findall(r'"([^"]*)"', sizes_m.group(1)) if sizes_m else [],
-                "category": cat_m.group(1) if cat_m else None,
-                "turretSize": tsize_m.group(1) if tsize_m else None,
-            }
+    for item_row, v in data.items():
+        meta[item_row] = {
+            "sizes": list(v.get("sizes") or []),
+            "category": v.get("category"),
+            "turretSize": v.get("turretSize"),
+        }
     return meta
+
+
+def load_ore_asteroid():
+    """Derive mining difficulty and Aramat/Exodus/Harra mixed-belt weights from new game dumps.
+
+    Ice uses the documented no-weight convention (A = 1) because it is also common in dedicated ice belts.
+    """
+    asteroids = json.load(open(os.path.join(GAME_REPORTS, "asteroids.json"), encoding="utf-8"))
+    belts = json.load(open(os.path.join(GAME_REPORTS, "asteroid_belts.json"), encoding="utf-8"))
+    diff_by_item = {}
+    asteroid_item = {}
+    for row in asteroids:
+        item_row = (row.get("OreItem") or {}).get("RowName")
+        if not item_row or item_row == "None":
+            continue
+        asteroid_item[row["__row"]] = item_row
+        diff_by_item[item_row] = row.get("MiningDifficulty")
+
+    weights = collections.defaultdict(dict)
+    for tr in ("Aramat", "Exodus", "Harra"):
+        belt_name = f"Belt_Mixed_{tr}_Small"
+        belt = next((b for b in belts if b["__row"] == belt_name), None)
+        if belt is None:
+            raise RuntimeError(f"missing asteroid belt row {belt_name}")
+        wmap = {}
+        for a in belt.get("AsteroidTypes") or []:
+            arow = (a.get("AsteroidType") or {}).get("RowName")
+            item_row = asteroid_item.get(arow)
+            if item_row:
+                wmap[item_row] = D(a.get("SpawnWeight", 0))
+        for item_row in diff_by_item:
+            weights[item_row][tr] = wmap.get(item_row, D(0))
+
+    out = {}
+    for item_row, diff in diff_by_item.items():
+        if item_row == "Item_Ice":
+            sw = None
+        else:
+            sw = tuple(weights[item_row][tr] for tr in ("Aramat", "Exodus", "Harra"))
+        out[item_row] = (str(diff), sw)
+
+    # sanity check against the balance baseline values documented for this overhaul
+    for item_row, (old_diff, old_sw) in ORE_ASTEROID.items():
+        if item_row not in out:
+            raise RuntimeError(f"ore {item_row} missing asteroid data in reports")
+        new_diff, new_sw = out[item_row]
+        if abs(float(new_diff) - float(old_diff)) > 1e-4:
+            raise RuntimeError(f"ore {item_row} mining difficulty drifted: {old_diff} -> {new_diff}")
+        if old_sw is not None:
+            if new_sw is None or len(new_sw) != 3 or any(abs(float(a) - float(b)) > 1e-4 for a, b in zip(new_sw, old_sw)):
+                raise RuntimeError(f"ore {item_row} spawn weights drifted: {old_sw} -> {new_sw}")
+    return out
 
 
 def parse_cost_list(cost):
@@ -173,6 +218,7 @@ def build():
     trades = json.load(open(os.path.join(TOOLS, "reports", "trades.json"), encoding="utf-8"))
     bounty_tables = json.load(open(os.path.join(TOOLS, "reports", "bounty_tables.json"), encoding="utf-8"))["tables"]
     catalog_meta = parse_catalog_meta()
+    ore_asteroid = load_ore_asteroid()
 
     item_by_row = {r["__row"]: r for r in items}
     item_by_table = collections.defaultdict(list)
@@ -193,10 +239,10 @@ def build():
         if r["Category"] != "EItemCategory::Ic_Ore":
             continue
         row = r["__row"]
-        if row not in ORE_ASTEROID:
+        if row not in ore_asteroid:
             errors.append(f"missing asteroid data for ore {row}")
             continue
-        d_str, sw = ORE_ASTEROID[row]
+        d_str, sw = ore_asteroid[row]
         Ddiff = D(d_str)
         A = D(1) if sw is None else sum(D(x) / D(100) for x in sw) / D(3)
         R = min(ORE_R_CAP, (D(1) / A).sqrt())
@@ -400,7 +446,8 @@ def build():
             craftable_t1_price[row] = new_price
             upd = item_updates.setdefault(table, {}).setdefault(row, {})
             upd["BaseValue"] = new_price
-            if row in FUEL_STACK and stack_new != stack_old:
+            if row in FUEL_STACK:
+                # record final stack for every fuel type so read-back validation covers all three
                 upd["MaxStack"] = stack_new
             old_ore = {x["__row"]: x["BaseValue"] for x in items if x["Category"] == "EItemCategory::Ic_Ore"}
             old_mat = sum(D(q) * D(old_ore[k]) for k, q in cost.items())
@@ -591,7 +638,7 @@ def build():
                     struct.pack_into("<f", raw, voff, float(v))
                     for b in range(4):
                         expected_diffs.add(voff + b)
-            if "MaxStack" in upd:
+            if "MaxStack" in upd and int(upd["MaxStack"]) != cur_stack:
                 struct.pack_into("<i", raw, max_off, int(upd["MaxStack"]))
                 for b in range(4):
                     expected_diffs.add(max_off + b)

@@ -1,11 +1,11 @@
-# XHL Economic Overhaul（XHL经济大修）（Build 27304004）
+# XHL Economic Overhaul（XHL经济大修）（Build 27496805）
 
 ## 安装
 
 只导入一个资源 Mod（ID：`XHLEconomicOverhaul`）：
 
 - `dist/XHLEconomicOverhaul.zip`：本地 Mod 管理器导入版（单容器合并版，内含全部改动：矿石、模块、炮塔、燃料、可部署物、蓝图 + 舰船 `ShipData.Price` + 赏金）
-- `dist/XHLEconomicOverhaul-1.1.0-b27304004.zip`：Masada-Mods 投稿版（根目录仅含 `Masada-Windows_XHLEconomicOverhaul_1_P.pak/.utoc/.ucas` 三件套）
+- `dist/XHLEconomicOverhaul-1.2.0-b27496805.zip`：Masada-Mods 投稿版（根目录仅含 `Masada-Windows_XHLEconomicOverhaul_1_P.pak/.utoc/.ucas` 三件套）
 
 优先级设为 `99`，高于现有中文资源包（DescrZH 80、ItemNamesZH 90）。容器编号独立（管理器显示为 `ade2a5dc376c2f21`），不再与 DescrZH / ItemNamesZH 或其它 Mod 冲突。之前拆分的临时测试包已作废并被替换。
 
@@ -225,7 +225,7 @@ T6 科技修正 r_tech,6 = 200%
 
 ### 赏金
 
-**思路**：赏金调整只改 `DT_Squads_*` 与 `DT_Encampments_Sulaki` 中 67 行赏金的 `BountyRewardMin` / `BountyRewardMax` 信用点数值，不改赏金出现概率、蓝图奖励概率、掉落表或动态赏金池。由于本 Mod 提高了舰船、模块与炮塔的基础价值，原版固定信用点赏金的实际购买力被稀释；低档赏金放大比例更高以补足前期收益，高档赏金放大比例较低以避免过度通胀。分段函数在分界点连续，避免原始赏金跨档时出现跳变，结果统一四舍五入到 1,000 信用点。
+**思路**：赏金调整只改 `DT_Squads_*` 与 `DT_Encampments_Sulaki` 中 120 行赏金（14 张表）的 `BountyRewardMin` / `BountyRewardMax` 信用点数值，不改赏金出现概率、蓝图奖励概率、掉落表或动态赏金池。由于本 Mod 提高了舰船、模块与炮塔的基础价值，原版固定信用点赏金的实际购买力被稀释；低档赏金放大比例更高以补足前期收益，高档赏金放大比例较低以避免过度通胀。分段函数在分界点连续，避免原始赏金跨档时出现跳变，结果统一四舍五入到 1,000 信用点。
 
 ```text
 原始赏金不超过 100000：新赏金 = 原始赏金 × 1.75
@@ -253,16 +253,24 @@ T6 科技修正 r_tech,6 = 200%
 - 零价舰船
 - 站点市场存档缓存 `StationItemPrice.BasePriceCredits`
 
+### Build 27496805 适配说明
+
+- 游戏更新至 Build 27496805（UE 5.9）。新版 `ItemData` 中燃料最大堆叠改为 Small 20、Medium 20、Large 10；本 Mod 按既定规则仍将三种燃料统一写入 10（Small/Medium 由 20 改 10，Large 原版已是 10），燃料单格密度与压缩修正不变，新价仍为 1370 / 4632 / 20046。
+- 新版赏金表扩充为 14 张、120 行：新增 `DT_Squads_Aramat_Saidar`、`DT_Squads_Exodus_Saidar`、`DT_Squads_Harra_Drones`，并重排了多张小队表的档位行；全部纳入原方案 A 连续分段公式。
+- 新版交易表新增 Crewmen 货架组（`Item_Crewmen_*`），但当前 Build 的物品表中没有对应的独立 `ItemData` 行（DataTable 全量扫描未发现）；它们不属于制造或蓝图物品，本 Mod 不修改，也不伪造新行。
+- 旧版依赖的 `MasadaSquad` 外部目录已移除，模块/炮塔元数据改为直接从新版 `ModuleData` / `TurretData` 提取；矿石难度与三区域矿带刷新权重改为从新版 `DT_Asteroids` / `DT_AsteroidBelt` 读取并校验，数值均无变化。
+- 31 艘正价舰船的 `Price`、配方与建造点数未变；模块/炮塔配方与点数未变，重新计算后各项价格与 1.1.0 一致。新版巡洋舰上架概率、舰长招募 `SkillCurve` / `OwnShipPercent`、舰船 `FleetPoints` 等属于玩法侧改动，本 Mod 不触碰（舰长价格暂不调整）。
+
 ## 校验结果
 
-- 合并容器：49 个包（32 张原 ItemNamesZH 表 + 6 张 DescrZH 舰船/EscapePod 表 + 11 张赏金相关基础表）+ 1 个 ContainerHeader，共 50 个 chunk；容器编号唯一
-- `retoc verify` / `retoc info` / `retoc list` / `retoc unpack-raw`：通过，目录索引 49 个包路径完整
-- Masada Mod Manager 自带 `PackInspector.Read` 校验投稿 ZIP 三件套：通过，`ContainerId=ade2a5dc376c2f21`，50 个资源，无警告
-- CUE4Parse 回读（显式读取合并容器）：528 项检查，0 处不匹配
+- 合并容器：52 个包（32 张原 ItemNamesZH 表 + 6 张 DescrZH 舰船/EscapePod 表 + 14 张赏金相关基础表）+ 1 个 ContainerHeader，共 53 个 chunk；容器编号唯一
+- `retoc verify` / `retoc info` / `retoc list`：通过，目录索引 52 个包路径完整
+- Masada Mod Manager 自带 `PackInspector.Read` 校验投稿 ZIP 三件套：通过，`ContainerId=ade2a5dc376c2f21`，53 个资源，无警告
+- CUE4Parse 回读（显式读取合并容器）：635 项检查，0 处不匹配
 - 所有模块（348 点）、炮塔（228 点）、舰船（31 艘）、燃料（3）、可部署物（2）、蓝图（131）新价均 ≥ 原价
 - 中文本地化抽查保留：燃料、蓝图、舰船描述仍为中文
-- 燃料堆叠 Small/Large 已回读为 10；压缩修正后单位价格为 0.685 / 0.463 / 0.401，均高于站内加油基础单价 0.33333
-- 11 张赏金表共 67 行 `BountyRewardMin` / `BountyRewardMax` 已回读校验通过，其他字段未变
+- 三种燃料最大堆叠均已回读为 10；压缩修正后单位价格为 0.685 / 0.463 / 0.401，均高于站内加油基础单价 0.33333
+- 14 张赏金表共 120 行 `BountyRewardMin` / `BountyRewardMax` 已回读校验通过，其他字段未变
 
 详细数值见 `reports/price_table.csv` 与 `reports/bounty_table.csv`；构建过程见 `build_mod.py`、`package.py`，校验记录见 `reports/validation_csharp.txt`。
 
@@ -270,7 +278,7 @@ T6 科技修正 r_tech,6 = 200%
 
 - `build_mod.py`：计算全部新价格，原地补丁 DataTable 并打包合并后的 IoStore 容器。
 - `package.py`：将容器打包为可导入 Mod 管理器的资源包 ZIP。
-- `reports/`：1.1.0 的价格表、赏金表、预期值、构建摘要与离线校验快照。
+- `reports/`：1.2.0 的价格表、赏金表、预期值、构建摘要与离线校验快照。
 - `probe/XHLEconProbe/`：只读实机经济探针，验证游戏内燃料/赏金生效情况并采样站点市场 `PriceBp`/库存/现金数据。
 - 生成脚本依赖本地 `_tools/MasadaTools`（retoc、repak 及解包数据），该目录和 `build/`、`dist/`、`work_*`、`test_paks/` 均不纳入版本控制。
 
@@ -278,4 +286,4 @@ T6 科技修正 r_tech,6 = 200%
 
 - 站点市场存档里的 `StationItemPrice.BasePriceCredits` 是运行期缓存；旧存档已有站点可能仍显示旧基准价，新市场/新存档或市场刷新后会使用新价格。
 - 联机时服务端与其他玩家应使用相同数据包；使用前建议备份 `%LOCALAPPDATA%\Masada\Saved\SaveGames`。
-- 本 Mod 按 Build 27304004 的容器/数据偏移制作；游戏更新后需重新生成。
+- 本 Mod 按 Build 27496805 的容器/数据偏移制作；游戏更新后需重新生成。
